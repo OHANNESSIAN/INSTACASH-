@@ -10,25 +10,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy: #0D213B;
-      --navy-light: #18365E;
-      --emerald: #00D65B;
-      --emerald-dark: #00B24B;
-      --emerald-soft: #E8F9EF;
-      --slate-bg: #F4F7FA;
+      --brand-green: #10B981;
+      --brand-green-dark: #059669;
+      --brand-green-soft: #D1FAE5;
+      --brand-blue: #0EA5E9;
+      --brand-blue-dark: #0284C7;
+      --brand-navy: #0F2942;
+      --brand-navy-light: #1E3A5F;
+      --page-bg: #F4F7FA;
       --surface: #FFFFFF;
       --border: #E2E8F0;
-      --text-main: #0F172A;
+      --text-main: #0F2942;
       --text-muted: #475569;
       --radius: 14px;
-      --shadow: 0 4px 20px rgba(13, 33, 59, 0.06);
+      --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--slate-bg);
+      background: var(--page-bg);
       color: var(--text-main);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
@@ -38,28 +40,29 @@
 
     /* Top Disclosure Bar */
     .top-disclosure {
-      background: #132A4A;
-      color: #CBD5E1;
+      background: var(--brand-navy);
+      color: #E2E8F0;
       font-size: 12px;
       text-align: center;
       padding: 8px 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
-    .top-disclosure a { color: #69F0AE; text-decoration: underline; }
+    .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
 
     /* Header */
     header {
-      background: var(--navy);
-      color: #FFFFFF;
+      background: var(--surface);
+      color: var(--brand-navy);
       position: sticky;
       top: 0;
       z-index: 50;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04);
     }
     .nav-wrap {
       max-width: 1140px;
       margin: 0 auto;
-      padding: 16px 20px;
+      padding: 14px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -69,35 +72,32 @@
       align-items: center;
       gap: 10px;
       font-weight: 800;
-      font-size: 22px;
-      letter-spacing: -0.5px;
-      color: #FFFFFF;
+      font-size: 24px;
+      letter-spacing: -0.6px;
       line-height: 1;
     }
-    .logo-badge {
-      background: var(--emerald);
-      color: #FFFFFF;
-      width: 34px;
-      height: 34px;
-      min-width: 34px;
-      border-radius: 9px;
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      min-width: 38px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 12px rgba(0, 214, 91, 0.4);
     }
-    .logo-badge svg {
-      width: 19px;
-      height: 19px;
+    .logo-mark svg {
+      width: 38px;
+      height: 38px;
       display: block;
     }
-    .logo span { color: var(--emerald); }
-    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 500; color: #CBD5E1; }
-    .nav-links a:hover { color: #FFFFFF; }
+    .logo-wordmark .insta { color: var(--brand-green); }
+    .logo-wordmark .cash { color: var(--brand-navy); }
+    .logo-wordmark .tld { color: var(--brand-blue-dark); font-weight: 700; }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links a:hover { color: var(--brand-blue-dark); }
 
     /* Hero & Interactive Slider */
     .hero {
-      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%);
       color: #FFFFFF;
       padding: 48px 20px 64px;
     }
@@ -113,9 +113,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(0, 214, 91, 0.15);
-      border: 1px solid rgba(0, 214, 91, 0.4);
-      color: #69F0AE;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.45);
+      color: #A7F3D0;
       font-size: 12px;
       font-weight: 600;
       padding: 6px 12px;
@@ -130,7 +130,7 @@
       margin-bottom: 16px;
     }
     .hero p {
-      color: #CBD5E1;
+      color: #E2E8F0;
       font-size: 16px;
       max-width: 540px;
       margin-bottom: 24px;
@@ -140,10 +140,10 @@
       flex-wrap: wrap;
       gap: 16px;
       font-size: 13px;
-      color: #E2E8F0;
+      color: #F8FAFC;
     }
     .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
-    .check-dot { color: var(--emerald); font-weight: 800; }
+    .check-dot { color: var(--brand-green); font-weight: 800; }
 
     /* Amount Calculator Card */
     .calc-card {
@@ -151,19 +151,19 @@
       color: var(--text-main);
       border-radius: var(--radius);
       padding: 28px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24);
     }
-    .calc-label { font-size: 13px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .calc-label { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
     .calc-amount {
       font-size: 42px;
       font-weight: 800;
-      color: var(--navy);
+      color: var(--brand-navy);
       margin: 6px 0 14px;
       letter-spacing: -1px;
     }
     input[type="range"] {
       width: 100%;
-      accent-color: var(--emerald);
+      accent-color: var(--brand-green);
       height: 7px;
       border-radius: 999px;
       cursor: pointer;
@@ -177,8 +177,8 @@
       margin-bottom: 20px;
     }
     .calc-note {
-      background: var(--emerald-soft);
-      color: #065F46;
+      background: var(--brand-green-soft);
+      color: var(--brand-navy);
       font-size: 13px;
       font-weight: 600;
       padding: 12px 14px;
@@ -219,9 +219,9 @@
       transition: all 0.15s ease;
     }
     .filter-btn.active, .filter-btn:hover {
-      background: var(--navy);
+      background: var(--brand-blue-dark);
       color: #FFFFFF;
-      border-color: var(--navy);
+      border-color: var(--brand-blue-dark);
     }
     .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
 
@@ -236,14 +236,14 @@
       position: relative;
       transition: transform 0.15s ease, border-color 0.15s ease;
     }
-    .offer-card:hover { border-color: #CBD5E1; transform: translateY(-2px); }
-    .offer-card.featured { border: 2px solid var(--emerald); }
+    .offer-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
+    .offer-card.featured { border: 2px solid var(--brand-green); }
     .ribbon {
       position: absolute;
       top: -12px;
       left: 24px;
-      background: var(--emerald);
-      color: var(--navy);
+      background: var(--brand-green);
+      color: #FFFFFF;
       font-size: 11px;
       font-weight: 800;
       text-transform: uppercase;
@@ -258,14 +258,14 @@
       gap: 24px;
       align-items: center;
     }
-    .brand-col h2 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .brand-col h2 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
     .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
     .rating-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #FEF3C7;
-      color: #92400E;
+      background: #E0F2FE;
+      color: #0369A1;
       font-size: 12px;
       font-weight: 700;
       padding: 4px 10px;
@@ -282,7 +282,7 @@
       border: 1px solid var(--border);
     }
     .metric-item span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
-    .metric-item strong { font-size: 14px; font-weight: 800; color: var(--navy); }
+    .metric-item strong { font-size: 14px; font-weight: 800; color: var(--brand-navy); }
 
     .bullets {
       list-style: none;
@@ -293,21 +293,21 @@
       font-size: 13px;
       color: var(--text-muted);
     }
-    .bullets li::before { content: "✓ "; color: var(--emerald-dark); font-weight: 800; }
+    .bullets li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
 
     .cta-col { text-align: center; }
     .cta-btn {
       display: block;
       width: 100%;
-      background: var(--emerald);
-      color: var(--navy);
+      background: var(--brand-blue);
+      color: #FFFFFF;
       font-weight: 800;
       font-size: 15px;
       padding: 14px 20px;
       border-radius: 10px;
       transition: background 0.15s ease;
     }
-    .cta-btn:hover { background: var(--emerald-dark); color: #FFFFFF; }
+    .cta-btn:hover { background: var(--brand-blue-dark); }
     .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
 
     /* How It Works */
@@ -318,7 +318,7 @@
       border-radius: var(--radius);
       padding: 36px 28px;
     }
-    .info-section h2 { font-size: 24px; font-weight: 800; color: var(--navy); margin-bottom: 20px; }
+    .info-section h2 { font-size: 24px; font-weight: 800; color: var(--brand-navy); margin-bottom: 20px; }
     .steps-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -334,7 +334,7 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: var(--navy);
+      background: var(--brand-green);
       color: #FFFFFF;
       font-size: 13px;
       font-weight: 700;
@@ -343,13 +343,13 @@
       justify-content: center;
       margin-bottom: 10px;
     }
-    .step-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+    .step-box h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
     .step-box p { font-size: 14px; color: var(--text-muted); }
 
     /* Footer */
     footer {
-      background: var(--navy);
-      color: #CBD5E1;
+      background: var(--brand-navy);
+      color: #E2E8F0;
       padding: 44px 20px;
       font-size: 13px;
     }
@@ -363,6 +363,8 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
       margin-bottom: 24px;
     }
+    footer .logo-wordmark .cash { color: #FFFFFF; }
+    footer .logo-wordmark .tld { color: #7DD3FC; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #E2E8F0; }
     .footer-links a:hover { text-decoration: underline; }
     .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
@@ -383,12 +385,16 @@
   <header>
     <div class="nav-wrap">
       <a href="index.html" class="logo" aria-label="InstaCash.com Home">
-        <span class="logo-badge" aria-hidden="true">
-          <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="#FFFFFF" d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z"/>
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 48 48" fill="none">
+            <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
           </svg>
         </span>
-        <div>Insta<span>Cash</span>.com</div>
+        <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span><span class="tld">.com</span></div>
       </a>
       <nav class="nav-links">
         <a href="#offers">Compare Providers</a>
@@ -465,12 +471,16 @@
     <div class="footer-inner">
       <div class="footer-top">
         <div class="logo">
-          <span class="logo-badge" aria-hidden="true">
-            <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#FFFFFF" d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z"/>
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="38" height="38" viewBox="0 0 48 48" fill="none">
+              <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
             </svg>
           </span>
-          <div>Insta<span>Cash</span>.com</div>
+          <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span><span class="tld">.com</span></div>
         </div>
         <div class="footer-links">
           <a href="legal.html#disclosure">Advertiser Disclosure</a>
