@@ -10,18 +10,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --navy: #0B192C;
-      --navy-light: #132847;
-      --emerald: #00C853;
-      --emerald-dark: #00A844;
-      --emerald-soft: #E8F8EE;
+      --navy: #0D213B;
+      --navy-light: #18365E;
+      --emerald: #00D65B;
+      --emerald-dark: #00B24B;
+      --emerald-soft: #E8F9EF;
       --slate-bg: #F4F7FA;
       --surface: #FFFFFF;
       --border: #E2E8F0;
       --text-main: #0F172A;
       --text-muted: #475569;
       --radius: 14px;
-      --shadow: 0 4px 20px rgba(11, 25, 44, 0.06);
+      --shadow: 0 4px 20px rgba(13, 33, 59, 0.06);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -35,14 +35,14 @@
 
     /* Top Disclosure Bar */
     .top-disclosure {
-      background: #07111F;
-      color: #94A3B8;
+      background: #132A4A;
+      color: #CBD5E1;
       font-size: 12px;
       text-align: center;
       padding: 8px 16px;
       border-bottom: 1px solid rgba(255,255,255,0.08);
     }
-    .top-disclosure a { color: #CBD5E1; text-decoration: underline; }
+    .top-disclosure a { color: #69F0AE; text-decoration: underline; }
 
     /* Header */
     header {
@@ -73,7 +73,7 @@
     }
     .logo-badge {
       background: var(--emerald);
-      color: #07111F;
+      color: #FFFFFF;
       width: 34px;
       height: 34px;
       min-width: 34px;
@@ -81,7 +81,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 10px rgba(0, 200, 83, 0.35);
+      box-shadow: 0 2px 12px rgba(0, 214, 91, 0.4);
     }
     .logo-badge svg {
       width: 19px;
@@ -110,8 +110,8 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(0, 200, 83, 0.14);
-      border: 1px solid rgba(0, 200, 83, 0.35);
+      background: rgba(0, 214, 91, 0.15);
+      border: 1px solid rgba(0, 214, 91, 0.4);
       color: #69F0AE;
       font-size: 12px;
       font-weight: 600;
@@ -148,7 +148,7 @@
       color: var(--text-main);
       border-radius: var(--radius);
       padding: 28px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.22);
     }
     .calc-label { font-size: 13px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
     .calc-amount {
@@ -345,7 +345,7 @@
     /* Footer */
     footer {
       background: var(--navy);
-      color: #94A3B8;
+      color: #CBD5E1;
       padding: 44px 20px;
       font-size: 13px;
     }
@@ -356,7 +356,7 @@
       justify-content: space-between;
       gap: 20px;
       padding-bottom: 24px;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
       margin-bottom: 24px;
     }
     .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #E2E8F0; }
@@ -583,4 +583,55 @@
         return matchesCat && matchesAmount;
       });
 
-      calcSummary.textContent = `Showing ${filtered.length} provider${filtered.le
+      calcSummary.textContent = `Showing ${filtered.length} provider${filtered.length === 1 ? "" : "s"} supporting $${desiredAmount.toLocaleString()}`;
+      matchCount.textContent = `Showing ${filtered.length} vetted provider${filtered.length === 1 ? "" : "s"}`;
+
+      if (filtered.length === 0) {
+        offersContainer.innerHTML = `<div class="offer-card"><p>No providers match both filters at $${desiredAmount.toLocaleString()}. Click <strong>All Providers</strong> above to view larger loan options.</p></div>`;
+        return;
+      }
+
+      offersContainer.innerHTML = filtered.map(p => `
+        <article class="offer-card ${p.featured ? "featured" : ""}">
+          ${p.badge ? `<div class="ribbon">${p.badge}</div>` : ""}
+          <div class="offer-grid">
+            <div class="brand-col">
+              <h2>${p.name}</h2>
+              <div class="brand-sub">${p.tagline}</div>
+              <div class="rating-badge">★ ${p.rating} Editorial Score</div>
+            </div>
+
+            <div>
+              <div class="metrics-col">
+                <div class="metric-item"><span>Advance / Loan</span><strong>${p.amountLabel}</strong></div>
+                <div class="metric-item"><span>Funding Speed</span><strong>${p.speedLabel}</strong></div>
+                <div class="metric-item"><span>APR &amp; Fees</span><strong>${p.costLabel}</strong></div>
+              </div>
+              <ul class="bullets">
+                ${p.bullets.map(b => `<li>${b}</li>`).join("")}
+              </ul>
+            </div>
+
+            <div class="cta-col">
+              <a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">Check Eligibility →</a>
+              <div class="cta-sub">On ${p.name}'s secure site</div>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    slider.addEventListener("input", renderOffers);
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.filter;
+        renderOffers();
+      });
+    });
+
+    renderOffers();
+  </script>
+</body>
+</html>
