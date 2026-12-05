@@ -1,1 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InstaCash.com — Fast Cash Advances & Same-Day Personal Loans Compared</title>
+  <meta name="description" content="Compare top-rated instant cash advance apps and same-day personal loans side by side. Filter by funding speed, cash amount, and fee transparency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B192C;
+      --navy-light: #132847;
+      --emerald: #00C853;
+      --emerald-dark: #00A844;
+      --emerald-soft: #E8F8EE;
+      --slate-bg: #F4F7FA;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --gold: #F59E0B;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(11, 25, 44, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--slate-bg);
+      color: var(--text-main);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
 
+    /* Top Disclosure Bar */
+    .top-disclosure {
+      background: #07111F;
+      color: #94A3B8;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-disclosure a { color: #CBD5E1; text-decoration: underline; }
+
+    /* Header */
+    header {
+      background: var(--navy);
+      color: #FFFFFF;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
+    .logo-badge {
+      background: var(--emerald);
+      color: var(--navy);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+    }
+    .logo span { color: var(--emerald); }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 500; color: #CBD5E1; }
+    .nav-links a:hover { color: #FFFFFF; }
+
+    /* Hero & Interactive Slider */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 64px;
+    }
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 200, 83, 0.14);
+      border: 1px solid rgba(0, 200, 83, 0.35);
+      color: #69F0AE;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      color: #CBD5E1;
+      font-size: 16px;
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      color: #E2E8F0;
+    }
+    .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
+    .check-dot { color: var(--emerald); font-weight: 800; }
+
+    /* Amount Calculator Card */
+    .calc-card {
+      background: var(--surface);
+      color: var(--text-main);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+    .calc-label { font-size: 13px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    .calc-amount {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 6px 0 14px;
+      letter-spacing: -1px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--emerald);
+      height: 8px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .range-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 8px;
+      margin-bottom: 20px;
+    }
+    .calc-note {
+      background: var(--emerald-soft);
+      color: #065F46;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 14px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    /* Main Container & Filter Bar */
+    .container {
+      max-width: 1140px;
+      margin: -28px auto 60px;
+      padding: 0 20px;
+    }
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+    .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+
+    /* Offer Cards */
+    .offers-list { display: flex; flex-direction: column; gap: 18px; }
+    .offer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      position: relative;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .offer-card:hover { border-color: #CBD5E1; transform: translateY(-2px); }
+    .offer-card.featured { border: 2px solid var(--emerald); }
+    .ribbon {
+      position: absolute;
+      top: -12px;
+      left: 24px;
+      background: var(--emerald);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.6fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .brand-col h2 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .metrics-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      background: #F8FAFC;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .metric-item span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+    .metric-item strong { font-size: 15px; font-weight: 800; color: var(--navy); }
+
+    .bullets {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .bullets li::before { content: "✓ "; color: var(--emerald-dark); font-weight: 800; }
+
+    .cta-col { text-align: center; }
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: var(--emerald);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 15px;
+      padding: 14px 20px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .cta-btn:hover { background: var(--emerald-dark); color: #FFFFFF; }
+    .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
+
+    /* How It Works & FAQ */
+    .info-section {
+      margin-top: 56px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+    }
+    .info-section h2 { font-size: 24px; font-weight: 800; color: var(--navy); margin-bottom: 20px; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .step-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .step-box h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+    .step-box p { font-size: 14px; color: var(--text-muted); }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #94A3B8;
+      padding: 44px 20px;
+      font-size: 13px;
+    }
+    .footer-inner { max-width: 1140px; margin: 0 auto; }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 24px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #E2E8F0; }
+    .footer-links a:hover { text-decoration: underline; }
+    .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
+
+    @media (max-width: 860px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .offer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-disclosure">
+    Advertiser Disclosure: InstaCash.com is an independent comparison directory and may receive compensation when you click partner links. <a href="legal.html#disclosure">Learn more</a>.
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">$</span>
+        <div>Insta<span>Cash</span>.com</div>
+      </a>
+      <nav class="nav-links">
+        <a href="#offers">Compare Providers</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="legal.html#disclosure">Advertiser Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">● Updated for 2026 • Side-by-Side Directory</div>
+        <h1>Compare Instant Cash Advances & Same-Day Loans</h1>
+        <p>Skip the guesswork. Compare vetted earned-wage apps, 0% APR cash advance providers, and fast personal loan marketplaces by funding speed and maximum limit.</p>
+        <div class="trust-pills">
+          <span><strong class="check-dot">✓</strong> No Hard Credit Pull Options</span>
+          <span><strong class="check-dot">✓</strong> Instant Debit Delivery Available</span>
+          <span><strong class="check-dot">✓</strong> Transparent Fee Breakdown</span>
+        </div>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-label">How much cash do you need?</div>
+        <div class="calc-amount" id="amountDisplay">$500</div>
+        <input type="range" id="amountSlider" min="50" max="5000" step="50" value="500" aria-label="Desired cash amount" />
+        <div class="range-labels">
+          <span>$50</span>
+          <span>$1,000</span>
+          <span>$2,500</span>
+          <span>$5,000+</span>
+        </div>
+        <div class="calc-note" id="calcSummary">Showing top providers supporting $500+</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" id="offers">
+    <div class="filter-bar">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All Providers</button>
+        <button class="filter-btn" data-filter="instant">Minutes / Same-Day</button>
+        <button class="filter-btn" data-filter="no-interest">0% APR Advances</button>
+        <button class="filter-btn" data-filter="large">Up to $5,000+</button>
+      </div>
+      <div class="match-count" id="matchCount">Showing 5 vetted providers</div>
+    </div>
+
+    <div class="offers-list" id="offersContainer"></div>
+
+    <section class="info-section" id="how-it-works">
+      <h2>How InstaCash.com Works</h2>
+      <div class="steps-grid">
+        <div class="step-box">
+          <div class="step-num">1</div>
+          <h3>Set Your Cash Target</h3>
+          <p>Use the slider above to filter between small paycheck advances ($50–$750) and larger personal loans ($1,000–$5,000+).</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">2</div>
+          <h3>Compare Speed & Fees</h3>
+          <p>Review standard ACH transfer times versus instant debit card delivery fees and membership costs before applying.</p>
+        </div>
+        <div class="step-box">
+          <div class="step-num">3</div>
+          <h3>Apply Directly with Provider</h3>
+          <p>Click "Check Eligibility" to visit the provider's official secure site. InstaCash.com never collects your SSN or bank login.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="logo" style="color:#fff;">
+          <span class="logo-badge">$</span>
+          <div>Insta<span>Cash</span>.com</div>
+        </div>
+        <div class="footer-links">
+          <a href="legal.html#disclosure">Advertiser Disclosure</a>
+          <a href="legal.html#privacy">Privacy Policy</a>
+          <a href="legal.html#terms">Terms of Use</a>
+        </div>
+      </div>
+      <div class="legal-copy">
+        <p><strong>Material Connection & Affiliate Disclosure:</strong> InstaCash.com is an independent, advertising-supported comparison publisher. We are not a lender, bank, or broker, and we do not make credit decisions. We may receive referral fees from the financial providers listed on this page when users click through and complete an action.</p>
+        <p><strong>Representative APR & Repayment Terms:</strong> Earned-wage and cash advance apps typically carry 0% APR with optional tips, monthly memberships ($1–$14.99/mo), or optional express transfer fees ($1.99–$14.99). Personal loans offered through marketplace partners feature APRs ranging from 5.99% to 35.99% with repayment terms from 61 days to 72 months. Example: A $2,000 personal loan for 24 months at 14.99% APR results in 24 monthly payments of $96.97 (total repayment $2,327.28).</p>
+        <p>© 2026 InstaCash.com. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // PARTNER CONFIGURATION — Replace "#" with your Impact / CJ / FlexOffers URLs
+    // =========================================================================
+    const PARTNERS = [
+      {
+        name: "EarnIn",
+        tagline: "Best for Same-Day Earned Wage Access",
+        badge: "Editor's Top Pick",
+        featured: true,
+        rating: "4.8 / 5",
+        minAmount: 50,
+        maxAmount: 750,
+        amountLabel: "Up to $750 / pay period",
+        speedLabel: "Minutes (Lightning Speed)",
+        costLabel: "$0 Mandatory Fees (Tips Optional)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No credit check required", "No mandatory interest or late fees", "Instant transfer option available"],
+        url: "#"
+      },
+      {
+        name: "Dave ExtraCash",
+        tagline: "Fast Cash Advances with Overdraft Protection",
+        badge: "Most Popular App",
+        featured: false,
+        rating: "4.7 / 5",
+        minAmount: 50,
+        maxAmount: 500,
+        amountLabel: "Up to $500",
+        speedLabel: "Within 1 Hour (Express)",
+        costLabel: "0% APR ($1/mo membership)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No credit score impact", "Settles automatically on next payday", "Optional express debit delivery"],
+        url: "#"
+      },
+      {
+        name: "Brigit",
+        tagline: "Automated Cash Advances + Credit Builder",
+        badge: "Zero Late Fees",
+        featured: false,
+        rating: "4.6 / 5",
+        minAmount: 50,
+        maxAmount: 250,
+        amountLabel: "$50 – $250",
+        speedLabel: "Instant / Same-Day",
+        costLabel: "0% APR ($8.99–$14.99/mo plan)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Automatic overdraft alerts", "Flexible repayment date extensions", "Includes credit-building tools"],
+        url: "#"
+      },
+      {
+        name: "MoneyLion Instacash",
+        tagline: "High-Limit Advances with Zero Monthly Fee Option",
+        badge: "Up to $1,000 w/ RoarMoney",
+        featured: false,
+        rating: "4.7 / 5",
+        minAmount: 50,
+        maxAmount: 1000,
+        amountLabel: "Up to $500 ($1,000 w/ Direct Deposit)",
+        speedLabel: "Minutes (Turbo) or 1–3 Days Free",
+        costLabel: "0% APR • $0/mo Core Tier",
+        categories: ["instant", "no-interest"],
+        bullets: ["No hard credit pull", "Free standard ACH delivery", "Higher limits with recurring deposits"],
+        url: "#"
+      },
+      {
+        name: "Upstart Personal Loans",
+        tagline: "Best for Larger Same-Day / Next-Day Cash Needs",
+        badge: "Best for $1,000 – $5,000+",
+        featured: false,
+        rating: "4.8 / 5",
+        minAmount: 1000,
+        maxAmount: 50000,
+        amountLabel: "$1,000 – $50,000",
+        speedLabel: "Next Business Day (99% of loans)",
+        costLabel: "Fixed APRs from 7.80% – 35.99%",
+        categories: ["large"],
+        bullets: ["Check rate in 2 minutes (soft pull)", "Considers education & job history", "No
+    
