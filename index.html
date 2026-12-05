@@ -380,8 +380,8 @@
     <div class="nav-wrap">
       <a href="index.html" class="logo" aria-label="InstaCash.com Home">
         <span class="logo-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2v20M16.5 6.5a4.5 4.5 0 0 0-4.5-2h-1a3.5 3.5 0 0 0 0 7h2a3.5 3.5 0 0 1 0 7h-1.5a4.5 4.5 0 0 1-4.5-2"/>
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z"/>
           </svg>
         </span>
         <div>Insta<span>Cash</span>.com</div>
@@ -462,8 +462,8 @@
       <div class="footer-top">
         <div class="logo">
           <span class="logo-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2v20M16.5 6.5a4.5 4.5 0 0 0-4.5-2h-1a3.5 3.5 0 0 0 0 7h2a3.5 3.5 0 0 1 0 7h-1.5a4.5 4.5 0 0 1-4.5-2"/>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13 2L4.5 13.5H11L10 22L19.5 10.5H13L13 2Z"/>
             </svg>
           </span>
           <div>Insta<span>Cash</span>.com</div>
@@ -583,55 +583,4 @@
         return matchesCat && matchesAmount;
       });
 
-      calcSummary.textContent = `Showing ${filtered.length} provider${filtered.length === 1 ? "" : "s"} supporting $${desiredAmount.toLocaleString()}`;
-      matchCount.textContent = `Showing ${filtered.length} vetted provider${filtered.length === 1 ? "" : "s"}`;
-
-      if (filtered.length === 0) {
-        offersContainer.innerHTML = `<div class="offer-card"><p>No providers match both filters at $${desiredAmount.toLocaleString()}. Click <strong>All Providers</strong> above to view larger loan options.</p></div>`;
-        return;
-      }
-
-      offersContainer.innerHTML = filtered.map(p => `
-        <article class="offer-card ${p.featured ? "featured" : ""}">
-          ${p.badge ? `<div class="ribbon">${p.badge}</div>` : ""}
-          <div class="offer-grid">
-            <div class="brand-col">
-              <h2>${p.name}</h2>
-              <div class="brand-sub">${p.tagline}</div>
-              <div class="rating-badge">★ ${p.rating} Editorial Score</div>
-            </div>
-
-            <div>
-              <div class="metrics-col">
-                <div class="metric-item"><span>Advance / Loan</span><strong>${p.amountLabel}</strong></div>
-                <div class="metric-item"><span>Funding Speed</span><strong>${p.speedLabel}</strong></div>
-                <div class="metric-item"><span>APR &amp; Fees</span><strong>${p.costLabel}</strong></div>
-              </div>
-              <ul class="bullets">
-                ${p.bullets.map(b => `<li>${b}</li>`).join("")}
-              </ul>
-            </div>
-
-            <div class="cta-col">
-              <a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">Check Eligibility →</a>
-              <div class="cta-sub">On ${p.name}'s secure site</div>
-            </div>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    slider.addEventListener("input", renderOffers);
-    filterBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeCategory = btn.dataset.filter;
-        renderOffers();
-      });
-    });
-
-    renderOffers();
-  </script>
-</body>
-</html>
+      calcSummary.textContent = `Showing ${filtered.length} provider${filtered.le
