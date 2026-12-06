@@ -439,7 +439,7 @@
         <button class="filter-btn" data-filter="no-interest">0% APR Advances</button>
         <button class="filter-btn" data-filter="large">Up to $5,000+</button>
       </div>
-      <div class="match-count" id="matchCount">Showing 5 vetted providers</div>
+      <div class="match-count" id="matchCount">Showing 13 vetted providers</div>
     </div>
 
     <div class="offers-list" id="offersContainer"></div>
@@ -502,6 +502,7 @@
     const PARTNERS = [
       {
         name: "EarnIn",
+        network: "Impact / Partner Network",
         tagline: "Best for Same-Day Earned Wage Access",
         badge: "Editor's Top Pick",
         featured: true,
@@ -517,6 +518,7 @@
       },
       {
         name: "Dave ExtraCash",
+        network: "Impact / CJ / Partner Network",
         tagline: "Fast Cash Advances with Overdraft Protection",
         badge: "Most Popular App",
         featured: false,
@@ -532,6 +534,7 @@
       },
       {
         name: "Brigit",
+        network: "Partner / Affiliate Network",
         tagline: "Automated Cash Advances + Credit Builder",
         badge: "Zero Late Fees",
         featured: false,
@@ -540,13 +543,14 @@
         maxAmount: 250,
         amountLabel: "$50 – $250",
         speedLabel: "Instant / Same-Day",
-        costLabel: "0% APR ($8.99–$14.99/mo plan)",
+        costLabel: "0% APR (Membership plan applies)",
         categories: ["instant", "no-interest"],
         bullets: ["Automatic overdraft alerts", "Flexible repayment date extensions", "Includes credit-building tools"],
         url: "#"
       },
       {
         name: "MoneyLion Instacash",
+        network: "Impact / Partner Network",
         tagline: "High-Limit Advances with Zero Monthly Fee Option",
         badge: "Up to $1,000 w/ RoarMoney",
         featured: false,
@@ -561,7 +565,88 @@
         url: "#"
       },
       {
+        name: "Klover",
+        network: "Partner / Affiliate Network",
+        tagline: "Cash Advances & Points-Based Boosts",
+        badge: "No Credit Check",
+        featured: false,
+        rating: "4.5 / 5",
+        minAmount: 50,
+        maxAmount: 400,
+        amountLabel: "Up to $400",
+        speedLabel: "Instant or 1–3 Days",
+        costLabel: "0% APR (Optional fees / boost)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No credit check required", "Earn points toward advance boosts", "Simple payday repayment"],
+        url: "#"
+      },
+      {
+        name: "Albert",
+        network: "Partner / Affiliate Network",
+        tagline: "Instant Advances + Smart Budgeting Tools",
+        badge: "Budget + Advance",
+        featured: false,
+        rating: "4.5 / 5",
+        minAmount: 50,
+        maxAmount: 250,
+        amountLabel: "Up to $250",
+        speedLabel: "Instant or Standard ACH",
+        costLabel: "0% APR (Membership applies)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No credit check required", "Built-in spending & savings alerts", "Direct payday settlement"],
+        url: "#"
+      },
+      {
+        name: "Tilt (formerly Empower)",
+        network: "Partner / Affiliate Network",
+        tagline: "Fast Cash Advances & Auto-Save Features",
+        badge: "Fast Advance",
+        featured: false,
+        rating: "4.5 / 5",
+        minAmount: 50,
+        maxAmount: 300,
+        amountLabel: "Up to $300",
+        speedLabel: "Instant or Standard ACH",
+        costLabel: "0% APR (Trial + monthly fee)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No credit check required", "Fast mobile application flow", "Automated savings & cash tools"],
+        url: "#"
+      },
+      {
+        name: "Current",
+        network: "Impact / Partner Network",
+        tagline: "Early Direct Deposit & Paycheck Advance",
+        badge: "Early Paycheck",
+        featured: false,
+        rating: "4.6 / 5",
+        minAmount: 50,
+        maxAmount: 750,
+        amountLabel: "Up to $750 (w/ qualifying deposit)",
+        speedLabel: "Up to 2 Days Early Pay",
+        costLabel: "0% APR on eligible advance",
+        categories: ["instant", "no-interest"],
+        bullets: ["Get paid up to 2 days early", "No hard credit check for advance", "Instant gas hold refunds"],
+        url: "#"
+      },
+      {
+        name: "Varo",
+        network: "Partner / Affiliate Network",
+        tagline: "Varo Advance for Qualifying Direct Deposit",
+        badge: "Bank Advance",
+        featured: false,
+        rating: "4.5 / 5",
+        minAmount: 20,
+        maxAmount: 500,
+        amountLabel: "$20 – $500",
+        speedLabel: "Instant to Varo Account",
+        costLabel: "Flat fee per advance; 0% APR",
+        categories: ["instant", "no-interest"],
+        bullets: ["Repay over up to 30 days", "Early direct deposit available", "No credit check for advance"],
+        url: "#"
+      },
+      {
         name: "Upstart Personal Loans",
+        network: "Impact / Lending Network",
         tagline: "Best for Larger Same-Day / Next-Day Cash Needs",
         badge: "Best for $1,000 – $5,000+",
         featured: false,
@@ -573,6 +658,54 @@
         costLabel: "Fixed APRs from 7.80% – 35.99%",
         categories: ["large"],
         bullets: ["Check rate in 2 minutes (soft pull)", "Considers education & job history", "No prepayment penalties"],
+        url: "#"
+      },
+      {
+        name: "LendingTree",
+        network: "CJ / FlexOffers / Direct",
+        tagline: "Compare Multiple Personal Loan Offers at Once",
+        badge: "Multi-Lender Match",
+        featured: false,
+        rating: "4.6 / 5",
+        minAmount: 1000,
+        maxAmount: 50000,
+        amountLabel: "$1,000 – $50,000+",
+        speedLabel: "As Fast as 1 Business Day",
+        costLabel: "Est. APRs ~5.99% – 35.99%",
+        categories: ["large"],
+        bullets: ["One form compares multiple lenders", "Soft credit inquiry to check offers", "Wide credit score range supported"],
+        url: "#"
+      },
+      {
+        name: "SoFi Personal Loans",
+        network: "Impact / CJ / Partner Network",
+        tagline: "No-Fee Personal Loans for Qualified Borrowers",
+        badge: "Zero Origination Fee",
+        featured: false,
+        rating: "4.8 / 5",
+        minAmount: 5000,
+        maxAmount: 100000,
+        amountLabel: "$5,000 – $100,000",
+        speedLabel: "Same-Day / Next-Day Funding",
+        costLabel: "$0 origination or late fees",
+        categories: ["large"],
+        bullets: ["No origination or prepayment fees", "Rate discount option for autopay", "Member perks & rate check soft pull"],
+        url: "#"
+      },
+      {
+        name: "Avant Personal Loans",
+        network: "FlexOffers / Lending Network",
+        tagline: "Fast Personal Loans for Fair-to-Good Credit",
+        badge: "Fast Funding",
+        featured: false,
+        rating: "4.5 / 5",
+        minAmount: 2000,
+        maxAmount: 35000,
+        amountLabel: "$2,000 – $35,000",
+        speedLabel: "As Soon as Next Business Day",
+        costLabel: "APRs from 9.95% – 35.99%",
+        categories: ["large"],
+        bullets: ["Quick online prequalification", "Predictable monthly payments", "Flexible loan terms"],
         url: "#"
       }
     ];
