@@ -3,11 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>instacash — Fast Cash Advances &amp; Same-Day Personal Loans Compared</title>
-  <meta name="description" content="Compare top-rated instant cash advance apps and same-day personal loans side by side by funding speed, limits, and fee structure." />
+  <title>instacash — Instant Cash Advance Apps &amp; Same-Day Personal Loans Compared</title>
+  <meta name="description" content="Compare top instant cash advance apps, 0% APR earned-wage platforms, and same-day personal loans. Check funding speed, limits, and fees side by side." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "instacash",
+          "url": "https://instacash.com/",
+          "description": "Comparison directory for instant cash advance apps, earned-wage access, and same-day personal loans."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do cash advance apps do a hard credit check?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most earned-wage and cash advance apps do not run a hard credit pull. Instead, they typically evaluate your connected bank account activity, direct deposit history, or pay cycle to determine eligibility and advance limits."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How fast can I get money from a cash advance app or personal loan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Many cash advance apps offer instant or express debit transfers within minutes to an hour for an optional or express fee, while standard ACH transfers often take 1 to 3 business days. Personal loans commonly fund as soon as the next business day after approval, depending on the lender and bank."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should I compare a cash advance app or a personal loan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cash advance apps are generally geared toward smaller, short-term cash needs (often $50 to $1,000) tied to your next payday or direct deposit, whereas personal loans are often better suited for larger amounts ($1,000 to $50,000+) repaid over fixed monthly terms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does instacash charge a fee or issue loans directly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. instacash is an independent comparison directory and does not directly issue loans or cash advances. Browsing comparisons on instacash is free, and we may earn referral compensation when you click partner links."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <style>
     :root {
       --brand-green: #10B981;
@@ -309,9 +359,9 @@
     .cta-btn:hover { background: var(--brand-blue-dark); }
     .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
 
-    /* How It Works */
+    /* Info & FAQ Sections */
     .info-section {
-      margin-top: 56px;
+      margin-top: 44px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -344,6 +394,24 @@
     }
     .step-box h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
     .step-box p { font-size: 14px; color: var(--text-muted); }
+
+    .faq-list { display: flex; flex-direction: column; gap: 14px; }
+    .faq-item {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .faq-item h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand-navy);
+      margin-bottom: 6px;
+    }
+    .faq-item p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
 
     /* Footer */
     footer {
@@ -398,6 +466,7 @@
       <nav class="nav-links">
         <a href="#offers">Compare Providers</a>
         <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQs</a>
         <a href="legal.html#disclosure">Advertiser Disclosure</a>
       </nav>
     </div>
@@ -406,9 +475,9 @@
   <section class="hero">
     <div class="hero-inner">
       <div>
-        <div class="hero-tag">• Updated for 2026 • Side-by-Side Directory</div>
-        <h1>Compare Instant Cash Advances &amp; Same-Day Loans</h1>
-        <p>Skip the guesswork. Compare vetted earned-wage apps, 0% APR cash advance providers, and fast personal loan marketplaces by funding speed and maximum limit.</p>
+        <div class="hero-tag">• Updated for 2026 • Cash Advance &amp; Loan Comparison</div>
+        <h1>Compare Instant Cash Advance Apps &amp; Same-Day Personal Loans</h1>
+        <p>Find fast cash advance apps, 0% APR earned-wage access, and same-day or next-day personal loans side by side. Filter by dollar amount, transfer speed, and fees before you apply.</p>
         <div class="trust-pills">
           <span><strong class="check-dot">✓</strong> No Hard Credit Pull Options</span>
           <span><strong class="check-dot">✓</strong> Instant Debit Delivery Available</span>
@@ -445,22 +514,44 @@
     <div class="offers-list" id="offersContainer"></div>
 
     <section class="info-section" id="how-it-works">
-      <h2>How instacash Works</h2>
+      <h2>How instacash Helps You Compare Fast Cash &amp; Loans</h2>
       <div class="steps-grid">
         <div class="step-box">
           <div class="step-num">1</div>
-          <h3>Set Your Cash Target</h3>
-          <p>Use the slider above to filter between small paycheck advances ($50–$750) and larger personal loans ($1,000–$5,000+).</p>
+          <h3>Pick Your Cash Amount</h3>
+          <p>Slide from $50 to $5,000 to narrow down instant paycheck advance apps ($50–$1,000) and personal loan options ($1,000–$5,000+).</p>
         </div>
         <div class="step-box">
           <div class="step-num">2</div>
-          <h3>Compare Speed &amp; Fees</h3>
-          <p>Review standard ACH transfer times versus instant debit card delivery fees and membership costs before applying.</p>
+          <h3>Compare Speed &amp; Costs</h3>
+          <p>Check 0% APR cash advance apps, optional tips or express delivery fees, and fixed-rate personal loan APR ranges in one view.</p>
         </div>
         <div class="step-box">
           <div class="step-num">3</div>
-          <h3>Apply Directly with Provider</h3>
-          <p>Click "Check Eligibility" to visit the provider's official secure site. instacash never collects your SSN.</p>
+          <h3>Check Eligibility Directly</h3>
+          <p>Select a provider to check your eligibility or rate directly on their official site. instacash never asks for your SSN.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="faq">
+      <h2>Cash Advance &amp; Personal Loan FAQs</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Do cash advance apps do a hard credit check?</h3>
+          <p>Most earned-wage and cash advance apps do not run a hard credit pull. Instead, they typically look at your linked checking account activity, direct deposit history, or pay schedule when setting advance limits.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How fast can I get funds?</h3>
+          <p>Many cash advance apps offer instant or express delivery within minutes to an hour when you opt into express/instant transfer or qualify for early direct deposit, while standard ACH transfers often take 1 to 3 business days. Personal loans frequently fund as soon as the next business day after approval.</p>
+        </div>
+        <div class="faq-item">
+          <h3>When should I look at a personal loan instead of a cash advance app?</h3>
+          <p>Cash advance apps are typically built for smaller, short-term gaps before your next paycheck (often $50 to $1,000). If you need a larger amount—such as $1,000 to $5,000+—or want fixed monthly payments over a longer term, comparing personal loans is usually a better fit.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is instacash a direct lender?</h3>
+          <p>No. instacash is a comparison directory, not a bank or direct lender. We may receive referral compensation when you click partner links and complete a qualifying action with a provider.</p>
         </div>
       </div>
     </section>
