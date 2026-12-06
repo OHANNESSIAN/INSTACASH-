@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="es-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>instacash — Compara Apps de Adelanto de Efectivo y Préstamos Personales Rápidos</title>
+  <meta name="description" content="Compara las mejores apps de adelanto de efectivo al 0% APR y préstamos personales el mismo día en EE. UU. Sin verificación dura de crédito." />
+  <link rel="canonical" href="https://instacash.com/es/" />
+  <link rel="alternate" hreflang="en-US" href="https://instacash.com/" />
+  <link rel="alternate" hreflang="es-US" href="https://instacash.com/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://instacash.com/" />
+  <meta property="og:title" content="instacash — Compara Apps de Adelanto de Efectivo y Préstamos Rápidos" />
+  <meta property="og:description" content="Compara apps de adelanto de sueldo y préstamos personales rápidos lado a lado por monto, velocidad y tarifas." />
+  <meta property="og:url" content="https://instacash.com/es/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "name": "instacash en Español — Adelantos de Efectivo y Préstamos Rápidos",
+          "url": "https://instacash.com/es/",
+          "inLanguage": "es-US",
+          "description": "Directorio comparativo de apps de adelanto de efectivo y préstamos personales rápidos en Estados Unidos."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Las apps de adelanto de efectivo hacen una verificación dura de crédito?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La mayoría de las apps de adelanto de sueldo y efectivo no realizan una consulta dura de crédito. En su lugar, evalúan el historial de depósitos directos y la actividad de tu cuenta bancaria vinculada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué tan rápido puedo recibir el dinero?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Muchas apps ofrecen transferencias instantáneas en minutos por una tarifa exprés opcional, mientras que las transferencias ACH estándar suelen tardar de 1 a 3 días hábiles sin costo adicional."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuándo conviene un préstamo personal en lugar de una app de adelanto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Las apps de adelanto están diseñadas para montos pequeños ($50 a $1,000) antes de tu próximo pago, mientras que los préstamos personales cubren montos mayores ($1,000 a $50,000+) con pagos mensuales fijos."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <style>
+    :root {
+      --brand-green: #10B981;
+      --brand-green-dark: #059669;
+      --brand-green-soft: #D1FAE5;
+      --brand-blue: #0EA5E9;
+      --brand-blue-dark: #0284C7;
+      --brand-navy: #0F2942;
+      --brand-navy-light: #1E3A5F;
+      --page-bg: #F4F7FA;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text-main: #0F2942;
+      --text-muted: #475569;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--page-bg);
+      color: var(--text-main);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .top-disclosure {
+      background: var(--brand-navy);
+      color: #E2E8F0;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
+
+    header {
+      background: var(--surface);
+      color: var(--brand-navy);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04);
+    }
+    .nav-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: -0.7px;
+      line-height: 1;
+    }
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-mark svg { width: 40px; height: 40px; display: block; }
+    .logo-wordmark .insta { color: var(--brand-green); }
+    .logo-wordmark .cash { color: var(--brand-navy); }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links a:hover { color: var(--brand-blue-dark); }
+    .lang-switch {
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      color: var(--brand-navy);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%);
+      color: #FFFFFF;
+      padding: 48px 20px 64px;
+    }
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(110, 231, 183, 0.45);
+      color: #A7F3D0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.8px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      color: #E2E8F0;
+      font-size: 16px;
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      color: #F8FAFC;
+    }
+    .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
+    .check-dot { color: var(--brand-green); font-weight: 800; }
+
+    .calc-card {
+      background: var(--surface);
+      color: var(--text-main);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24);
+    }
+    .calc-label { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .calc-amount {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin: 6px 0 14px;
+      letter-spacing: -1px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--brand-green);
+      height: 7px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .range-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      margin-bottom: 20px;
+    }
+    .calc-note {
+      background: var(--brand-green-soft);
+      color: var(--brand-navy);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 14px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: -28px auto 60px;
+      padding: 0 20px;
+    }
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--brand-blue-dark);
+      color: #FFFFFF;
+      border-color: var(--brand-blue-dark);
+    }
+    .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+
+    .offers-list { display: flex; flex-direction: column; gap: 18px; }
+    .offer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      position: relative;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .offer-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
+    .offer-card.featured { border: 2px solid var(--brand-green); }
+    .ribbon {
+      position: absolute;
+      top: -12px;
+      left: 24px;
+      background: var(--brand-green);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .offer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.6fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .brand-col h2 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
+    .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #E0F2FE;
+      color: #0369A1;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .metrics-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      background: #F8FAFC;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .metric-item span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+    .metric-item strong { font-size: 14px; font-weight: 800; color: var(--brand-navy); }
+
+    .bullets {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .bullets li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
+
+    .cta-col { text-align: center; }
+    .cta-btn {
+      display: block;
+      width: 100%;
+      background: var(--brand-blue);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 14px 20px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .cta-btn:hover { background: var(--brand-blue-dark); }
+    .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
+
+    .info-section {
+      margin-top: 44px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+    }
+    .info-section h2 { font-size: 24px; font-weight: 800; color: var(--brand-navy); margin-bottom: 20px; }
+    .faq-list { display: flex; flex-direction: column; gap: 14px; }
+    .faq-item {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .faq-item h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
+    .faq-item p { font-size: 14px; color: var(--text-muted); }
+
+    footer {
+      background: var(--brand-navy);
+      color: #E2E8F0;
+      padding: 44px 20px;
+      font-size: 13px;
+    }
+    .footer-inner { max-width: 1140px; margin: 0 auto; }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 24px;
+    }
+    footer .logo-wordmark .cash { color: #FFFFFF; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #E2E8F0; }
+    .footer-links a:hover { text-decoration: underline; }
+    .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
+
+    @media (max-width: 860px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .offer-grid { grid-template-columns: 1fr; }
+      .nav-links a:not(.lang-switch) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-disclosure">
+    Divulgación publicitaria: instacash es un directorio comparativo independiente y puede recibir compensación cuando haces clic en enlaces de socios. <a href="../legal.html#disclosure">Más información.</a>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo" aria-label="instacash Inicio">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+            <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
+          </svg>
+        </span>
+        <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="#ofertas">Comparar Opciones</a>
+        <a href="#preguntas">Preguntas Frecuentes</a>
+        <a href="../index.html" class="lang-switch">English (US)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">• Actualizado 2026 • Adelantos de Efectivo y Préstamos en EE. UU.</div>
+        <h1>Compara Apps de Adelanto de Efectivo y Préstamos Personales Rápidos</h1>
+        <p>Encuentra apps de adelanto de sueldo al 0% APR y préstamos personales con depósito el mismo día o al día siguiente hábil. Compara límites, tiempos de entrega y tarifas lado a lado.</p>
+        <div class="trust-pills">
+          <span><strong class="check-dot">✓</strong> Opciones sin verificación dura de crédito</span>
+          <span><strong class="check-dot">✓</strong> Transferencia instantánea disponible</span>
+          <span><strong class="check-dot">✓</strong> Tarifas transparentes</span>
+        </div>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-label">¿Cuánto efectivo necesitas?</div>
+        <div class="calc-amount" id="amountDisplay">$500</div>
+        <input type="range" id="amountSlider" min="50" max="5000" step="50" value="500" aria-label="Monto deseado" />
+        <div class="range-labels">
+          <span>$50</span>
+          <span>$1,000</span>
+          <span>$2,500</span>
+          <span>$5,000</span>
+        </div>
+        <div class="calc-note" id="calcSummary">Mostrando proveedores disponibles para $500</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" id="ofertas">
+    <div class="filter-bar">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Todos los Proveedores</button>
+        <button class="filter-btn" data-filter="instant">Minutos / Mismo Día</button>
+        <button class="filter-btn" data-filter="no-interest">Adelantos 0% APR</button>
+        <button class="filter-btn" data-filter="large">Hasta $5,000+</button>
+      </div>
+      <div class="match-count" id="matchCount">Mostrando 13 proveedores evaluados</div>
+    </div>
+
+    <div class="offers-list" id="offersContainer"></div>
+
+    <section class="info-section" id="preguntas">
+      <h2>Preguntas Frecuentes sobre Adelantos de Efectivo y Préstamos</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>¿Las apps de adelanto de efectivo hacen una verificación dura de crédito?</h3>
+          <p>La mayoría de las apps de adelanto de sueldo y efectivo no realizan una consulta dura de crédito. En su lugar, revisan los depósitos directos y los movimientos de tu cuenta bancaria conectada para calcular tu límite.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Qué tan rápido puedo recibir el dinero?</h3>
+          <p>Muchas apps ofrecen entrega instantánea en minutos mediante tarjeta de débito por una tarifa exprés opcional, mientras que las transferencias ACH estándar suelen tardar de 1 a 3 días hábiles sin costo adicional. Los préstamos personales suelen depositarse al siguiente día hábil tras la aprobación.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cuándo conviene un préstamo personal en lugar de una app de adelanto?</h3>
+          <p>Las apps de adelanto funcionan mejor para necesidades cortas antes del día de pago ($50 a $1,000). Si necesitas entre $1,000 y $50,000+ con cuotas mensuales fijas, un préstamo personal suele ser mejor opción.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+              <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
+            </svg>
+          </span>
+          <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">English</a>
+          <a href="../legal.html#disclosure">Divulgación Publicitaria</a>
+          <a href="../legal.html#non-lender">Aviso Legal</a>
+          <a href="../legal.html#privacy">Política de Privacidad</a>
+          <a href="../legal.html#terms">Términos y Condiciones</a>
+        </div>
+      </div>
+      <div class="legal-copy">
+        <p><strong>Divulgación de Afiliados:</strong> instacash es un sitio web comparativo independiente respaldado por publicidad y no emite préstamos ni adelantos directamente. Podemos recibir comisiones de referencia de los socios presentados.</p>
+        <p><strong>APR Representativo:</strong> Las apps de adelanto de sueldo suelen ofrecer 0% APR con propinas opcionales o tarifas de entrega rápida; los préstamos personales varían según perfil crediticio y prestamista (típicamente 6.10%–35.99% APR a 24–84 meses).</p>
+        <p>© 2026 instacash. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PARTNERS_ES = [
+      {
+        name: "EarnIn",
+        tagline: "Acceso rápido a tu salario ya ganado",
+        badge: "Selección Principal",
+        featured: true,
+        rating: "4.8 / 5",
+        maxAmount: 750,
+        amountLabel: "Hasta $750 / período de pago",
+        speedLabel: "Minutos (Lightning Speed)",
+        costLabel: "$0 tarifas obligatorias (propina opcional)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Sin verificación de crédito", "Sin intereses ni cargos por mora", "Transferencia instantánea disponible"],
+        url: "#"
+      },
+      {
+        name: "Dave ExtraCash",
+        tagline: "Adelantos rápidos y protección contra sobregiros",
+        badge: "App Muy Popular",
+        featured: false,
+        rating: "4.7 / 5",
+        maxAmount: 500,
+        amountLabel: "Hasta $500",
+        speedLabel: "En 1 hora (Express)",
+        costLabel: "0% APR (membresía + tarifa exprés)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Sin impacto en puntaje de crédito", "Pago automático en tu próximo día de cobro", "Entrega exprés opcional"],
+        url: "#"
+      },
+      {
+        name: "Brigit",
+        tagline: "Adelantos automáticos y constructor de crédito",
+        badge: "Sin Cargos por Mora",
+        featured: false,
+        rating: "4.6 / 5",
+        maxAmount: 500,
+        amountLabel: "$25 – $500 (según plan)",
+        speedLabel: "Instantáneo / Mismo día",
+        costLabel: "0% APR (aplica plan mensual)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Alertas automáticas de saldo bajo", "Extensiones flexibles de fecha de pago", "Herramientas para historial crediticio"],
+        url: "#"
+      },
+      {
+        name: "MoneyLion Instacash",
+        tagline: "Adelantos altos con opción sin cuota mensual",
+        badge: "Hasta $1,000 con Depósito Directo",
+        featured: false,
+        rating: "4.7 / 5",
+        maxAmount: 1000,
+        amountLabel: "Hasta $500 ($1,000 con RoarMoney)",
+        speedLabel: "Minutos (Turbo) o 1–3 días gratis",
+        costLabel: "0% APR • Nivel Core $0",
+        categories: ["instant", "no-interest"],
+        bullets: ["Sin consulta dura de crédito", "Entrega ACH estándar gratuita", "Límites mayores con depósitos recurrentes"],
+        url: "#"
+      },
+      {
+        name: "Klover",
+        tagline: "Adelantos de efectivo y aumentos por puntos",
+        badge: "Sin Verificación de Crédito",
+        featured: false,
+        rating: "4.5 / 5",
+        maxAmount: 400,
+        amountLabel: "Hasta $400",
+        speedLabel: "Instantáneo o 1–3 días",
+        costLabel: "0% APR (sin cuota mensual obligatoria)",
+        categories: ["instant", "no-interest"],
+        bullets: ["No requiere historial crediticio", "Acumula puntos para aumentar tu límite", "Pago sencillo al cobrar"],
+        url: "#"
+      },
+      {
+        name: "Albert",
+        tagline: "Adelantos instantáneos y ahorro inteligente",
+        badge: "Presupuesto + Adelanto",
+        featured: false,
+        rating: "4.5 / 5",
+        maxAmount: 250,
+        amountLabel: "Hasta $250",
+        speedLabel: "Instantáneo o ACH estándar",
+        costLabel: "0% APR (plan Genius opcional)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Sin verificación de crédito", "Alertas de gastos y ahorro", "Liquidación directa en día de pago"],
+        url: "#"
+      },
+      {
+        name: "Tilt (antes Empower)",
+        tagline: "Adelantos rápidos y ahorro automático",
+        badge: "Adelanto Rápido",
+        featured: false,
+        rating: "4.5 / 5",
+        maxAmount: 400,
+        amountLabel: "$10 – $400",
+        speedLabel: "Instantáneo o ACH estándar",
+        costLabel: "0% APR (prueba + cuota mensual)",
+        categories: ["instant", "no-interest"],
+        bullets: ["Sin verificación de crédito", "Solicitud móvil rápida", "Herramientas de ahorro automático"],
+        url: "#"
+      },
+      {
+        name: "Current",
+        tagline: "Depósito directo anticipado y adelanto de sueldo",
+        badge: "Cobra Hasta 2 Días Antes",
+        featured: false,
+        rating: "4.6 / 5",
+        maxAmount: 750,
+        amountLabel: "Hasta $750 (con depósito elegible)",
+        speedLabel: "Hasta 2 días antes",
+        costLabel: "0% APR en adelanto elegible",
+        categories: ["instant", "no-interest"],
+        bullets: ["Recibe tu sueldo hasta 2 días antes", "Sin consulta dura de crédito", "Reembolso rápido de retenciones"],
+        url: "#"
+      },
+      {
+        name: "Varo",
+        tagline: "Varo Advance para cuentas con depósito directo",
+        badge: "Adelanto Bancario",
+        featured: false,
+        rating: "4.5 / 5",
+        maxAmount: 500,
+        amountLabel: "$20 – $500",
+        speedLabel: "Instantáneo a cuenta Varo",
+        costLabel: "Tarifa fija por adelanto; 0% APR",
+        categories: ["instant", "no-interest"],
+        bullets: ["Hasta 30 días para pagar", "Depósito directo anticipado", "Sin revisión de crédito"],
+        url: "#"
+      },
+      {
+        name: "Upstart Personal Loans",
+        tagline: "Aprobaciones rápidas y depósito al día siguiente",
+        badge: "Ideal para $1,000 – $50,000",
+        featured: false,
+        rating: "4.8 / 5",
+        maxAmount: 50000,
+        amountLabel: "$1,000 – $75,000",
+        speedLabel: "Tan rápido como 1 día hábil",
+        costLabel: "APR fijo desde 6.10% – 35.99%",
+        categories: ["large"],
+        bullets: ["Verifica tu tasa en minutos (consulta suave)", "Evalúa empleo e historial", "Sin penalización por pago anticipado"],
+        url: "#"
+      },
+      {
+        name: "LendingTree",
+        tagline: "Compara múltiples préstamos personales a la vez",
+        badge: "Red de Prestamistas",
+        featured: false,
+        rating: "4.6 / 5",
+        maxAmount: 50000,
+        amountLabel: "$1,000 – $50,000+",
+        speedLabel: "Desde 1 día hábil",
+        costLabel: "APR est. ~5.99% – 35.99%",
+        categories: ["large"],
+        bullets: ["Un formulario compara varios prestamistas", "Consulta suave sin afectar tu puntaje", "Acepta distintos niveles de crédito"],
+        url: "#"
+      },
+      {
+        name: "SoFi Personal Loans",
+        tagline: "Depósito el mismo día y $0 tarifas obligatorias",
+        badge: "Depósito el Mismo Día",
+        featured: false,
+        rating: "4.8 / 5",
+        maxAmount: 100000,
+        amountLabel: "$5,000 – $100,000",
+        speedLabel: "Mismo día / Siguiente día hábil",
+        costLabel: "6.49% – 35.49% APR • $0 cargos",
+        categories: ["large"],
+        bullets: ["Sin comisión de apertura obligatoria", "Descuento de 0.25% con autopago", "Consulta suave para ver tasas"],
+        url: "#"
+      },
+      {
+        name: "Avant Personal Loans",
+        tagline: "Préstamos rápidos para crédito regular a bueno",
+        badge: "Crédito Regular",
+        featured: false,
+        rating: "4.5 / 5",
+        maxAmount: 35000,
+        amountLabel: "$2,000 – $35,000",
+        speedLabel: "Desde el siguiente día hábil",
+        costLabel: "APR desde 9.95% – 35.99%",
+        categories: ["large"],
+        bullets: ["Precalificación rápida en línea", "Plazos fijos de 24 a 60 meses", "Sin cargos por pago anticipado"],
+        url: "#"
+      }
+    ];
+
+    const slider = document.getElementById("amountSlider");
+    const amountDisplay = document.getElementById("amountDisplay");
+    const calcSummary = document.getElementById("calcSummary");
+    const offersContainer = document.getElementById("offersContainer");
+    const matchCount = document.getElementById("matchCount");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+
+    let activeCategory = "all";
+
+    function renderOffers() {
+      const desiredAmount = Number(slider.value);
+      amountDisplay.textContent = "$" + desiredAmount.toLocaleString();
+
+      const filtered = PARTNERS_ES.filter(p => {
+        const matchesCat = activeCategory === "all" || p.categories.includes(activeCategory);
+        const matchesAmount = desiredAmount <= p.maxAmount;
+        return matchesCat && matchesAmount;
+      });
+
+      calcSummary.textContent = `Mostrando ${filtered.length} proveedor${filtered.length === 1 ? "" : "es"} disponible${filtered.length === 1 ? "" : "s"} para $${desiredAmount.toLocaleString()}`;
+      matchCount.textContent = `Mostrando ${filtered.length} proveedor${filtered.length === 1 ? "" : "es"} evaluado${filtered.length === 1 ? "" : "s"}`;
+
+      if (filtered.length === 0) {
+        offersContainer.innerHTML = `<div class="offer-card"><p>Ningún proveedor coincide con ambos filtros para $${desiredAmount.toLocaleString()}. Baja el monto o selecciona "Todos los Proveedores".</p></div>`;
+        return;
+      }
+
+      offersContainer.innerHTML = filtered.map(p => `
+        <article class="offer-card ${p.featured ? "featured" : ""}">
+          ${p.badge ? `<div class="ribbon">${p.badge}</div>` : ""}
+          <div class="offer-grid">
+            <div class="brand-col">
+              <h2>${p.name}</h2>
+              <div class="brand-sub">${p.tagline}</div>
+              <div class="rating-badge">★ ${p.rating} Puntuación</div>
+            </div>
+
+            <div>
+              <div class="metrics-col">
+                <div class="metric-item"><span>Adelanto / Préstamo</span><strong>${p.amountLabel}</strong></div>
+                <div class="metric-item"><span>Velocidad</span><strong>${p.speedLabel}</strong></div>
+                <div class="metric-item"><span>APR y Tarifas</span><strong>${p.costLabel}</strong></div>
+              </div>
+              <ul class="bullets">
+                ${p.bullets.map(b => `<li>${b}</li>`).join("")}
+              </ul>
+            </div>
+
+            <div class="cta-col">
+              <a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">Ver Elegibilidad →</a>
+              <div class="cta-sub">En el sitio oficial de ${p.name}</div>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    slider.addEventListener("input", renderOffers);
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.filter;
+        renderOffers();
+      });
+    });
+
+    renderOffers();
+  </script>
+</body>
+</html>
