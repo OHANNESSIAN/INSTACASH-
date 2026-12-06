@@ -3,183 +3,265 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Legal Disclosures, Privacy Policy & Terms — InstaCash.com</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Legal Disclosures, Privacy Policy &amp; Terms — instacash</title>
+  <meta name="description" content="Advertiser disclosures, non-lender and APR notices, privacy policy, cookie policy, state privacy rights, and terms of use for instacash." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy: #0B192C;
-      --emerald: #00C853;
-      --slate-bg: #F4F7FA;
+      --brand-green: #10B981;
+      --brand-green-dark: #059669;
+      --brand-green-soft: #D1FAE5;
+      --brand-blue: #0EA5E9;
+      --brand-blue-dark: #0284C7;
+      --brand-navy: #0F2942;
+      --brand-navy-light: #1E3A5F;
+      --page-bg: #F4F7FA;
       --surface: #FFFFFF;
       --border: #E2E8F0;
-      --text-main: #0F172A;
-      --text-muted: #334155;
+      --text-main: #0F2942;
+      --text-muted: #475569;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
-    * { box-sizing: border-box; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--slate-bg);
+      background: var(--page-bg);
       color: var(--text-main);
-      line-height: 1.7;
-      margin: 0;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
-    header {
-      background: var(--navy);
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Top Return Bar */
+    .top-bar {
+      background: var(--brand-navy);
       color: #FFFFFF;
-      padding: 18px 20px;
-      position: sticky;
-      top: 0;
-      z-index: 40;
+      padding: 16px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
-    .nav-wrap {
-      max-width: 900px;
+    .top-bar-inner {
+      max-width: 920px;
       margin: 0 auto;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 12px;
     }
-    header a { color: var(--emerald); font-weight: 700; text-decoration: none; font-size: 15px; }
-    .toc {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 20px 0 28px;
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      color: #6EE7B7;
     }
-    .toc a {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--navy);
-      text-decoration: none;
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-    .toc a:hover { border-color: var(--navy); }
-    main {
-      max-width: 900px;
+    .back-link:hover { text-decoration: underline; }
+    .top-sub { font-size: 13px; color: #E2E8F0; }
+
+    /* Main Sheet */
+    .legal-wrap {
+      max-width: 920px;
       margin: 32px auto 64px;
+      padding: 0 20px;
+    }
+    .legal-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 36px 28px;
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
     }
-    h1 { font-size: 28px; color: var(--navy); margin-top: 0; margin-bottom: 6px; }
-    .meta { font-size: 13px; color: #64748B; margin-bottom: 18px; }
+    .brand-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 24px;
+      letter-spacing: -0.6px;
+      margin-bottom: 14px;
+    }
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-mark svg {
+      width: 36px;
+      height: 36px;
+      display: block;
+    }
+    .logo-wordmark .insta { color: var(--brand-green); }
+    .logo-wordmark .cash { color: var(--brand-navy); }
+
+    h1 {
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+      color: var(--brand-navy);
+      margin-bottom: 10px;
+    }
+    .meta-line {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Anchor Pills */
+    .toc-pills {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 20px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 36px;
+    }
+    .toc-pill {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid #CBD5E1;
+      color: var(--brand-navy);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+    .toc-pill:hover {
+      background: var(--brand-blue);
+      border-color: var(--brand-blue);
+      color: #FFFFFF;
+    }
+
+    /* Policy Sections */
+    section[id] {
+      scroll-margin-top: 24px;
+      padding-top: 24px;
+      margin-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    section[id]:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
     h2 {
       font-size: 20px;
-      color: var(--navy);
-      margin-top: 34px;
-      border-top: 1px solid var(--border);
-      padding-top: 24px;
-      scroll-margin-top: 76px;
+      font-weight: 800;
+      color: var(--brand-navy);
+      margin-bottom: 12px;
     }
-    h3 { font-size: 16px; color: var(--navy); margin-top: 18px; margin-bottom: 6px; }
-    p, li { color: var(--text-muted); font-size: 15px; }
-    ul { padding-left: 20px; }
+    p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    ul {
+      margin: 0 0 16px 20px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
     li { margin-bottom: 8px; }
-    footer {
-      background: var(--navy);
-      color: #94A3B8;
-      padding: 32px 20px;
-      font-size: 13px;
-      text-align: center;
+    strong { color: var(--brand-navy); }
+
+    @media (max-width: 640px) {
+      .legal-card { padding: 24px 20px; }
     }
-    footer a { color: #E2E8F0; text-decoration: underline; margin: 0 8px; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <a href="index.html">← Back to InstaCash.com Comparison Directory</a>
-      <span style="font-size:13px;color:#CBD5E1;">Legal &amp; Compliance Center</span>
+
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <a href="index.html" class="back-link">← Back to instacash Comparison Directory</a>
+      <div class="top-sub">Legal &amp; Compliance Center</div>
     </div>
-  </header>
+  </div>
 
-  <main>
-    <h1>Legal Disclosures, Privacy Policy &amp; Terms of Use</h1>
-    <div class="meta">Last Updated: December 5, 2026 • Applies to InstaCash.com</div>
+  <main class="legal-wrap">
+    <article class="legal-card">
+      <a href="index.html" class="brand-row" aria-label="instacash Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+            <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
+          </svg>
+        </span>
+        <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
+      </a>
 
-    <div class="toc">
-      <a href="#disclosure">1. Advertiser Disclosure</a>
-      <a href="#non-lender">2. Non-Lender &amp; APR Notice</a>
-      <a href="#privacy">3. Privacy Policy</a>
-      <a href="#cookies">4. Cookies &amp; Tracking</a>
-      <a href="#ccpa">5. U.S. State Privacy Rights</a>
-      <a href="#terms">6. Terms &amp; Conditions</a>
-      <a href="#liability">7. Disclaimers &amp; Liability</a>
-    </div>
+      <h1>Legal Disclosures, Privacy Policy &amp; Terms of Use</h1>
+      <div class="meta-line">Last Updated: December 6, 2026 • Applies to instacash (instacash.com)</div>
 
-    <h2 id="disclosure">1. Advertiser &amp; Material Connection Disclosure (FTC Compliance)</h2>
-    <p>InstaCash.com ("we," "us," or "our") operates as an independent, advertising-supported online comparison directory and informational publisher. In accordance with the Federal Trade Commission (FTC) Guides Concerning the Use of Endorsements and Testimonials in Advertising (16 C.F.R. Part 255), please note the following:</p>
-    <ul>
-      <li><strong>Financial Compensation:</strong> InstaCash.com may receive referral fees, affiliate commissions, or advertising compensation from third-party financial apps, earned-wage providers, lenders, and affiliate networks (such as Impact, CJ Affiliate, or FlexOffers) when you click outbound links or complete an action on a partner's website.</li>
-      <li><strong>Placement &amp; Ranking:</strong> Compensation received from partners may influence which providers appear on the site, the order in which they are listed, and badges such as "Editor's Top Pick" or "Featured."</li>
-      <li><strong>Incomplete Market Coverage:</strong> InstaCash.com does not list every cash advance app, bank, or personal loan provider available in the marketplace.</li>
-    </ul>
+      <nav class="toc-pills" aria-label="Legal sections">
+        <a href="#disclosure" class="toc-pill">1. Advertiser Disclosure</a>
+        <a href="#non-lender" class="toc-pill">2. Non-Lender &amp; APR Notice</a>
+        <a href="#privacy" class="toc-pill">3. Privacy Policy</a>
+        <a href="#cookies" class="toc-pill">4. Cookies &amp; Tracking</a>
+        <a href="#ccpa" class="toc-pill">5. U.S. State Privacy Rights</a>
+        <a href="#terms" class="toc-pill">6. Terms &amp; Conditions</a>
+      </nav>
 
-    <h2 id="non-lender">2. Non-Lender Status &amp; Representative APR / Fee Notice</h2>
-    <p><strong>InstaCash.com is NOT a lender, bank, credit union, financial advisor, or licensed loan broker.</strong> We do not originate loans, advance funds, verify employment, pull credit reports, or make credit or underwriting decisions.</p>
-    <ul>
-      <li><strong>Earned-Wage &amp; Cash Advance Apps:</strong> Providers offering paycheck or cash advances typically advertise 0% APR and no mandatory interest, but may charge monthly subscription fees ($1.00 to $14.99/month), optional express/instant debit transfer fees ($1.99 to $14.99 per transfer), or request optional user tips.</li>
-      <li><strong>Personal Loan Marketplaces:</strong> Personal loans offered through third-party lending partners generally feature Annual Percentage Rates (APRs) ranging from <strong>5.99% to 35.99%</strong> with repayment terms from <strong>61 days to 72 months</strong>, depending on creditworthiness, income, state of residence, and lender underwriting.</li>
-      <li><strong>Representative Example:</strong> Borrowing $2,000 for 24 months at a fixed 14.99% APR results in 24 monthly payments of $96.97, for a total repayment amount of $2,327.28 ($327.28 total interest).</li>
-      <li><strong>No Guarantee of Approval:</strong> Clicking "Check Eligibility" redirects you to the third-party provider's secure platform. Approval, advance limits, transfer times, and final terms are determined solely by that provider.</li>
-    </ul>
+      <section id="disclosure">
+        <h2>1. Advertiser Disclosure</h2>
+        <p><strong>instacash</strong> is an independent, advertising-supported comparison directory. When you click partner links, check eligibility, or complete a qualifying action on a third-party provider's website, we may receive an affiliate commission, referral fee, or marketing compensation.</p>
+        <p>Compensation from partners can influence which providers appear on the site, their placement order, or which offers are highlighted as featured. However, we aim to display clear, representative summaries of funding speed, limits, and fee structures so you can compare options side by side.</p>
+      </section>
 
-    <h2 id="privacy">3. Privacy Policy</h2>
-    <h3>Information We Do Not Collect</h3>
-    <p>InstaCash.com is designed as a privacy-first directory. We <strong>never</strong> ask for, collect, process, or store your Social Security Number (SSN), driver's license, bank account login credentials, routing/account numbers, or payment card details. Any inputs you adjust on our interactive cash-amount slider or filter buttons run locally inside your web browser and are not transmitted to a database.</p>
-    <h3>Information Automatically Collected</h3>
-    <p>When you visit InstaCash.com, our hosting and security infrastructure (Cloudflare) and standard web analytics may automatically log non-sensitive technical data, including your IP address, browser type, device category, operating system, referring URL, pages viewed, and timestamp, solely for security, bot mitigation, performance, and aggregated traffic measurement.</p>
-    <h3>Third-Party Websites</h3>
-    <p>When you click an outbound link to a financial provider, you leave InstaCash.com and enter that provider's website or mobile app. Any personal or financial information you submit on a third-party site is governed strictly by that provider's privacy policy and terms of service.</p>
+      <section id="non-lender">
+        <h2>2. Non-Lender &amp; APR Notice</h2>
+        <p><strong>instacash is not a lender, bank, credit union, or direct cash-advance issuer.</strong> We do not underwrite loans, approve or deny applications, set interest rates or fees, or collect Social Security Numbers on this site.</p>
+        <ul>
+          <li><strong>Earned-Wage &amp; Cash Advance Apps:</strong> Typically advertise 0% APR with optional tips, subscription/membership fees, or express/instant transfer fees repaid on your next payday or settlement date, subject to eligibility and state rules.</li>
+          <li><strong>Personal Loans:</strong> Offered by third-party lenders or lending networks; annual percentage rates (APRs) commonly range from approximately 6.99% to 35.99% with repayment terms often spanning 3 to 60 months depending on creditworthiness, loan amount, and applicable state law.</li>
+        </ul>
+        <p>Always review the exact loan agreement, fee schedule, and repayment terms directly with the provider before accepting funds.</p>
+      </section>
 
-    <h2 id="cookies">4. Cookies, Affiliate Attribution &amp; Tracking Technologies</h2>
-    <p>InstaCash.com and our affiliate network partners use standard cookies, pixels, and URL referral parameters (such as click IDs) to attribute outbound referrals when you click a partner link. These cookies do not contain your name, address, or financial credentials. You can block or clear cookies at any time through your browser settings.</p>
+      <section id="privacy">
+        <h2>3. Privacy Policy</h2>
+        <p>We respect your privacy. Because instacash operates as a comparison directory, you can browse offers and adjust the cash-need slider without submitting personal loan applications or Social Security Numbers directly to us.</p>
+        <p>When you visit our pages or click outbound links to a partner, standard technical and referral data (such as IP address, browser/device type, referrer URL, and outbound link click events) may be processed to maintain site security, measure referral attribution, and improve performance.</p>
+      </section>
 
-    <h2 id="ccpa">5. U.S. State Privacy Rights (CCPA / CPRA, VCDPA, CPA &amp; Similar Laws)</h2>
-    <p>Depending on your state of residence (including California, Virginia, Colorado, Connecticut, Texas, and Florida), you may have the right to request access to, deletion of, or information regarding personal data collected about you, as well as the right to opt out of the "sale" or "sharing" of personal information for cross-context behavioral advertising.</p>
-    <ul>
-      <li>InstaCash.com does not sell consumer financial profiles, SSNs, or lead forms.</li>
-      <li>You may exercise your opt-out rights by enabling the <strong>Global Privacy Control (GPC)</strong> signal in your browser or blocking third-party cookies.</li>
-    </ul>
+      <section id="cookies">
+        <h2>4. Cookies &amp; Tracking</h2>
+        <p>instacash and our affiliate/analytics partners may use cookies, local storage, pixels, or similar technologies to remember interface preferences, prevent abuse, and track whether an outbound click led to a partner conversion.</p>
+        <p>You can control or clear cookies through your browser settings at any time. Disabling cookies may affect affiliate attribution or certain browser-level preferences.</p>
+      </section>
 
-    <h2 id="terms">6. Terms &amp; Conditions of Use</h2>
-    <p>By accessing or using InstaCash.com, you agree to be bound by these Terms &amp; Conditions. If you do not agree, please discontinue use of the website.</p>
-    <ul>
-      <li><strong>Eligibility:</strong> InstaCash.com is intended solely for individuals who are at least 18 years of age and reside in jurisdictions where the listed financial services are legally permitted.</li>
-      <li><strong>Informational Purpose Only:</strong> Rates, advance limits, funding speeds, and eligibility criteria change frequently. While we strive to keep listings accurate, InstaCash.com makes no warranty that displayed figures match the final offer presented on a provider's website.</li>
-      <li><strong>Intellectual Property:</strong> All site design, layout, code, text, and the InstaCash.com brand are owned by InstaCash.com and protected by applicable copyright and trademark laws. Third-party company names, logos, and trademarks belong to their respective owners and are used strictly for nominative identification and comparison.</li>
-      <li><strong>Prohibited Conduct:</strong> You agree not to scrape, reverse-engineer, overload, or use automated bots to extract data from InstaCash.com or interfere with site security.</li>
-    </ul>
+      <section id="ccpa">
+        <h2>5. U.S. State Privacy Rights</h2>
+        <p>Depending on your state of residence (including California under the CCPA/CPRA, as well as Virginia, Colorado, Connecticut, Texas, and other states with comprehensive privacy laws), you may have rights to request access to, deletion of, or correction of certain personal information, and to opt out of targeted advertising or cross-context behavioral sharing.</p>
+        <p>If you broadcast a recognized opt-out preference signal (such as Global Privacy Control / GPC) in your browser, we treat it in accordance with applicable law where supported.</p>
+      </section>
 
-    <h2 id="liability">7. Disclaimer of Warranties, Limitation of Liability &amp; Governing Law</h2>
-    <ul>
-      <li><strong>No Financial or Legal Advice:</strong> Nothing on InstaCash.com constitutes financial, legal, tax, or credit counseling advice. Short-term advances and personal loans carry costs; borrow responsibly and review all disclosures before accepting funds.</li>
-      <li><strong>"As-Is" Disclaimer:</strong> InstaCash.com is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, express or implied.</li>
-      <li><strong>Limitation of Liability:</strong> To the fullest extent permitted by applicable law, InstaCash.com and its owners, officers, and affiliates shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising out of your use of this website or any transaction between you and a third-party provider.</li>
-      <li><strong>Governing Law:</strong> These Terms &amp; Conditions are governed by and construed in accordance with the laws of the State of Florida, United States, without regard to conflict-of-law principles.</li>
-    </ul>
+      <section id="terms">
+        <h2>6. Terms &amp; Conditions</h2>
+        <p>By accessing or using <strong>instacash</strong>, you agree to use the site for lawful, personal comparison purposes only and not to scrape, copy, or disrupt the service.</p>
+        <p>All provider limits, funding speeds, memberships, and APR figures are provided for general informational comparison and are subject to change without notice by third-party providers. instacash provides the site "as is" and "as available" without warranties of any kind, and is not liable for third-party offers, underwriting decisions, or external websites.</p>
+      </section>
+    </article>
   </main>
 
-  <footer>
-    <p>© 2026 InstaCash.com. All rights reserved.</p>
-    <p>
-      <a href="index.html">Home</a>
-      <a href="#disclosure">Advertiser Disclosure</a>
-      <a href="#privacy">Privacy Policy</a>
-      <a href="#terms">Terms &amp; Conditions</a>
-    </p>
-  </footer>
 </body>
 </html>
-
