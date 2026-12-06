@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Préstamos Personales Rápidos y el Mismo Día (2026) | instacash</title>
-  <meta name="description" content="Compara préstamos personales rápidos en EE. UU. de $1,000 a $50,000+ con consulta suave de crédito y depósito rápido. Revisa tasas APR, plazos y tiempos de entrega." />
+  <title>Préstamos Personales el Mismo Día o Siguiente Día (2026) — Compara Tasas | instacash</title>
+  <meta name="description" content="Compara préstamos personales rápidos en EE. UU. desde $1,000 hasta $50,000+. Revisa opciones como Upstart, LendingTree, SoFi y Avant por APR estimado, velocidad y precalificación." />
   <link rel="canonical" href="https://instacash.com/es/prestamos-personales.html" />
   <link rel="alternate" hreflang="es-US" href="https://instacash.com/es/prestamos-personales.html" />
   <link rel="alternate" hreflang="en-US" href="https://instacash.com/same-day-personal-loans.html" />
   <link rel="alternate" hreflang="x-default" href="https://instacash.com/same-day-personal-loans.html" />
-  <meta property="og:title" content="Préstamos Personales Rápidos y el Mismo Día (2026) | instacash" />
-  <meta property="og:description" content="Compara préstamos personales y redes de prestamistas por monto, velocidad de depósito y APR." />
+  <meta property="og:title" content="Préstamos Personales el Mismo Día o Siguiente Día (2026) — Compara Tasas | instacash" />
+  <meta property="og:description" content="Compara préstamos personales y plataformas con múltiples prestamistas por monto, velocidad y APR." />
   <meta property="og:url" content="https://instacash.com/es/prestamos-personales.html" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,10 +22,10 @@
       "@graph": [
         {
           "@type": "WebPage",
-          "name": "Préstamos Personales Rápidos en EE. UU.",
+          "name": "Préstamos Personales Rápidos Comparados",
           "url": "https://instacash.com/es/prestamos-personales.html",
           "inLanguage": "es-US",
-          "description": "Directorio comparativo de préstamos personales rápidos en Estados Unidos."
+          "description": "Directorio comparativo de préstamos personales rápidos y plataformas de precalificación."
         },
         {
           "@type": "FAQPage",
@@ -35,15 +35,23 @@
               "name": "¿Qué tan rápido se deposita un préstamo personal?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Muchos prestamistas en línea aprueban solicitudes en minutos y depositan los fondos tan pronto como al siguiente día hábil, o el mismo día en cuentas y prestamistas elegibles."
+                "text": "Muchos prestamistas en línea revisan solicitudes rápidamente y envían los fondos tan pronto como el siguiente día hábil tras la aprobación final, o el mismo día con entidades elegibles según verificación y horarios de corte."
               }
             },
             {
               "@type": "Question",
-              "name": "¿Ver mi tasa de préstamo personal afecta mi puntaje crediticio?",
+              "name": "¿Revisar mi tasa estimada afecta mi puntaje de crédito?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "La precalificación con consulta suave (soft pull) permite ver ofertas estimadas sin afectar tu puntaje de crédito. Una consulta dura suele ocurrir solo si decides formalizar una oferta."
+                "text": "Precalificar con una consulta suave de crédito te permite ver tasas estimadas sin afectar tu puntaje. Una consulta dura suele ocurrir solo si aceptas una oferta y completas la evaluación final."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué montos y plazos suelen ofrecer los préstamos personales?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los préstamos personales suelen ir de $1,000 a $50,000 o más con pagos mensuales fijos y plazos habituales de 12 a 60 meses, según tu perfil crediticio, ingresos y elegibilidad por estado."
               }
             }
           ]
@@ -236,6 +244,39 @@
       margin: -28px auto 60px;
       padding: 0 20px;
     }
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--brand-blue-dark);
+      color: #FFFFFF;
+      border-color: var(--brand-blue-dark);
+    }
+    .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+
     .offers-list { display: flex; flex-direction: column; gap: 18px; }
     .offer-card {
       background: var(--surface);
@@ -403,6 +444,7 @@
       </a>
       <nav class="nav-links">
         <a href="index.html">Inicio Español</a>
+        <a href="apps-de-adelanto.html">Apps de Adelanto</a>
         <a href="prestamos-personales.html" class="active-link">Préstamos Personales</a>
         <a href="../same-day-personal-loans.html" class="lang-switch">English</a>
       </nav>
@@ -413,55 +455,69 @@
     <div class="hero-inner">
       <div>
         <div class="breadcrumb"><a href="index.html">Inicio</a> &rsaquo; Préstamos Personales Rápidos</div>
-        <div class="hero-tag">• Comparativa 2026 • Montos de $1,000 a $50,000+</div>
-        <h1>Préstamos Personales Rápidos y el Mismo Día en EE. UU.</h1>
-        <p>Compara préstamos personales en línea y redes de prestamistas con precalificación de consulta suave. Revisa montos, velocidad de depósito y rangos de APR antes de solicitar.</p>
+        <div class="hero-tag">• Comparativa 2026 • Préstamos Personales $1,000 – $50,000+</div>
+        <h1>Préstamos Personales Rápidos Comparados</h1>
+        <p>Compara préstamos personales y redes de prestamistas para montos mayores, consolidación o gastos urgentes—con consulta suave para precalificar y pagos mensuales fijos.</p>
         <div class="trust-pills">
-          <span><strong class="check-dot">✓</strong> Consulta Suave para Ver Tasas</span>
-          <span><strong class="check-dot">✓</strong> Pagos Mensuales Fijos</span>
+          <span><strong class="check-dot">✓</strong> Consulta Suave para Precalificar</span>
+          <span><strong class="check-dot">✓</strong> Cuotas Mensuales Fijas</span>
           <span><strong class="check-dot">✓</strong> Depósito Rápido Tras Aprobación</span>
         </div>
       </div>
 
       <div class="calc-card">
-        <div class="calc-label">¿Qué monto de préstamo buscas?</div>
+        <div class="calc-label">¿Cuánto deseas solicitar?</div>
         <div class="calc-amount" id="amountDisplay">$5,000</div>
-        <input type="range" id="amountSlider" min="1000" max="50000" step="500" value="5000" aria-label="Monto deseado del préstamo" />
+        <input type="range" id="amountSlider" min="1000" max="50000" step="500" value="5000" aria-label="Monto deseado del préstamo personal" />
         <div class="range-labels">
           <span>$1,000</span>
           <span>$10,000</span>
           <span>$25,000</span>
           <span>$50,000</span>
         </div>
-        <div class="calc-note" id="calcSummary">Mostrando opciones para $5,000</div>
+        <div class="calc-note" id="calcSummary">Mostrando opciones de préstamo personal para $5,000</div>
       </div>
     </div>
   </section>
 
   <main class="container">
+    <div class="filter-bar">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Todas las Opciones</button>
+        <button class="filter-btn" data-filter="multi-lender">Múltiples Prestamistas</button>
+        <button class="filter-btn" data-filter="low-fee">$0 Comisión de Apertura</button>
+      </div>
+      <div class="match-count" id="matchCount">Mostrando 4 opciones de préstamo personal</div>
+    </div>
+
     <div class="offers-list" id="offersContainer"></div>
 
     <section class="info-section">
-      <h2>¿Cuándo Conviene un Préstamo Personal Rápido?</h2>
-      <p class="lead">Los préstamos personales en línea están diseñados para montos mayores (normalmente desde $1,000 hasta $50,000 o más) con plazos fijos y cuotas mensuales estables. Muchos prestamistas permiten revisar tasas estimadas mediante una consulta suave (soft pull) que no afecta tu puntaje crediticio.</p>
+      <h2>¿Cuándo Conviene un Préstamo Personal Frente a una App de Adelanto?</h2>
+      <p class="lead">Las apps de adelanto son útiles para cubrir diferencias menores antes de tu próximo pago (a menudo de $50 a $1,000). Cuando necesitas entre $1,000 y $50,000+ o prefieres dividir el pago en cuotas mensuales fijas, un préstamo personal suele ser más adecuado—siempre revisando el APR, comisiones de apertura y costo total.</p>
 
       <div class="faq-list" id="faq">
         <div class="faq-item">
           <h3>¿Qué tan rápido se deposita un préstamo personal?</h3>
-          <p>Muchos prestamistas en línea aprueban solicitudes en minutos y envían los fondos tan pronto como al siguiente día hábil, o el mismo día en opciones y cuentas elegibles, dependiendo de tu banco y hora de aprobación.</p>
+          <p>Muchos prestamistas en línea dan respuesta rápida y envían los fondos tan pronto como el siguiente día hábil tras la verificación final, o el mismo día con entidades elegibles según horarios y verificación.</p>
         </div>
         <div class="faq-item">
-          <h3>¿Ver mi tasa de préstamo personal afecta mi puntaje crediticio?</h3>
-          <p>Revisar ofertas estimadas mediante consulta suave no afecta tu puntaje de crédito. Solo si aceptas una oferta y avanzas con la formalización final puede realizarse una verificación crediticia más profunda según el prestamista.</p>
+          <h3>¿Revisar mi tasa estimada afecta mi puntaje de crédito?</h3>
+          <p>Consultar tasas estimadas mediante una consulta suave no afecta tu puntaje crediticio. Una consulta dura suele ocurrir solo cuando aceptas una oferta y avanzas a la aprobación final.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Qué montos y plazos suelen ofrecer los préstamos personales?</h3>
+          <p>Por lo general van de $1,000 a $50,000+ con pagos mensuales fijos en plazos habituales de 12 a 60 meses, según tu historial crediticio, ingresos y elegibilidad por estado.</p>
         </div>
       </div>
     </section>
 
     <section class="info-section">
-      <h2>Explora Más Opciones en instacash</h2>
+      <h2>Explora Otras Opciones Rápidas</h2>
       <div class="related-links">
-        <a href="index.html" class="related-pill">Todos los Adelantos y Préstamos (Español) &rarr;</a>
-        <a href="../cash-advance-apps.html" class="related-pill">Best Cash Advance Apps (English) &rarr;</a>
+        <a href="index.html" class="related-pill">Todas las Opciones en Español &rarr;</a>
+        <a href="apps-de-adelanto.html" class="related-pill">Mejores Apps de Adelanto de Efectivo (0% APR) &rarr;</a>
+        <a href="../same-day-personal-loans.html" class="related-pill">Same-Day Personal Loans (English) &rarr;</a>
       </div>
     </section>
   </main>
@@ -483,14 +539,15 @@
         </div>
         <div class="footer-links">
           <a href="index.html">Inicio Español</a>
+          <a href="apps-de-adelanto.html">Apps de Adelanto</a>
           <a href="../index.html">English Home</a>
           <a href="../legal.html#disclosure">Divulgación Publicitaria</a>
           <a href="../legal.html#non-lender">Aviso Legal y APR</a>
         </div>
       </div>
       <div class="legal-copy">
-        <p><strong>Divulgación de Afiliados:</strong> instacash es un directorio comparativo independiente y no emite préstamos directamente. Podemos recibir comisiones de referencia cuando haces clic en enlaces de socios.</p>
-        <p><strong>APR Representativo:</strong> Las tasas APR de préstamos personales varían según perfil crediticio, plazo, monto y prestamista (típicamente 5.99%–35.99% APR).</p>
+        <p><strong>Divulgación de Afiliados:</strong> instacash es un directorio comparativo independiente financiado por publicidad y no emite préstamos, líneas de crédito ni adelantos directamente.</p>
+        <p><strong>APR y Plazos Representativos:</strong> Los APR de préstamos personales suelen ir de 5.99% a 35.99% con plazos habituales de 12 a 60 meses, según perfil crediticio, monto, estado y prestamista.</p>
         <p>© 2026 instacash. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -500,54 +557,58 @@
     const LOANS_ES = [
       {
         name: "Upstart Personal Loans",
-        tagline: "Aprobaciones rápidas y depósito al siguiente día hábil",
+        tagline: "Respuesta Rápida y Fondos el Siguiente Día Hábil",
         badge: "Destacado",
         featured: true,
         rating: "4.8 / 5",
         maxAmount: 50000,
         amountLabel: "$1,000 – $50,000",
-        speedLabel: "Siguiente día hábil",
-        costLabel: "APR fijo desde 7.80% – 35.99%",
-        bullets: ["Consulta suave en minutos", "Evalúa empleo e historial", "Sin penalización por pago anticipado"],
+        speedLabel: "Siguiente Día Hábil",
+        costLabel: "APR fijo 7.80% – 35.99%",
+        tags: [],
+        bullets: ["Consulta suave en minutos", "Evalúa empleo y estudios", "Sin penalidad por pago anticipado"],
         url: "#"
       },
       {
         name: "LendingTree",
-        tagline: "Compara múltiples ofertas de préstamos a la vez",
-        badge: "Red de Prestamistas",
+        tagline: "Compara Varias Ofertas de Préstamos en un Formulario",
+        badge: "Múltiples Prestamistas",
         featured: false,
         rating: "4.6 / 5",
         maxAmount: 50000,
         amountLabel: "$1,000 – $50,000+",
-        speedLabel: "Desde 1 día hábil",
+        speedLabel: "Desde 1 Día Hábil",
         costLabel: "APR est. ~5.99% – 35.99%",
-        bullets: ["Una solicitud para varios prestamistas", "Consulta suave para comparar", "Diversos perfiles crediticios"],
+        tags: ["multi-lender"],
+        bullets: ["Una solicitud para múltiples opciones", "Consulta suave inicial", "Amplio rango crediticio"],
         url: "#"
       },
       {
         name: "SoFi Personal Loans",
-        tagline: "Préstamos rápidos sin comisión de apertura obligatoria",
+        tagline: "Montos Altos Sin Comisión de Apertura",
         badge: "$0 Comisión de Apertura",
         featured: false,
         rating: "4.8 / 5",
         maxAmount: 100000,
         amountLabel: "$5,000 – $100,000",
-        speedLabel: "Mismo día / Siguiente día hábil",
-        costLabel: "6.49% – 35.49% APR • $0 cargos",
-        bullets: ["Sin comisión de apertura obligatoria", "Descuento con autopago", "Consulta suave para ver tasas"],
+        speedLabel: "Mismo Día / Siguiente Día Hábil",
+        costLabel: "$0 apertura o cargos por mora",
+        tags: ["low-fee"],
+        bullets: ["Sin comisión de apertura", "Descuento opcional con autopago", "Consulta suave para ver tasas"],
         url: "#"
       },
       {
         name: "Avant Personal Loans",
-        tagline: "Préstamos en línea para crédito regular a bueno",
-        badge: "Depósito Rápido",
+        tagline: "Préstamos Personales Ágiles en Línea",
+        badge: "Fondos Rápidos",
         featured: false,
         rating: "4.5 / 5",
         maxAmount: 35000,
         amountLabel: "$2,000 – $35,000",
-        speedLabel: "Desde el siguiente día hábil",
+        speedLabel: "Desde el Siguiente Día Hábil",
         costLabel: "APR desde 9.95% – 35.99%",
-        bullets: ["Precalificación rápida en línea", "Cuotas fijas mensuales", "Sin cargos por pago anticipado"],
+        tags: [],
+        bullets: ["Precalificación rápida en línea", "Cuotas mensuales fijas", "Sin penalidad por pago anticipado"],
         url: "#"
       }
     ];
@@ -556,13 +617,28 @@
     const amountDisplay = document.getElementById("amountDisplay");
     const calcSummary = document.getElementById("calcSummary");
     const offersContainer = document.getElementById("offersContainer");
+    const matchCount = document.getElementById("matchCount");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+
+    let activeFilter = "all";
 
     function renderLoans() {
       const desiredAmount = Number(slider.value);
       amountDisplay.textContent = "$" + desiredAmount.toLocaleString();
 
-      const filtered = LOANS_ES.filter(p => desiredAmount <= p.maxAmount);
+      const filtered = LOANS_ES.filter(p => {
+        const matchesFilter = activeFilter === "all" || p.tags.includes(activeFilter);
+        const matchesAmount = desiredAmount <= p.maxAmount;
+        return matchesFilter && matchesAmount;
+      });
+
       calcSummary.textContent = `Mostrando ${filtered.length} opción${filtered.length === 1 ? "" : "es"} para $${desiredAmount.toLocaleString()}`;
+      matchCount.textContent = `Mostrando ${filtered.length} opción${filtered.length === 1 ? "" : "es"} de préstamo personal`;
+
+      if (filtered.length === 0) {
+        offersContainer.innerHTML = `<div class="offer-card"><p>Ninguna opción coincide con ambos filtros para $${desiredAmount.toLocaleString()}. Baja el monto o selecciona "Todas las Opciones".</p></div>`;
+        return;
+      }
 
       offersContainer.innerHTML = filtered.map(p => `
         <article class="offer-card ${p.featured ? "featured" : ""}">
@@ -571,13 +647,13 @@
             <div class="brand-col">
               <h2>${p.name}</h2>
               <div class="brand-sub">${p.tagline}</div>
-              <div class="rating-badge">★ ${p.rating} Puntuación</div>
+              <div class="rating-badge">★ ${p.rating} Calificación</div>
             </div>
 
             <div>
               <div class="metrics-col">
                 <div class="metric-item"><span>Monto</span><strong>${p.amountLabel}</strong></div>
-                <div class="metric-item"><span>Velocidad</span><strong>${p.speedLabel}</strong></div>
+                <div class="metric-item"><span>Depósito</span><strong>${p.speedLabel}</strong></div>
                 <div class="metric-item"><span>APR y Tarifas</span><strong>${p.costLabel}</strong></div>
               </div>
               <ul class="bullets">
@@ -587,7 +663,7 @@
 
             <div class="cta-col">
               <a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">Ver Elegibilidad →</a>
-              <div class="cta-sub">En el sitio oficial de ${p.name}</div>
+              <div class="cta-sub">En el sitio seguro de ${p.name}</div>
             </div>
           </div>
         </article>
@@ -595,6 +671,15 @@
     }
 
     slider.addEventListener("input", renderLoans);
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderLoans();
+      });
+    });
+
     renderLoans();
   </script>
 </body>
