@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>instacash — Instant Cash Advance Apps &amp; Same-Day Personal Loans Compared</title>
   <meta name="description" content="Compare top instant cash advance apps, 0% APR earned-wage platforms, and same-day personal loans. Check funding speed, limits, and fees side by side." />
+  <link rel="canonical" href="https://instacash.com/" />
+  <meta property="og:title" content="instacash — Instant Cash Advance Apps &amp; Same-Day Personal Loans Compared" />
+  <meta property="og:description" content="Compare top instant cash advance apps, 0% APR earned-wage platforms, and same-day personal loans side by side." />
+  <meta property="og:url" content="https://instacash.com/" />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -141,7 +146,7 @@
     }
     .logo-wordmark .insta { color: var(--brand-green); }
     .logo-wordmark .cash { color: var(--brand-navy); }
-    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
     .nav-links a:hover { color: var(--brand-blue-dark); }
 
     /* Hero & Interactive Slider */
@@ -359,7 +364,7 @@
     .cta-btn:hover { background: var(--brand-blue-dark); }
     .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
 
-    /* Info & FAQ Sections */
+    /* Info, Category Hub & FAQ Sections */
     .info-section {
       margin-top: 44px;
       background: var(--surface);
@@ -394,6 +399,30 @@
     }
     .step-box h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
     .step-box p { font-size: 14px; color: var(--text-muted); }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .category-card {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .category-card:hover {
+      border-color: var(--brand-blue);
+      transform: translateY(-2px);
+    }
+    .category-card h3 { font-size: 16px; font-weight: 800; color: var(--brand-navy); margin-bottom: 6px; }
+    .category-card p { font-size: 13px; color: var(--text-muted); }
+    .category-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); }
 
     .faq-list { display: flex; flex-direction: column; gap: 14px; }
     .faq-item {
@@ -465,9 +494,10 @@
       </a>
       <nav class="nav-links">
         <a href="#offers">Compare Providers</a>
-        <a href="#how-it-works">How It Works</a>
+        <a href="cash-advance-apps.html">Cash Advance Apps</a>
+        <a href="same-day-personal-loans.html">Personal Loans</a>
+        <a href="early-payday-apps.html">Early Payday</a>
         <a href="#faq">FAQs</a>
-        <a href="legal.html#disclosure">Advertiser Disclosure</a>
       </nav>
     </div>
   </header>
@@ -512,6 +542,33 @@
     </div>
 
     <div class="offers-list" id="offersContainer"></div>
+
+    <section class="info-section" id="categories">
+      <h2>Browse by Fast Cash &amp; Loan Category</h2>
+      <div class="category-grid">
+        <a href="cash-advance-apps.html" class="category-card">
+          <div>
+            <h3>Best Cash Advance Apps</h3>
+            <p>Compare 0% APR earned-wage and paycheck advance apps from $50 to $1,000 with no hard credit check.</p>
+          </div>
+          <span class="category-link">Compare Cash Advance Apps &rarr;</span>
+        </a>
+        <a href="same-day-personal-loans.html" class="category-card">
+          <div>
+            <h3>Same-Day &amp; Next-Day Personal Loans</h3>
+            <p>Explore $1,000 to $50,000+ personal loans and lending marketplaces with soft-pull prequalification.</p>
+          </div>
+          <span class="category-link">Compare Personal Loans &rarr;</span>
+        </a>
+        <a href="early-payday-apps.html" class="category-card">
+          <div>
+            <h3>Early Direct Deposit Apps</h3>
+            <p>Get paid up to 2 days early with qualifying direct deposits plus mid-cycle cash backup options.</p>
+          </div>
+          <span class="category-link">Compare Early Payday Apps &rarr;</span>
+        </a>
+      </div>
+    </section>
 
     <section class="info-section" id="how-it-works">
       <h2>How instacash Helps You Compare Fast Cash &amp; Loans</h2>
@@ -573,6 +630,9 @@
           <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
         </div>
         <div class="footer-links">
+          <a href="cash-advance-apps.html">Cash Advance Apps</a>
+          <a href="same-day-personal-loans.html">Personal Loans</a>
+          <a href="early-payday-apps.html">Early Payday</a>
           <a href="legal.html#disclosure">Advertiser Disclosure</a>
           <a href="legal.html#non-lender">Non-Lender &amp; APR Notice</a>
           <a href="legal.html#privacy">Privacy Policy</a>
