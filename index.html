@@ -149,8 +149,18 @@
     }
     .logo-wordmark .insta { color: var(--brand-green); }
     .logo-wordmark .cash { color: var(--brand-navy); }
-    .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
     .nav-links a:hover { color: var(--brand-blue-dark); }
+    .lang-switch {
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      color: var(--brand-navy);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .lang-switch:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
 
     /* Hero & Interactive Slider */
     .hero {
@@ -471,7 +481,7 @@
     @media (max-width: 860px) {
       .hero-inner { grid-template-columns: 1fr; }
       .offer-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+      .nav-links a:not(.lang-switch) { display: none; }
     }
   </style>
 </head>
@@ -501,6 +511,7 @@
         <a href="same-day-personal-loans.html">Personal Loans</a>
         <a href="early-payday-apps.html">Early Payday</a>
         <a href="#faq">FAQs</a>
+        <a href="es/" class="lang-switch">Español (US)</a>
       </nav>
     </div>
   </header>
@@ -633,6 +644,7 @@
           <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
         </div>
         <div class="footer-links">
+          <a href="es/">Español (US)</a>
           <a href="cash-advance-apps.html">Cash Advance Apps</a>
           <a href="same-day-personal-loans.html">Personal Loans</a>
           <a href="early-payday-apps.html">Early Payday</a>
