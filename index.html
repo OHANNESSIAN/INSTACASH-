@@ -29,21 +29,48 @@
     "@graph": [
       {
         "@type": "Organization",
+        "@id": "https://instacash.com/#organization",
         "name": "instacash",
         "url": "https://instacash.com/",
         "logo": "https://instacash.com/logo.png",
+        "email": "editorial@instacash.com",
         "description": "Independent U.S. comparison directory for personal loans, digital banking, and credit monitoring tools."
       },
       {
+        "@type": "WebSite",
+        "@id": "https://instacash.com/#website",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://instacash.com/about.html#author",
+        "name": "Patrick Ohannessian",
+        "jobTitle": "Founder & Editorial Lead",
+        "url": "https://instacash.com/about.html",
+        "worksFor": {
+          "@id": "https://instacash.com/#organization"
+        }
+      },
+      {
         "@type": "WebPage",
+        "@id": "https://instacash.com/#webpage",
         "name": "instacash — Compare Personal Loans, Banking & Credit Tools",
         "url": "https://instacash.com/",
         "dateModified": "2026-12-08",
         "inLanguage": "en-US",
+        "author": {
+          "@id": "https://instacash.com/about.html#author"
+        },
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        },
         "isPartOf": {
-          "@type": "WebSite",
-          "name": "instacash",
-          "url": "https://instacash.com/"
+          "@id": "https://instacash.com/#website"
         }
       },
       {
@@ -115,6 +142,7 @@
     html { scroll-behavior: smooth; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
+    [hidden] { display: none !important; }
     .top-disclosure { background: var(--brand-navy); color: #E2E8F0; font-size: 12px; text-align: center; padding: 8px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
     .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
     header { background: var(--surface); color: var(--brand-navy); position: sticky; top: 0; z-index: 50; border-bottom: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04); }
@@ -153,20 +181,24 @@
     .trust-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; box-shadow: var(--shadow); margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text-muted); }
     .trust-bar strong { color: var(--brand-navy); }
     .trust-bar a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
-    .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn { border: 1px solid var(--border); background: #F8FAFC; color: var(--text-muted); font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
     .filter-btn[aria-pressed="true"], .filter-btn:hover { background: var(--brand-blue-dark); color: #FFFFFF; border-color: var(--brand-blue-dark); }
     .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
-    .group-heading { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
-    .group-heading:first-child { margin-top: 4px; }
+    .directory-notice { background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; font-size: 13px; color: var(--text-muted); margin-bottom: 22px; }
+    .group-header { margin: 28px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--border); }
+    .group-header:first-child { margin-top: 4px; }
+    .group-header h2 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
+    .group-header p { font-size: 13px; color: var(--text-muted); }
     .offers-list { display: flex; flex-direction: column; gap: 16px; }
     .offer-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); position: relative; transition: transform 0.15s ease, border-color 0.15s ease; }
     .offer-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
-    .offer-card.sponsored-top { border: 2px solid var(--brand-green); }
+    .offer-card.sponsored-card { border: 2px solid var(--brand-green); }
     .ribbon { position: absolute; top: -11px; left: 22px; background: #E2E8F0; color: var(--brand-navy); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 11px; border-radius: 999px; }
-    .offer-card.sponsored-top .ribbon { background: var(--brand-green-soft); color: var(--brand-navy); border: 1px solid var(--brand-green); }
-    .offer-grid { display: grid; grid-template-columns: 1.2fr 1.6fr 1fr; gap: 22px; align-items: center; }
+    .offer-card.sponsored-card .ribbon { background: var(--brand-green-soft); color: var(--brand-navy); border: 1px solid var(--brand-green); }
+    .offer-grid { display: grid; grid-template-columns: 1.2fr 1.8fr; gap: 22px; align-items: center; }
+    .offer-grid.has-cta { grid-template-columns: 1.2fr 1.6fr 1fr; }
     .brand-col h3 { font-size: 19px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
     .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
     .cat-pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
@@ -178,12 +210,8 @@
     .caution-note { margin-top: 10px; font-size: 12px; color: #7C2D12; background: #FFF7ED; border: 1px solid #FED7AA; padding: 8px 11px; border-radius: 8px; }
     .cta-col { text-align: center; }
     .cta-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; background: var(--brand-blue); color: #FFFFFF; font-family: inherit; font-weight: 800; font-size: 14px; padding: 13px 18px; border-radius: 10px; border: none; transition: background 0.15s ease; }
-    .cta-btn:hover:not(:disabled) { background: var(--brand-blue-dark); cursor: pointer; }
-    .cta-btn:disabled, .cta-btn.is-pending { background: #CBD5E1; color: #334155; cursor: not-allowed; }
+    .cta-btn:hover { background: var(--brand-blue-dark); }
     .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 7px; }
-    .toggle-wrap { text-align: center; margin-top: 22px; }
-    .toggle-btn { background: var(--surface); border: 1px solid var(--brand-navy); color: var(--brand-navy); font-family: inherit; font-size: 14px; font-weight: 700; padding: 11px 22px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
-    .toggle-btn:hover { background: var(--brand-navy); color: #FFFFFF; }
     .info-section { margin-top: 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 26px; }
     .info-section h2 { font-size: 23px; font-weight: 800; color: var(--brand-navy); margin-bottom: 12px; }
     .info-section > p { font-size: 14px; color: var(--text-muted); margin-bottom: 18px; }
@@ -216,9 +244,10 @@
     .footer-links { display: flex; flex-wrap: wrap; gap: 18px; color: #E2E8F0; }
     .footer-links a:hover { text-decoration: underline; }
     .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
+    .legal-copy a { color: #6EE7B7; text-decoration: underline; }
     @media (max-width: 860px) {
       .hero-inner { grid-template-columns: 1fr; }
-      .offer-grid { grid-template-columns: 1fr; }
+      .offer-grid, .offer-grid.has-cta { grid-template-columns: 1fr; }
       .metrics-col { grid-template-columns: 1fr; }
       .nav-links a:not(.lang-switch):not(.nav-cta) { display: none; }
       .comp-table thead { display: none; }
@@ -231,7 +260,7 @@
 </head>
 <body>
   <div class="top-disclosure">
-    Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="legal.html#disclosure">Learn more.</a>
+    Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="/legal.html#disclosure">Learn more.</a>
   </div>
   <header>
     <div class="nav-wrap">
@@ -248,12 +277,12 @@
         <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
       </a>
       <nav class="nav-links">
-        <a href="cash-advance-apps.html">Cash Advance Apps</a>
-        <a href="same-day-personal-loans.html">Personal Loans</a>
-        <a href="early-payday-apps.html">Early Payday</a>
+        <a href="/cash-advance-apps.html">Cash Advance Apps</a>
+        <a href="/same-day-personal-loans.html">Personal Loans</a>
+        <a href="/early-payday-apps.html">Early Payday</a>
         <a href="#faq">FAQs</a>
         <a href="#offers" class="nav-cta">Compare</a>
-        <a href="es/" class="lang-switch">Español (US)</a>
+        <a href="/es/" class="lang-switch">Español (US)</a>
       </nav>
     </div>
   </header>
@@ -265,30 +294,30 @@
         <h1>Compare Personal Loans, Digital Banking &amp; Credit Tools</h1>
         <p>Evaluate U.S. personal loan marketplaces, online banking accounts, debit and credit cards, and credit monitoring services side by side before you apply.</p>
         <div class="trust-pills">
-          <span><strong class="check-dot">✓</strong> Soft-Pull Check Options Available</span>
+          <span><strong class="check-dot">✓</strong> Soft-Pull Check Options on Select Loan Listings</span>
           <span><strong class="check-dot">✓</strong> Provider-Set Rates &amp; Terms</span>
           <span><strong class="check-dot">✓</strong> Independent Comparison Directory</span>
         </div>
       </div>
       <div class="calc-card">
-        <div class="calc-label">Filter by target financing amount</div>
+        <div class="calc-label">Filter loans by target amount</div>
         <div class="calc-amount" id="amountDisplay">$2,500</div>
-        <input type="range" id="amountSlider" min="500" max="50000" step="500" value="2500" aria-label="Target financing amount" />
+        <input type="range" id="amountSlider" min="500" max="50000" step="500" value="2500" aria-label="Filter loans by target amount" />
         <div class="range-ticks" aria-hidden="true">
           <span>$500</span>
           <span>$10,000</span>
           <span>$25,000</span>
           <span>$50,000</span>
         </div>
-        <div class="calc-note" id="calcSummary">Showing providers matching $2,500</div>
+        <div class="calc-note" id="calcSummary" aria-live="polite">Showing 3 loan options at $2,500 (other categories always shown)</div>
       </div>
     </div>
   </section>
 
   <main class="container" id="offers">
     <div class="trust-bar">
-      <div><strong>Compiled by Patrick Ohannessian, Editorial Lead • InstaCash Editorial</strong> • Last reviewed: December 8, 2026. <a href="legal.html#disclosure">About &amp; methodology</a></div>
-      <div>Not a lender or bank. <a href="legal.html#disclosure">Advertiser disclosure</a></div>
+      <div><strong>Written by <a href="/about.html">Patrick Ohannessian</a>, Founder &amp; Editorial Lead</strong> • Last reviewed: December 8, 2026. <a href="/about.html">About &amp; methodology</a></div>
+      <div>Not a lender or bank. <a href="/legal.html#disclosure">Advertiser disclosure</a></div>
     </div>
 
     <div class="filter-bar">
@@ -298,13 +327,21 @@
         <button type="button" class="filter-btn" data-filter="banking" aria-pressed="false">Banking &amp; Cards</button>
         <button type="button" class="filter-btn" data-filter="credit" aria-pressed="false">Credit &amp; Tax Tools</button>
       </div>
-      <div class="match-count" id="matchCount">Showing top 5 providers</div>
+      <div class="match-count" id="matchCount" aria-live="polite">Showing all 12 providers</div>
+    </div>
+
+    <div class="directory-notice">
+      Provider profiles below summarize key product features and terms for side-by-side comparison. Direct outbound partner referral links are currently being activated.
     </div>
 
     <div class="offers-list" id="offersContainer">
-      <h2 class="group-heading">Personal Loans &amp; Auto Financing</h2>
-      <article class="offer-card sponsored-top">
-        <div class="ribbon">Sponsored Placement</div>
+      <div class="group-header" data-group-heading="loans">
+        <h2>Personal Loans &amp; Auto Financing</h2>
+        <p>Installment loan marketplaces, online personal lenders, and auto purchase or refinance comparison platforms.</p>
+      </div>
+
+      <article class="offer-card sponsored-card" data-group="loans" data-min-loan="1000" data-max-loan="50000">
+        <div class="ribbon">Sponsored Partner</div>
         <div class="offer-grid">
           <div class="brand-col">
             <h3>LendingTree</h3>
@@ -323,15 +360,11 @@
               <li>U.S. lending network</li>
             </ul>
           </div>
-          <div class="cta-col">
-            <button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button>
-            <div class="cta-sub">Partner link activating</div>
-          </div>
         </div>
       </article>
 
-      <article class="offer-card">
-        <div class="ribbon">Directory Listing</div>
+      <article class="offer-card" data-group="loans" data-min-loan="500" data-max-loan="25000">
+        <div class="ribbon">Partner Listing</div>
         <div class="offer-grid">
           <div class="brand-col">
             <h3>VIVA Finance</h3>
@@ -350,15 +383,11 @@
               <li>Subject to state &amp; eligibility rules</li>
             </ul>
           </div>
-          <div class="cta-col">
-            <button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button>
-            <div class="cta-sub">Partner link activating</div>
-          </div>
         </div>
       </article>
 
-      <article class="offer-card">
-        <div class="ribbon">Directory Listing</div>
+      <article class="offer-card" data-group="loans" data-min-loan="2500" data-max-loan="50000">
+        <div class="ribbon">Partner Listing</div>
         <div class="offer-grid">
           <div class="brand-col">
             <h3>myAutoloan.com</h3>
@@ -377,16 +406,16 @@
               <li>Purchase &amp; refinance options</li>
             </ul>
           </div>
-          <div class="cta-col">
-            <button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button>
-            <div class="cta-sub">Partner link activating</div>
-          </div>
         </div>
       </article>
 
-      <h2 class="group-heading">Digital Banking &amp; Cards</h2>
-      <article class="offer-card">
-        <div class="ribbon">Directory Listing</div>
+      <div class="group-header" data-group-heading="banking">
+        <h2>Digital Banking &amp; Cards</h2>
+        <p>Checking, savings, direct deposit accounts, and debit or credit card options from U.S. banks and fintech providers.</p>
+      </div>
+
+      <article class="offer-card" data-group="banking">
+        <div class="ribbon">Partner Listing</div>
         <div class="offer-grid">
           <div class="brand-col">
             <h3>PayPal Direct Deposit &amp; Cards</h3>
@@ -405,15 +434,11 @@
               <li>Terms set by PayPal</li>
             </ul>
           </div>
-          <div class="cta-col">
-            <button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button>
-            <div class="cta-sub">Partner link activating</div>
-          </div>
         </div>
       </article>
 
-      <article class="offer-card">
-        <div class="ribbon">Directory Listing</div>
+      <article class="offer-card" data-group="banking">
+        <div class="ribbon">Partner Listing</div>
         <div class="offer-grid">
           <div class="brand-col">
             <h3>Venmo Debit &amp; Credit Cards</h3>
@@ -432,16 +457,179 @@
               <li>Subject to eligibility &amp; approval</li>
             </ul>
           </div>
-          <div class="cta-col">
-            <button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button>
-            <div class="cta-sub">Partner link activating</div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="banking">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>BMO</h3>
+            <div class="brand-sub">U.S. checking, savings, and banking products</div>
+            <div class="cat-pill">Retail &amp; Online Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online account opening</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official BMO terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Established U.S. banking institution</li>
+              <li>Checking &amp; savings products</li>
+              <li>Verify state availability</li>
+            </ul>
           </div>
         </div>
       </article>
-    </div>
 
-    <div class="toggle-wrap" id="toggleWrap">
-      <button type="button" class="toggle-btn" id="toggleAllBtn">Show All 13 Providers</button>
+      <article class="offer-card" data-group="banking">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Axos Bank</h3>
+            <div class="brand-sub">Online banking and personal financial products</div>
+            <div class="cat-pill">Digital Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Digital onboarding</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Axos terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Online-first banking platform</li>
+              <li>Checking &amp; deposit accounts</li>
+              <li>Review official account terms</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="banking">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Capital Bank</h3>
+            <div class="brand-sub">Credit card and banking offerings</div>
+            <div class="cat-pill">Credit Cards &amp; Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Credit limit varies</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online application review</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official card terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Card &amp; banking options</li>
+              <li>Subject to credit approval</li>
+              <li>Review cardholder agreement</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="group-header" data-group-heading="credit">
+        <h2>Credit Monitoring &amp; Tax Tools</h2>
+        <p>Credit report tracking, score monitoring services, credit review assistance, and online tax preparation software.</p>
+      </div>
+
+      <article class="offer-card sponsored-card" data-group="credit">
+        <div class="ribbon">Sponsored Partner</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Experian.com</h3>
+            <div class="brand-sub">Credit reports, score tracking, and credit alerts</div>
+            <div class="cat-pill">Credit Monitoring</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Report &amp; score tools</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online access after signup</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Experian plans</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Monitor credit file &amp; alerts</li>
+              <li>Helpful before loan applications</li>
+              <li>Plan terms set by Experian</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="credit">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>SmartCredit</h3>
+            <div class="brand-sub">Credit score tracking and credit management tools</div>
+            <div class="cat-pill">Credit Score Tracker</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Subscription credit tools</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online access after signup</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>Subscription terms apply</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Credit score tracking dashboard</li>
+              <li>Alerts &amp; planning tools</li>
+              <li>Recurring plan terms apply</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="credit">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Sky Blue Credit</h3>
+            <div class="brand-sub">Credit report review and dispute assistance</div>
+            <div class="cat-pill">Credit Review Service</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Service plan varies</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Onboarding after signup</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>Service fees &amp; terms apply</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Credit report dispute support</li>
+              <li>No guaranteed score outcome</li>
+              <li>Review service terms on site</li>
+            </ul>
+            <div class="caution-note">Caution: Credit repair services are subject to federal and state rules (including CROA) and cannot guarantee specific credit score or report changes.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="credit">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>TurboTax</h3>
+            <div class="brand-sub">Online tax preparation and filing editions</div>
+            <div class="cat-pill">Tax Filing Software</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Tax filing editions</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>IRS e-file processing</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official TurboTax pricing</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Guided federal &amp; state filing</li>
+              <li>Timing depends on IRS &amp; method</li>
+              <li>Review edition pricing</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <div class="offer-card" id="emptyStateCard" hidden>
+        <p>No loan options match that amount. Adjust the target amount slider or switch categories.</p>
+      </div>
     </div>
 
     <section class="info-section" id="faq">
@@ -449,7 +637,7 @@
       <div class="faq-list">
         <details class="faq-item" open>
           <summary>Does checking personal loan offers hurt my credit score?</summary>
-          <p>Many personal loan marketplaces and lenders let you check potential offers using a soft credit inquiry, which does not affect your credit score. If you choose an offer and submit a formal application, the lender typically runs a hard credit pull. Explore more on our <a href="same-day-personal-loans.html">personal loans comparison page</a>.</p>
+          <p>Many personal loan marketplaces and lenders let you check potential offers using a soft credit inquiry, which does not affect your credit score. If you choose an offer and submit a formal application, the lender typically runs a hard credit pull. Explore more on our <a href="/same-day-personal-loans.html">personal loans comparison page</a>.</p>
         </details>
         <details class="faq-item">
           <summary>How fast do personal loans and bank accounts fund?</summary>
@@ -457,11 +645,11 @@
         </details>
         <details class="faq-item">
           <summary>How should I compare personal loans, banking tools, and credit services?</summary>
-          <p>Personal loans fit larger expenses repaid on fixed monthly schedules. Digital banking and card accounts help manage everyday spending and direct deposits (see <a href="early-payday-apps.html">early payday options</a>), while credit monitoring tools help you track scores and reports before applying.</p>
+          <p>Personal loans fit larger expenses repaid on fixed monthly schedules. Digital banking and card accounts help manage everyday spending and direct deposits (see <a href="/early-payday-apps.html">early payday options</a>), while credit monitoring tools help you track scores and reports before applying.</p>
         </details>
         <details class="faq-item">
           <summary>What about smaller paycheck advances and 0% APR apps?</summary>
-          <p>Earned-wage and paycheck advance apps are designed for smaller short-term gaps between paydays. Providers that advertise 0% APR may still charge optional tips, membership plans, or express transfer fees depending on provider terms. Visit our <a href="cash-advance-apps.html">cash advance apps guide</a> to review how those products work.</p>
+          <p>Earned-wage and paycheck advance apps are designed for smaller short-term gaps between paydays. Providers that advertise 0% APR may still charge optional tips, membership plans, or express transfer fees depending on provider terms. Visit our <a href="/cash-advance-apps.html">cash advance apps guide</a> to review how those products work.</p>
         </details>
         <details class="faq-item">
           <summary>Is instacash a direct lender or bank?</summary>
@@ -508,21 +696,21 @@
     <section class="info-section" id="categories">
       <h2>Explore Related Comparison Guides</h2>
       <div class="category-grid">
-        <a href="same-day-personal-loans.html" class="category-card">
+        <a href="/same-day-personal-loans.html" class="category-card">
           <div>
             <h3>Personal Loans &amp; Rate Marketplaces</h3>
             <p>Compare multi-lender marketplaces and personal loan options with soft-pull rate checks where available.</p>
           </div>
           <span class="category-link">Compare personal loans &rarr;</span>
         </a>
-        <a href="cash-advance-apps.html" class="category-card">
+        <a href="/cash-advance-apps.html" class="category-card">
           <div>
             <h3>Cash Advance &amp; Earned-Wage Guides</h3>
             <p>Learn how paycheck advance apps work, including typical limits, optional tips, and express transfer fees.</p>
           </div>
           <span class="category-link">Compare cash advance apps &rarr;</span>
         </a>
-        <a href="early-payday-apps.html" class="category-card">
+        <a href="/early-payday-apps.html" class="category-card">
           <div>
             <h3>Early Direct Deposit &amp; Banking</h3>
             <p>See how qualifying direct deposit accounts work and what provider terms apply to early access features.</p>
@@ -570,19 +758,21 @@
           <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
         </div>
         <div class="footer-links">
-          <a href="es/">Español (US)</a>
-          <a href="cash-advance-apps.html">Cash Advance Apps</a>
-          <a href="same-day-personal-loans.html">Personal Loans</a>
-          <a href="early-payday-apps.html">Early Payday</a>
-          <a href="legal.html#disclosure">About &amp; Disclosure</a>
-          <a href="legal.html#non-lender">Non-Lender Notice</a>
-          <a href="legal.html#privacy">Privacy Policy</a>
-          <a href="legal.html#cookies">Cookie Policy</a>
-          <a href="legal.html#ccpa">State Privacy Rights</a>
-          <a href="legal.html#terms">Terms &amp; Contact</a>
+          <a href="/about.html">About</a>
+          <a href="/es/">Español (US)</a>
+          <a href="/cash-advance-apps.html">Cash Advance Apps</a>
+          <a href="/same-day-personal-loans.html">Personal Loans</a>
+          <a href="/early-payday-apps.html">Early Payday</a>
+          <a href="/legal.html#disclosure">Advertiser Disclosure</a>
+          <a href="/legal.html#non-lender">Non-Lender Notice</a>
+          <a href="/legal.html#privacy">Privacy Policy</a>
+          <a href="/legal.html#cookies">Cookie Policy</a>
+          <a href="/legal.html#ccpa">State Privacy Rights</a>
+          <a href="/legal.html#terms">Terms &amp; Contact</a>
         </div>
       </div>
       <div class="legal-copy">
+        <p><strong>Editorial &amp; Partner Contact:</strong> Questions, corrections, or partnership inquiries? Email <a href="mailto:editorial@instacash.com">editorial@instacash.com</a> or visit our <a href="/about.html">About page</a>.</p>
         <p><strong>Material Connection &amp; Affiliate Disclosure:</strong> instacash is an independent, advertising-supported comparison website and does not directly issue loans, lines of credit, bank accounts, or wage advances. We may receive referral fees or commissions from featured partners.</p>
         <p><strong>Terms &amp; Eligibility Notice:</strong> All loan APRs, repayment periods, account features, and service fees are set solely by the third-party provider and depend on your credit profile, state of residence, and verification.</p>
         <p>© 2026 instacash. All rights reserved.</p>
@@ -591,138 +781,66 @@
   </footer>
 
   <script>
-    const PARTNERS = [
-      { name: "LendingTree", group: "loans", categoryLabel: "Personal Loan Marketplace", tagline: "Compare multiple personal loan offers through one form", badge: "Sponsored Placement", sponsoredTop: true, minAmount: 1000, maxAmount: 50000, amountLabel: "Loan amounts vary by lender", speedLabel: "1+ business days (by lender)", costLabel: "APR & terms set by lender", ctaText: "Compare Loan Offers →", bullets: ["Multi-lender comparison form", "Soft-pull rate check options", "U.S. lending network"], caution: "", url: "" },
-      { name: "VIVA Finance", group: "loans", categoryLabel: "Personal Loans", tagline: "Online personal loan options for qualifying applicants", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Set during qualification", speedLabel: "Online review & funding", costLabel: "APR & terms by provider", ctaText: "View Loan Details →", bullets: ["Online application process", "Structured installment terms", "Subject to state & eligibility rules"], caution: "", url: "" },
-      { name: "myAutoloan.com", group: "loans", categoryLabel: "Auto Financing", tagline: "Compare auto purchase, refinance, and lease buyout offers", badge: "Directory Listing", sponsoredTop: false, minAmount: 2500, maxAmount: 50000, amountLabel: "Auto loan offers vary", speedLabel: "Varies by auto lender", costLabel: "APR & terms set by lender", ctaText: "Compare Auto Rates →", bullets: ["Multiple auto financing choices", "Online offer comparison", "Purchase & refinance options"], caution: "", url: "" },
-      { name: "PayPal Direct Deposit & Cards", group: "banking", categoryLabel: "Digital Banking & Cards", tagline: "Direct deposit setup and PayPal card/account access", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 25000, amountLabel: "Account & card limits vary", speedLabel: "Setup & verification vary", costLabel: "See official PayPal terms", ctaText: "Explore PayPal Terms →", bullets: ["Direct deposit & card tools", "Everyday digital payments", "Terms set by PayPal"], caution: "", url: "" },
-      { name: "Venmo Debit & Credit Cards", group: "banking", categoryLabel: "Debit & Credit Cards", tagline: "Everyday spending with Venmo debit and credit card options", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 25000, amountLabel: "Card limits set on approval", speedLabel: "Digital access after review", costLabel: "See official Venmo terms", ctaText: "Explore Venmo Cards →", bullets: ["Debit & credit card choices", "Mobile account management", "Subject to eligibility & approval"], caution: "", url: "" },
-      { name: "BMO", group: "banking", categoryLabel: "Retail & Online Banking", tagline: "U.S. checking, savings, and banking products", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Product-dependent", speedLabel: "Online account opening", costLabel: "See official BMO terms", ctaText: "View Banking Options →", bullets: ["Established U.S. banking institution", "Checking & savings products", "Verify state availability"], caution: "", url: "" },
-      { name: "Axos Bank", group: "banking", categoryLabel: "Digital Banking", tagline: "Online banking and personal financial products", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Product-dependent", speedLabel: "Digital onboarding", costLabel: "See official Axos terms", ctaText: "Explore Axos Bank →", bullets: ["Online-first banking platform", "Checking & deposit accounts", "Review official account terms"], caution: "", url: "" },
-      { name: "Capital Bank", group: "banking", categoryLabel: "Credit Cards & Banking", tagline: "Credit card and banking offerings", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 25000, amountLabel: "Credit limit varies", speedLabel: "Online application review", costLabel: "See official card terms", ctaText: "See Card Options →", bullets: ["Card & banking options", "Subject to credit approval", "Review cardholder agreement"], caution: "", url: "" },
-      { name: "Experian.com", group: "credit", categoryLabel: "Credit Monitoring", tagline: "Credit reports, score tracking, and credit alerts", badge: "Sponsored Placement", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Report & score tools", speedLabel: "Online access after signup", costLabel: "See official Experian plans", ctaText: "Check Credit Tools →", bullets: ["Monitor credit file & alerts", "Helpful before loan applications", "Plan terms set by Experian"], caution: "", url: "" },
-      { name: "SmartCredit", group: "credit", categoryLabel: "Credit Score Tracker", tagline: "Credit score tracking and credit management tools", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Subscription credit tools", speedLabel: "Online access after signup", costLabel: "Subscription terms apply", ctaText: "View SmartCredit Plans →", bullets: ["Credit score tracking dashboard", "Alerts & planning tools", "Recurring plan terms apply"], caution: "", url: "" },
-      { name: "Sky Blue Credit", group: "credit", categoryLabel: "Credit Review Service", tagline: "Credit report review and dispute assistance", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Service plan varies", speedLabel: "Onboarding after signup", costLabel: "Service fees & terms apply", ctaText: "See Service Details →", bullets: ["Credit report dispute support", "No guaranteed score outcome", "Review service terms on site"], caution: "Caution: Credit repair services are subject to federal and state rules (including CROA) and cannot guarantee specific credit score or report changes.", url: "" },
-      { name: "Tradeline Supply Company", group: "credit", categoryLabel: "Tradeline Information", tagline: "Authorized-user tradeline listings and information", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 25000, amountLabel: "Options vary by listing", speedLabel: "Depends on statement cycle", costLabel: "Pricing & terms vary", ctaText: "Browse Tradeline Info →", bullets: ["Authorized-user tradeline info", "Subject to issuer & reporting rules", "Review terms carefully"], caution: "Caution: Authorized-user tradeline arrangements carry regulatory, underwriting, and issuer policy risks and do not guarantee underwriting acceptance.", url: "" },
-      { name: "TurboTax", group: "credit", categoryLabel: "Tax Filing Software", tagline: "Online tax preparation and filing editions", badge: "Directory Listing", sponsoredTop: false, minAmount: 500, maxAmount: 50000, amountLabel: "Tax filing editions", speedLabel: "IRS e-file processing", costLabel: "See official TurboTax pricing", ctaText: "Compare Tax Editions →", bullets: ["Guided federal & state filing", "Timing depends on IRS & method", "Review edition pricing"], caution: "", url: "" }
-    ];
-
-    const GROUP_TITLES = {
-      loans: "Personal Loans & Auto Financing",
-      banking: "Digital Banking & Cards",
-      credit: "Credit Monitoring & Tax Tools"
-    };
-
     const slider = document.getElementById("amountSlider");
     const amountDisplay = document.getElementById("amountDisplay");
     const calcSummary = document.getElementById("calcSummary");
-    const offersContainer = document.getElementById("offersContainer");
     const matchCount = document.getElementById("matchCount");
     const filterBtns = document.querySelectorAll(".filter-btn");
-    const toggleWrap = document.getElementById("toggleWrap");
-    const toggleAllBtn = document.getElementById("toggleAllBtn");
+    const cards = Array.from(document.querySelectorAll("#offersContainer article.offer-card"));
+    const groupHeaders = Array.from(document.querySelectorAll("#offersContainer [data-group-heading]"));
+    const emptyStateCard = document.getElementById("emptyStateCard");
 
     let activeCategory = "all";
-    let showAll = false;
-    let hasInteracted = false;
 
-    function renderCard(p) {
-      const hasLiveUrl = Boolean(p.url && p.url.trim() !== "" && p.url.trim() !== "#");
-      const actionControl = hasLiveUrl
-        ? `<a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">${p.ctaText}</a><div class="cta-sub">On ${p.name}'s official site</div>`
-        : `<button type="button" class="cta-btn is-pending" disabled aria-disabled="true">Pending Activation</button><div class="cta-sub">Partner link activating</div>`;
-
-      return `
-        <article class="offer-card ${p.sponsoredTop ? "sponsored-top" : ""}">
-          ${p.badge ? `<div class="ribbon">${p.badge}</div>` : ""}
-          <div class="offer-grid">
-            <div class="brand-col">
-              <h3>${p.name}</h3>
-              <div class="brand-sub">${p.tagline}</div>
-              <div class="cat-pill">${p.categoryLabel}</div>
-            </div>
-            <div>
-              <div class="metrics-col">
-                <div class="metric-item"><span>Range / Scope</span><strong>${p.amountLabel}</strong></div>
-                <div class="metric-item"><span>Timeline</span><strong>${p.speedLabel}</strong></div>
-                <div class="metric-item"><span>Rates &amp; Fees</span><strong>${p.costLabel}</strong></div>
-              </div>
-              <ul class="bullets">
-                ${p.bullets.map(b => `<li>${b}</li>`).join("")}
-              </ul>
-              ${p.caution ? `<div class="caution-note">${p.caution}</div>` : ""}
-            </div>
-            <div class="cta-col">
-              ${actionControl}
-            </div>
-          </div>
-        </article>
-      `;
+    function matchesSlider(card, desiredAmount) {
+      if (card.dataset.group !== "loans") return true;
+      const minLoan = Number(card.dataset.minLoan || 0);
+      const maxLoan = Number(card.dataset.maxLoan || Infinity);
+      return desiredAmount >= minLoan && desiredAmount <= maxLoan;
     }
 
-    function renderOffers() {
+    function updateDirectory() {
       const desiredAmount = Number(slider.value);
       amountDisplay.textContent = "$" + desiredAmount.toLocaleString();
 
-      const filtered = PARTNERS.filter(p => {
-        const matchesCat = activeCategory === "all" || p.group === activeCategory;
-        const matchesAmount = desiredAmount >= p.minAmount && desiredAmount <= p.maxAmount;
-        return matchesCat && matchesAmount;
+      const matchingLoansCount = cards.filter(c => c.dataset.group === "loans" && matchesSlider(c, desiredAmount)).length;
+      if (activeCategory === "all" || activeCategory === "loans") {
+        calcSummary.textContent = `Showing ${matchingLoansCount} loan option${matchingLoansCount === 1 ? "" : "s"} at $${desiredAmount.toLocaleString()}${activeCategory === "all" ? " (other categories always shown)" : ""}`;
+      } else {
+        calcSummary.textContent = `Loan amount filter ($${desiredAmount.toLocaleString()}) applies to Loans & Auto`;
+      }
+
+      const matchingCards = cards.filter(card => {
+        const matchesCat = activeCategory === "all" || card.dataset.group === activeCategory;
+        return matchesCat && matchesSlider(card, desiredAmount);
       });
 
-      calcSummary.textContent = `Showing ${filtered.length} provider${filtered.length === 1 ? "" : "s"} matching $${desiredAmount.toLocaleString()}`;
+      const visibleSet = new Set(matchingCards);
 
-      if (filtered.length === 0) {
-        offersContainer.innerHTML = `<div class="offer-card"><p>No providers match both filters at $${desiredAmount.toLocaleString()}. Try adjusting the amount slider or selecting "All Categories".</p></div>`;
-        matchCount.textContent = "0 matching providers";
-        toggleWrap.style.display = "none";
-        return;
-      }
+      cards.forEach(card => {
+        card.hidden = !visibleSet.has(card);
+      });
 
-      const visibleList = showAll ? filtered : filtered.slice(0, 5);
-      matchCount.textContent = hasInteracted
-        ? `Showing ${visibleList.length} of ${filtered.length} matching provider${filtered.length === 1 ? "" : "s"}`
-        : `Showing top ${visibleList.length} providers`;
+      groupHeaders.forEach(header => {
+        const grp = header.dataset.groupHeading;
+        const hasVisibleInGroup = matchingCards.some(c => c.dataset.group === grp);
+        header.hidden = activeCategory !== "all" || !hasVisibleInGroup;
+      });
 
-      if (filtered.length > 5) {
-        toggleWrap.style.display = "block";
-        toggleAllBtn.textContent = showAll ? "Show Top 5 Picks" : `Show All ${filtered.length} Providers`;
-      } else {
-        toggleWrap.style.display = "none";
-      }
-
-      if (activeCategory === "all") {
-        const groups = ["loans", "banking", "credit"];
-        offersContainer.innerHTML = groups.map(g => {
-          const items = visibleList.filter(p => p.group === g);
-          if (!items.length) return "";
-          return `<h2 class="group-heading">${GROUP_TITLES[g]}</h2>` + items.map(renderCard).join("");
-        }).join("");
-      } else {
-        offersContainer.innerHTML = visibleList.map(renderCard).join("");
-      }
+      emptyStateCard.hidden = matchingCards.length > 0;
+      matchCount.textContent = matchingCards.length === 0
+        ? "0 matching providers"
+        : `Showing ${matchingCards.length} provider${matchingCards.length === 1 ? "" : "s"}`;
     }
 
-    slider.addEventListener("input", () => {
-      hasInteracted = true;
-      showAll = false;
-      renderOffers();
-    });
-
-    toggleAllBtn.addEventListener("click", () => {
-      hasInteracted = true;
-      showAll = !showAll;
-      renderOffers();
-    });
+    slider.addEventListener("input", updateDirectory);
 
     filterBtns.forEach(btn => {
       btn.addEventListener("click", () => {
-        hasInteracted = true;
         filterBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
         activeCategory = btn.dataset.filter;
-        showAll = false;
-        renderOffers();
+        updateDirectory();
       });
     });
   </script>
