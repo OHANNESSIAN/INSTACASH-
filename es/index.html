@@ -133,7 +133,7 @@
       --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
     [hidden] { display: none !important; }
@@ -157,6 +157,11 @@
     .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
     .hero h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
     .hero p { color: #E2E8F0; font-size: 16px; max-width: 550px; margin-bottom: 20px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    .hero-btn-primary { background: var(--brand-green); color: #FFFFFF; font-size: 14px; font-weight: 800; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
+    .hero-btn-primary:hover { background: var(--brand-green-dark); }
+    .hero-btn-secondary { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.28); color: #FFFFFF; font-size: 14px; font-weight: 700; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
+    .hero-btn-secondary:hover { background: rgba(255, 255, 255, 0.2); }
     .trust-pills { display: flex; flex-wrap: wrap; gap: 14px 18px; font-size: 13px; color: #F8FAFC; }
     .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
     .check-dot { color: var(--brand-green); font-weight: 800; }
@@ -170,11 +175,28 @@
     .range-ticks span:nth-child(2) { left: 19.19%; }
     .range-ticks span:nth-child(3) { left: 49.49%; }
     .range-ticks span:last-child { left: 100%; transform: translateX(-100%); }
-    .calc-note { background: var(--brand-green-soft); color: var(--brand-navy); font-size: 13px; font-weight: 600; padding: 11px 14px; border-radius: 10px; text-align: center; }
+    .calc-note { background: var(--brand-green-soft); color: var(--brand-navy); font-size: 13px; font-weight: 600; padding: 11px 14px; border-radius: 10px; text-align: center; margin-bottom: 12px; }
+    .card-tool-link { display: block; width: 100%; text-align: center; background: var(--brand-blue-dark); color: #FFFFFF; font-size: 13px; font-weight: 800; padding: 10px 14px; border-radius: 10px; }
+    .card-tool-link:hover { background: var(--brand-navy); }
     .container { max-width: 1140px; margin: -28px auto 60px; padding: 0 20px; }
     .trust-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; box-shadow: var(--shadow); margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text-muted); }
     .trust-bar strong { color: var(--brand-navy); }
     .trust-bar a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
+    .tool-section { background: var(--surface); border: 2px solid var(--brand-blue); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); margin-bottom: 24px; }
+    .tool-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+    .tool-header h2 { font-size: 22px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
+    .tool-header p { font-size: 13px; color: var(--text-muted); max-width: 680px; }
+    .tool-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .tool-page-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); text-decoration: underline; white-space: nowrap; }
+    .tool-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: center; }
+    .tool-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .input-box label { display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 5px; }
+    .input-box input { width: 100%; font: inherit; font-size: 15px; font-weight: 700; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; color: var(--brand-navy); background: #FFFFFF; }
+    .input-box input:focus { outline: 2px solid var(--brand-blue); border-color: var(--brand-blue); }
+    .tool-result { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 12px; padding: 18px 20px; }
+    .tool-result-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--brand-green-dark); margin-bottom: 4px; }
+    .tool-apr-value { font-size: 32px; font-weight: 800; color: var(--brand-navy); line-height: 1.1; margin-bottom: 6px; }
+    .tool-result p { font-size: 13px; color: var(--text-muted); }
     .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn { border: 1px solid var(--border); background: #F8FAFC; color: var(--text-muted); font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
@@ -240,7 +262,8 @@
     .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
     .legal-copy a { color: #6EE7B7; text-decoration: underline; }
     @media (max-width: 860px) {
-      .hero-inner { grid-template-columns: 1fr; }
+      .hero-inner, .tool-grid { grid-template-columns: 1fr; }
+      .tool-inputs { grid-template-columns: 1fr; }
       .offer-grid, .offer-grid.has-cta { grid-template-columns: 1fr; }
       .metrics-col { grid-template-columns: 1fr; }
       .nav-links a:not(.lang-switch):not(.nav-cta) { display: none; }
@@ -271,6 +294,7 @@
         <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
       </a>
       <nav class="nav-links">
+        <a href="/es/calculadoras.html">Calculadoras</a>
         <a href="/es/apps-de-adelanto.html">Apps de Adelanto</a>
         <a href="/es/prestamos-personales.html">Préstamos Personales</a>
         <a href="#preguntas">Preguntas</a>
@@ -286,6 +310,10 @@
         <div class="hero-tag">• Última Revisión: 9 de Diciembre de 2026 • Directorio EE. UU.</div>
         <h1>Compara Préstamos Personales, Banca Digital y Herramientas de Crédito</h1>
         <p>Evalúa comparadores de préstamos personales, cuentas bancarias en línea, tarjetas de débito y crédito y servicios de monitoreo de crédito en EE. UU. lado a lado.</p>
+        <div class="hero-actions">
+          <a href="/es/calculadoras.html" class="hero-btn-primary">Abrir Calculadoras &rarr;</a>
+          <a href="#calculadora-apr" class="hero-btn-secondary">Cálculo Rápido APR &darr;</a>
+        </div>
         <div class="trust-pills">
           <span><strong class="check-dot">✓</strong> Consulta Suave en Comparadores Seleccionados</span>
           <span><strong class="check-dot">✓</strong> Tasas y Plazos Fijados por Cada Proveedor</span>
@@ -303,6 +331,7 @@
           <span>$50,000</span>
         </div>
         <div class="calc-note" id="calcSummary" aria-live="polite">Mostrando 3 opciones de préstamo en $2,500 (otras categorías siempre visibles)</div>
+        <a href="/es/calculadoras.html" class="card-tool-link">Cambiar Entre Adelanto, Préstamo, Auto y Línea de Crédito &rarr;</a>
       </div>
     </div>
   </section>
@@ -312,6 +341,40 @@
       <div><strong>Compilado por el <a href="/about.html">Equipo Editorial de instacash</a></strong> • Última revisión: 9 de diciembre de 2026. <a href="/about.html">Acerca de y metodología</a></div>
       <div>No somos prestamista ni banco. <a href="/legal.html#disclosure">Divulgación publicitaria</a></div>
     </div>
+
+    <section class="tool-section" id="calculadora-apr" aria-labelledby="aprCalcTitleEs">
+      <div class="tool-header">
+        <div>
+          <h2 id="aprCalcTitleEs">Calculadora de Tarifas de Adelanto a APR</h2>
+          <p>Mira a qué tasa anualizada (APR) equivale un envío exprés, una propina opcional o una suscripción mensual cuando se devuelve en tu próximo día de pago.</p>
+        </div>
+        <div class="tool-links">
+          <a href="/es/calculadoras.html" class="tool-page-link">Centro de Calculadoras &rarr;</a>
+          <a href="/cash-advance-fee-apr-calculator.html" class="tool-page-link">Calculadora APR (EN) &rarr;</a>
+        </div>
+      </div>
+      <div class="tool-grid">
+        <div class="tool-inputs">
+          <div class="input-box">
+            <label for="homeAdvAmountEs">Monto del Adelanto ($)</label>
+            <input type="number" id="homeAdvAmountEs" value="150" min="1" step="10" inputmode="decimal" />
+          </div>
+          <div class="input-box">
+            <label for="homeAdvFeeEs">Cargos + Propina ($)</label>
+            <input type="number" id="homeAdvFeeEs" value="6" min="0" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="input-box">
+            <label for="homeRepayDaysEs">Días para Pagar</label>
+            <input type="number" id="homeRepayDaysEs" value="14" min="1" max="365" step="1" inputmode="numeric" />
+          </div>
+        </div>
+        <div class="tool-result" aria-live="polite">
+          <div class="tool-result-label">APR Efectivo Estimado</div>
+          <div class="tool-apr-value" id="homeAprResultEs">104.3% APR</div>
+          <p id="homeAprDetailEs">$6.00 de costo total sobre $150 en 14 días (≈ $156.00/año si se repite cada 14 días).</p>
+        </div>
+      </div>
+    </section>
 
     <div class="filter-bar">
       <div class="filter-tabs" role="group" aria-label="Filtrar proveedores por categoría">
@@ -642,7 +705,7 @@
         </details>
         <details class="faq-item">
           <summary>¿Qué ocurre con las apps de adelanto de sueldo y opciones de 0% APR?</summary>
-          <p>Las apps de adelanto de salario o efectivo suelen orientarse a necesidades menores de corto plazo entre fechas de pago. Los proveedores que anuncian 0% APR pueden cobrar propinas opcionales, planes de membresía o tarifas de transferencia rápida según sus términos. Consulta nuestra guía de <a href="/es/apps-de-adelanto.html">apps de adelanto</a> o calcula el APR equivalente en nuestra <a href="/cash-advance-fee-apr-calculator.html">calculadora de tarifas a APR (EN)</a>.</p>
+          <p>Las apps de adelanto de salario o efectivo suelen orientarse a necesidades menores de corto plazo entre fechas de pago. Los proveedores que anuncian 0% APR pueden cobrar propinas opcionales, planes de membresía o tarifas de transferencia rápida según sus términos. Consulta nuestra guía de <a href="/es/apps-de-adelanto.html">apps de adelanto</a> o usa nuestro <a href="/es/calculadoras.html">centro de calculadoras</a> para ver cómo las tarifas se convierten en APR o pagos mensuales.</p>
         </details>
         <details class="faq-item">
           <summary>¿instacash es un prestamista directo o banco?</summary>
@@ -689,6 +752,13 @@
     <section class="info-section" id="categories">
       <h2>Explora Guías y Herramientas Relacionadas</h2>
       <div class="category-grid">
+        <a href="/es/calculadoras.html" class="category-card">
+          <div>
+            <h3>Centro de Calculadoras (APR, Préstamo, Auto y Línea)</h3>
+            <p>Cambia entre APR de adelanto de efectivo, préstamos personales, préstamos de auto y líneas de crédito en español.</p>
+          </div>
+          <span class="category-link">Abrir centro de calculadoras &rarr;</span>
+        </a>
         <a href="/es/prestamos-personales.html" class="category-card">
           <div>
             <h3>Préstamos Personales y Comparadores</h3>
@@ -709,13 +779,6 @@
             <p>Convierte tarifas express, propinas opcionales o suscripciones mensuales en un APR efectivo y costo anual (en inglés).</p>
           </div>
           <span class="category-link">Abrir calculadora APR &rarr;</span>
-        </a>
-        <a href="/early-payday-apps.html" class="category-card">
-          <div>
-            <h3>Depósito Directo Anticipado (EN)</h3>
-            <p>Consulta cómo funcionan las cuentas con depósito directo elegible y qué términos aplican para cobro anticipado.</p>
-          </div>
-          <span class="category-link">Ver guía de depósito anticipado &rarr;</span>
         </a>
       </div>
     </section>
@@ -760,6 +823,7 @@
         <div class="footer-links">
           <a href="/about.html">Acerca de</a>
           <a href="/">English Home</a>
+          <a href="/es/calculadoras.html">Calculadoras</a>
           <a href="/es/apps-de-adelanto.html">Apps de Adelanto</a>
           <a href="/es/prestamos-personales.html">Préstamos Personales</a>
           <a href="/early-payday-apps.html">Early Payday</a>
@@ -845,6 +909,27 @@
         updateDirectory();
       });
     });
+
+    const homeAdvAmountEs = document.getElementById("homeAdvAmountEs");
+    const homeAdvFeeEs = document.getElementById("homeAdvFeeEs");
+    const homeRepayDaysEs = document.getElementById("homeRepayDaysEs");
+    const homeAprResultEs = document.getElementById("homeAprResultEs");
+    const homeAprDetailEs = document.getElementById("homeAprDetailEs");
+
+    function updateHomeAprCalcEs() {
+      const amt = Math.max(1, parseFloat(homeAdvAmountEs.value) || 0);
+      const fee = Math.max(0, parseFloat(homeAdvFeeEs.value) || 0);
+      const days = Math.max(1, parseFloat(homeRepayDaysEs.value) || 14);
+      const apr = (fee / amt) * (365 / days) * 100;
+      const annualCost = fee * (365 / days);
+      homeAprResultEs.textContent = apr.toFixed(1) + "% APR";
+      homeAprDetailEs.textContent = `$${fee.toFixed(2)} de costo total sobre $${amt.toFixed(0)} en ${days} días (≈ $${annualCost.toFixed(2)}/año si se repite cada ${days} días).`;
+    }
+
+    homeAdvAmountEs.addEventListener("input", updateHomeAprCalcEs);
+    homeAdvFeeEs.addEventListener("input", updateHomeAprCalcEs);
+    homeRepayDaysEs.addEventListener("input", updateHomeAprCalcEs);
+    updateHomeAprCalcEs();
   </script>
 </body>
 </html>
