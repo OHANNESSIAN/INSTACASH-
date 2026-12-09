@@ -1,1 +1,605 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index,follow" />
+  <title>Simple Money &amp; Loan Calculators — See Real Costs Before You Borrow | instacash</title>
+  <meta name="description" content="Easy-to-use calculators for cash advance fees and APR, personal loans, auto loans, and lines of credit. See what you really pay in dollars and avoid costly surprises." />
+  <link rel="canonical" href="https://instacash.com/calculators.html" />
+  <meta property="og:title" content="Simple Money &amp; Loan Calculators | instacash" />
+  <meta property="og:description" content="Switch between cash advance APR, personal loan, auto loan, and line of credit calculators with clear dollar cost breakdowns." />
+  <meta property="og:url" content="https://instacash.com/calculators.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://instacash.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://instacash.com/#organization",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "logo": "https://instacash.com/logo.png",
+        "email": "editorial@instacash.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://instacash.com/#website",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://instacash.com/calculators.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://instacash.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Calculators Hub",
+            "item": "https://instacash.com/calculators.html"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://instacash.com/calculators.html#webpage",
+        "name": "Simple Money & Loan Calculators",
+        "url": "https://instacash.com/calculators.html",
+        "dateModified": "2026-12-09",
+        "inLanguage": "en-US",
+        "author": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://instacash.com/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://instacash.com/calculators.html#breadcrumb"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --green:#10B981; --green-d:#059669; --green-s:#D1FAE5; --blue:#0EA5E9; --blue-d:#0284C7; --navy:#0F2942; --navy-l:#1E3A5F; --bg:#F4F7FA; --surface:#FFF; --border:#E2E8F0; --muted:#475569; --warn:#7C2D12; --radius:14px; --shadow:0 4px 20px rgba(15,41,66,.06); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; scroll-padding-top:84px; }
+    body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--navy); line-height:1.55; -webkit-font-smoothing:antialiased; }
+    a { text-decoration:none; color:inherit; }
+    [hidden] { display:none !important; }
+    .top-disclosure { background:var(--navy); color:#E2E8F0; font-size:12px; text-align:center; padding:8px 16px; }
+    .top-disclosure a { color:#6EE7B7; text-decoration:underline; }
+    header { background:var(--surface); position:sticky; top:0; z-index:50; border-bottom:1px solid var(--border); }
+    .nav-wrap { max-width:1140px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .logo { display:inline-flex; align-items:center; gap:10px; font-weight:800; font-size:26px; letter-spacing:-.7px; line-height:1; }
+    .logo svg { width:40px; height:40px; display:block; }
+    .insta { color:var(--green); }
+    .cash { color:var(--navy); }
+    .nav-links { display:flex; align-items:center; gap:18px; font-size:14px; font-weight:600; color:var(--muted); }
+    .nav-links a:hover { color:var(--blue-d); }
+    .nav-cta { background:var(--green); color:#fff !important; padding:7px 14px; border-radius:999px; font-size:13px; font-weight:700; }
+    .lang-switch { background:#F1F5F9; border:1px solid var(--border); color:var(--navy); padding:6px 12px; border-radius:999px; font-size:12px; font-weight:700; }
+    .hero { background:linear-gradient(135deg,var(--navy) 0%,var(--navy-l) 65%,#0F4C81 100%); color:#fff; padding:38px 20px 68px; }
+    .hero-inner { max-width:1140px; margin:0 auto; }
+    .crumbs { font-size:12px; color:#CBD5E1; margin-bottom:10px; }
+    .crumbs a:hover { text-decoration:underline; }
+    .hero h1 { font-size:clamp(28px,4vw,42px); font-weight:800; line-height:1.15; letter-spacing:-.8px; margin-bottom:10px; max-width:780px; }
+    .hero p { color:#E2E8F0; font-size:16px; max-width:680px; }
+    .container { max-width:1140px; margin:-38px auto 60px; padding:0 20px; }
+    .switcher-bar { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px 20px; box-shadow:var(--shadow); margin-bottom:20px; }
+    .switcher-top { font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px; }
+    .mode-tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+    .mode-btn { font:inherit; font-size:14px; font-weight:800; padding:12px 14px; border-radius:12px; border:1px solid var(--border); background:#F8FAFC; color:var(--navy); cursor:pointer; text-align:left; transition:all .15s ease; }
+    .mode-btn span { display:block; font-size:11px; font-weight:600; color:var(--muted); margin-top:2px; }
+    .mode-btn[aria-selected="true"] { background:var(--navy); color:#fff; border-color:var(--navy); }
+    .mode-btn[aria-selected="true"] span { color:#A7F3D0; }
+    .mode-btn:hover:not([aria-selected="true"]) { border-color:var(--blue); background:#F0F9FF; }
+    .calc { display:grid; grid-template-columns:1fr 1.1fr; gap:22px; align-items:start; }
+    .panel { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow); }
+    .panel h2 { font-size:18px; font-weight:800; margin-bottom:14px; }
+    .field { margin-bottom:15px; }
+    .field label { display:block; font-size:13px; font-weight:700; margin-bottom:6px; }
+    .field small { display:block; font-size:12px; color:var(--muted); margin-top:4px; }
+    .input-wrap { position:relative; }
+    .input-wrap span { position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--muted); font-weight:700; }
+    input[type=number], select { width:100%; font:inherit; font-size:16px; font-weight:700; padding:11px 12px; border:1px solid #CBD5E1; border-radius:10px; background:#fff; color:var(--navy); }
+    .input-wrap input { padding-left:26px; }
+    input:focus, select:focus, button:focus-visible { outline:3px solid rgba(14,165,233,.35); border-color:var(--blue); }
+    .presets { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+    .presets button { font:inherit; font-size:12px; font-weight:700; border:1px solid var(--border); background:#F8FAFC; color:var(--muted); padding:6px 11px; border-radius:999px; cursor:pointer; }
+    .presets button:hover { border-color:var(--blue); color:var(--blue-d); background:#F0F9FF; }
+    .cta-row { display:flex; gap:10px; margin-top:10px; }
+    .btn-primary { flex:1; font:inherit; font-size:15px; font-weight:800; background:var(--green); color:#fff; border:none; border-radius:10px; padding:13px 18px; cursor:pointer; }
+    .btn-primary:hover { background:var(--green-d); }
+    .btn-secondary { font:inherit; font-size:14px; font-weight:700; background:#F8FAFC; color:var(--navy); border:1px solid var(--border); border-radius:10px; padding:13px 16px; cursor:pointer; }
+    .headline { background:var(--navy); color:#fff; border-radius:12px; padding:20px; margin-bottom:16px; }
+    .headline .label { font-size:12px; color:#A7F3D0; font-weight:700; text-transform:uppercase; letter-spacing:.5px; }
+    .headline .big { font-size:clamp(34px,5.5vw,48px); font-weight:800; letter-spacing:-1.2px; line-height:1.1; margin-top:4px; }
+    .headline .sub { font-size:14px; color:#E2E8F0; margin-top:8px; }
+    .stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
+    .stat { background:#F8FAFC; border:1px solid var(--border); border-radius:10px; padding:14px; }
+    .stat span { display:block; font-size:12px; color:var(--muted); font-weight:600; }
+    .stat strong { font-size:21px; font-weight:800; color:var(--navy); }
+    .plain-box { background:#F0FDF4; border:1px solid #BBF7D0; border-radius:12px; padding:14px 16px; font-size:13px; color:var(--navy); margin-bottom:14px; }
+    .plain-box strong { display:block; font-size:13px; margin-bottom:4px; color:var(--green-d); }
+    .warning { background:#FFF7ED; border:1px solid #FED7AA; border-radius:12px; padding:14px 16px; font-size:12px; color:var(--warn); }
+    .warning a { font-weight:700; text-decoration:underline; }
+    .next-step { margin-top:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:14px 16px; font-size:13px; }
+    .next-step a { font-weight:800; color:var(--blue-d); text-decoration:underline; }
+    .guide-grid { margin-top:32px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    .guide-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow); display:flex; flex-direction:column; justify-content:space-between; gap:10px; }
+    .guide-card h3 { font-size:16px; font-weight:800; color:var(--navy); }
+    .guide-card p { font-size:13px; color:var(--muted); }
+    .guide-card a { font-size:13px; font-weight:800; color:var(--blue-d); }
+    footer { background:var(--navy); color:#E2E8F0; padding:44px 20px; font-size:13px; margin-top:40px; }
+    .footer-inner { max-width:1140px; margin:0 auto; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:18px; padding-bottom:22px; border-bottom:1px solid rgba(255,255,255,.12); margin-bottom:22px; }
+    .footer-links a:hover { text-decoration:underline; }
+    footer p { margin-bottom:12px; line-height:1.6; }
+    footer p a { color:#6EE7B7; text-decoration:underline; }
+    @media (max-width:900px) { .mode-tabs { grid-template-columns:1fr 1fr; } .calc { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .mode-tabs { grid-template-columns:1fr; } .stats { grid-template-columns:1fr; } .nav-links a:not(.lang-switch):not(.nav-cta) { display:none; } }
+  </style>
+</head>
+<body>
+  <div class="top-disclosure">Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="/legal.html#disclosure">Learn more.</a></div>
+  <header>
+    <div class="nav-wrap">
+      <a href="/" class="logo" aria-label="instacash Home">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
+          <path d="M4.5 28.5L9.2 33.2L13.5 27.5" stroke="#10B981" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M30 41A18 18 0 0 0 39.5 17" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round"/>
+          <path d="M43.5 19.5L38.8 14.8L34.5 20.5" stroke="#0EA5E9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="26,8 15,26.5 23.5,26.5 21.5,40 33.5,21.5 25,21.5" fill="#10B981"/>
+        </svg>
+        <span><span class="insta">insta</span><span class="cash">cash</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="/cash-advance-apps.html">Cash Advance Apps</a>
+        <a href="/same-day-personal-loans.html">Personal Loans</a>
+        <a href="/early-payday-apps.html">Early Payday</a>
+        <a href="/#offers" class="nav-cta">Compare</a>
+        <a href="/es/" class="lang-switch">Español (US)</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="crumbs"><a href="/">Home</a> &rsaquo; Calculators Hub</div>
+      <h1>Pick what you are borrowing. See the real cost in plain English.</h1>
+      <p>Switch between a paycheck advance fee check, personal loan, car loan, or line of credit so you see how much extra money goes out of your pocket before you sign up.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="switcher-bar">
+      <div class="switcher-top">Step 1: Choose the calculator you need</div>
+      <div class="mode-tabs" role="tablist" aria-label="Calculator modes">
+        <button type="button" class="mode-btn" role="tab" id="tab-advance" aria-selected="true" data-mode="advance">
+          Cash Advance Fee Check
+          <span>Turn tips &amp; fees into real APR</span>
+        </button>
+        <button type="button" class="mode-btn" role="tab" id="tab-personal" aria-selected="false" data-mode="personal">
+          Personal Loan
+          <span>Fixed monthly payment &amp; interest</span>
+        </button>
+        <button type="button" class="mode-btn" role="tab" id="tab-auto" aria-selected="false" data-mode="auto">
+          Auto Loan
+          <span>Price minus down payment &amp; trade</span>
+        </button>
+        <button type="button" class="mode-btn" role="tab" id="tab-loc" aria-selected="false" data-mode="loc">
+          Line of Credit
+          <span>Drawn balance &amp; payoff cost</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="calc">
+      <form class="panel" id="hubForm" aria-labelledby="formHeading">
+        <h2 id="formHeading">Step 2: Enter simple numbers</h2>
+
+        <!-- MODE 1: CASH ADVANCE -->
+        <div id="fields-advance">
+          <div class="field">
+            <label>Quick examples</label>
+            <div class="presets">
+              <button type="button" data-adv="100,5,14">$100 · $5 fee · 14d</button>
+              <button type="button" data-adv="150,10,7">$150 · $10 fee · 7d</button>
+              <button type="button" data-adv="200,0,14">$200 · $0 fee · 14d</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="advAmount">Cash you receive ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="advAmount" value="100" min="1" step="1" /></div>
+          </div>
+          <div class="field">
+            <label for="advFee">Total fees, tips &amp; app cost ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="advFee" value="5" min="0" step="0.5" /></div>
+            <small>Include express delivery fees, optional tips, or monthly membership costs.</small>
+          </div>
+          <div class="field">
+            <label for="advDays">Days until payday repayment</label>
+            <input type="number" id="advDays" value="14" min="1" step="1" />
+          </div>
+        </div>
+
+        <!-- MODE 2: PERSONAL LOAN -->
+        <div id="fields-personal" hidden>
+          <div class="field">
+            <label>Quick examples</label>
+            <div class="presets">
+              <button type="button" data-loan="5000,14,36">$5,000 · 14% · 36 mo</button>
+              <button type="button" data-loan="10000,12,48">$10,000 · 12% · 48 mo</button>
+              <button type="button" data-loan="2500,18,24">$2,500 · 18% · 24 mo</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="plAmount">Loan amount you want ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="plAmount" value="5000" min="100" step="100" /></div>
+          </div>
+          <div class="field">
+            <label for="plApr">Estimated APR (%)</label>
+            <input type="number" id="plApr" value="14" min="0" max="100" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="plMonths">Payback time (months)</label>
+            <select id="plMonths">
+              <option value="12">12 months (1 year)</option>
+              <option value="24">24 months (2 years)</option>
+              <option value="36" selected>36 months (3 years)</option>
+              <option value="48">48 months (4 years)</option>
+              <option value="60">60 months (5 years)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- MODE 3: AUTO LOAN -->
+        <div id="fields-auto" hidden>
+          <div class="field">
+            <label>Quick examples</label>
+            <div class="presets">
+              <button type="button" data-auto="22000,3000,7.5,60">$22k car · $3k down · 7.5% · 60m</button>
+              <button type="button" data-auto="15000,2000,8.5,48">$15k car · $2k down · 8.5% · 48m</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="autoPrice">Vehicle price ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="autoPrice" value="22000" min="500" step="500" /></div>
+          </div>
+          <div class="field">
+            <label for="autoDown">Down payment + trade-in value ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="autoDown" value="3000" min="0" step="500" /></div>
+            <small>Subtracted first so you only pay interest on what you finance.</small>
+          </div>
+          <div class="field">
+            <label for="autoApr">Estimated auto APR (%)</label>
+            <input type="number" id="autoApr" value="7.5" min="0" max="50" step="0.25" />
+          </div>
+          <div class="field">
+            <label for="autoMonths">Loan term (months)</label>
+            <select id="autoMonths">
+              <option value="36">36 months (3 years)</option>
+              <option value="48">48 months (4 years)</option>
+              <option value="60" selected>60 months (5 years)</option>
+              <option value="72">72 months (6 years)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- MODE 4: LINE OF CREDIT -->
+        <div id="fields-loc" hidden>
+          <div class="field">
+            <label>Quick examples</label>
+            <div class="presets">
+              <button type="button" data-loc="4000,16,200">$4,000 drawn · 16% · $200/mo</button>
+              <button type="button" data-loc="8000,14,350">$8,000 drawn · 14% · $350/mo</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="locDraw">Amount you draw from the line ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="locDraw" value="4000" min="100" step="100" /></div>
+          </div>
+          <div class="field">
+            <label for="locApr">Line of credit APR (%)</label>
+            <input type="number" id="locApr" value="16" min="0" max="100" step="0.5" />
+          </div>
+          <div class="field">
+            <label for="locPayment">Planned monthly payment ($)</label>
+            <div class="input-wrap"><span>$</span><input type="number" id="locPayment" value="200" min="10" step="10" /></div>
+            <small>Small payments on a line of credit mean you pay interest longer.</small>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button type="submit" class="btn-primary" id="runCalcBtn">Calculate Real Cost</button>
+          <button type="button" class="btn-secondary" id="resetHubBtn">Reset</button>
+        </div>
+      </form>
+
+      <section class="panel" id="resultsPanel" aria-live="polite">
+        <h2>Step 3: What you actually pay</h2>
+        <div class="headline">
+          <div class="label" id="heroResultLabel">Main Takeaway</div>
+          <div class="big" id="heroResultBig">—</div>
+          <div class="sub" id="heroResultSub"></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><span id="stat1Label">Extra Cost</span><strong id="stat1Val">—</strong></div>
+          <div class="stat"><span id="stat2Label">Total Paid Back</span><strong id="stat2Val">—</strong></div>
+        </div>
+
+        <div class="plain-box">
+          <strong>Plain-English Check (Protecting Your Wallet)</strong>
+          <div id="plainAdvice"></div>
+        </div>
+
+        <div class="warning">
+          <strong>Educational estimate only:</strong> Actual lender offers, APRs, origination fees, taxes, title/registration fees, and credit line terms vary by provider and credit profile. Always read official terms before applying.
+        </div>
+
+        <div class="next-step">
+          <span id="nextStepText">Want to compare paycheck advance options?</span>
+          <a id="nextStepLink" href="/cash-advance-apps.html">View Cash Advance Apps &rarr;</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="guide-grid">
+      <div class="guide-card">
+        <h3>Paycheck Advance Apps</h3>
+        <p>See how short-term wage advances work, when 0% claims include tips or express fees, and what to check first.</p>
+        <a href="/cash-advance-apps.html">Read Cash Advance Guide &rarr;</a>
+      </div>
+      <div class="guide-card">
+        <h3>Personal Loans &amp; Marketplaces</h3>
+        <p>Compare installment loan marketplaces and lenders offering fixed monthly payments and soft-pull checks where available.</p>
+        <a href="/same-day-personal-loans.html">Compare Personal Loans &rarr;</a>
+      </div>
+      <div class="guide-card">
+        <h3>Dedicated Fee-to-APR Tool</h3>
+        <p>Open the standalone cash advance APR page with full yearly frequency breakdowns and side-by-side rate tables.</p>
+        <a href="/cash-advance-fee-apr-calculator.html">Open Standalone APR Page &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a><a href="/about.html">About</a><a href="/es/">Español (US)</a>
+        <a href="/cash-advance-apps.html">Cash Advance Apps</a><a href="/same-day-personal-loans.html">Personal Loans</a><a href="/early-payday-apps.html">Early Payday</a>
+        <a href="/cash-advance-fee-apr-calculator.html">APR Calculator</a><a href="/legal.html#disclosure">Advertiser Disclosure</a>
+        <a href="/legal.html#non-lender">Non-Lender Notice</a><a href="/legal.html#privacy">Privacy Policy</a>
+        <a href="/legal.html#cookies">Cookie Policy</a><a href="/legal.html#ccpa">State Privacy Rights</a><a href="/legal.html#terms">Terms of Use</a>
+      </div>
+      <p><strong>Editorial &amp; Partner Contact:</strong> <a href="mailto:editorial@instacash.com">editorial@instacash.com</a> • <a href="/about.html">About instacash</a></p>
+      <p><strong>Disclosure:</strong> instacash is an independent, advertising-supported comparison directory operated in Palm Beach, Florida. It does not issue loans, credit, or wage advances. We may receive referral fees from partners.</p>
+      <p>© 2026 instacash. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const usd = n => "$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: n < 100 && n % 1 !== 0 ? 2 : 0, maximumFractionDigits: 2 });
+    const usdExact = n => "$" + Number(n || 0).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    let currentMode = "advance";
+
+    const modes = ["advance", "personal", "auto", "loc"];
+    function setMode(mode) {
+      currentMode = mode;
+      modes.forEach(m => {
+        $("tab-" + m).setAttribute("aria-selected", String(m === mode));
+        $("fields-" + m).hidden = m !== mode;
+      });
+      calculate(false);
+    }
+
+    function amortizePayment(principal, apr, months) {
+      if (principal <= 0 || months <= 0) return { payment: 0, totalPaid: 0, totalInterest: 0 };
+      const r = (apr / 100) / 12;
+      if (r === 0) {
+        const payment = principal / months;
+        return { payment, totalPaid: principal, totalInterest: 0 };
+      }
+      const payment = principal * (r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1);
+      const totalPaid = payment * months;
+      return { payment, totalPaid, totalInterest: Math.max(0, totalPaid - principal) };
+    }
+
+    function calculate(scrollOnMobile = false) {
+      if (currentMode === "advance") {
+        const amt = Math.max(1, parseFloat($("advAmount").value) || 0);
+        const fee = Math.max(0, parseFloat($("advFee").value) || 0);
+        const days = Math.max(1, parseFloat($("advDays").value) || 14);
+        const apr = (fee / amt) * (365 / days) * 100;
+        const aprText = (apr >= 100 ? Math.round(apr) : apr.toFixed(1)) + "% APR";
+
+        $("heroResultLabel").textContent = "Annualized Cost Rate";
+        $("heroResultBig").textContent = aprText;
+        $("heroResultSub").textContent = `Paying ${usdExact(fee)} to borrow ${usd(amt)} for ${days} days.`;
+        $("stat1Label").textContent = "Extra Fee Paid This Time";
+        $("stat1Val").textContent = usdExact(fee);
+        $("stat2Label").textContent = "Total You Repay";
+        $("stat2Val").textContent = usdExact(amt + fee);
+
+        if (fee === 0) {
+          $("plainAdvice").textContent = "Zero fees entered. Make sure there are no hidden express fees, mandatory tips, or monthly app charges you wouldn't otherwise pay.";
+        } else if (apr > 50) {
+          $("plainAdvice").textContent = `Even though ${usdExact(fee)} sounds small, repaying in ${days} days equals ${aprText}. Only use a fee advance if the short-term bridge saves you a bigger fee or urgent bill problem—and skip optional tips when possible.`;
+        } else {
+          $("plainAdvice").textContent = `This short-term fee equals ${aprText}. Always compare the total dollar cost against waiting a few days or using a lower-cost option.`;
+        }
+        $("nextStepText").textContent = "Want to compare cash advance apps or see full yearly breakdowns?";
+        $("nextStepLink").href = "/cash-advance-apps.html";
+        $("nextStepLink").textContent = "Compare Cash Advance Apps →";
+      }
+
+      if (currentMode === "personal") {
+        const amt = Math.max(100, parseFloat($("plAmount").value) || 0);
+        const apr = Math.max(0, parseFloat($("plApr").value) || 0);
+        const months = parseInt($("plMonths").value, 10) || 36;
+        const { payment, totalPaid, totalInterest } = amortizePayment(amt, apr, months);
+
+        $("heroResultLabel").textContent = "Estimated Monthly Payment";
+        $("heroResultBig").textContent = usdExact(payment) + "/mo";
+        $("heroResultSub").textContent = `For ${usd(amt)} at ${apr}% APR over ${months} months.`;
+        $("stat1Label").textContent = "Total Extra Interest";
+        $("stat1Val").textContent = usdExact(totalInterest);
+        $("stat2Label").textContent = "Total Paid Over Term";
+        $("stat2Val").textContent = usdExact(totalPaid);
+        $("plainAdvice").textContent = `You borrow ${usd(amt)} and pay ${usdExact(totalInterest)} extra in interest over ${months} months. Picking a shorter term raises the monthly bill, while stretching to more months lowers each payment but increases total interest.`;
+        $("nextStepText").textContent = "Ready to compare personal loan marketplaces and lenders?";
+        $("nextStepLink").href = "/same-day-personal-loans.html";
+        $("nextStepLink").textContent = "Compare Personal Loans →";
+      }
+
+      if (currentMode === "auto") {
+        const price = Math.max(500, parseFloat($("autoPrice").value) || 0);
+        const down = Math.max(0, parseFloat($("autoDown").value) || 0);
+        const financed = Math.max(0, price - down);
+        const apr = Math.max(0, parseFloat($("autoApr").value) || 0);
+        const months = parseInt($("autoMonths").value, 10) || 60;
+        const { payment, totalPaid, totalInterest } = amortizePayment(financed, apr, months);
+
+        $("heroResultLabel").textContent = "Estimated Monthly Car Payment";
+        $("heroResultBig").textContent = usdExact(payment) + "/mo";
+        $("heroResultSub").textContent = `Financed balance: ${usd(financed)} (${usd(price)} price minus ${usd(down)} down/trade) at ${apr}% APR for ${months} mo.`;
+        $("stat1Label").textContent = "Total Auto Interest";
+        $("stat1Val").textContent = usdExact(totalInterest);
+        $("stat2Label").textContent = "Financed Total + Interest";
+        $("stat2Val").textContent = usdExact(totalPaid);
+        $("plainAdvice").textContent = `Putting ${usd(down)} down lowers what you finance to ${usd(financed)}. Remember to budget separately for sales tax, title, registration, and car insurance so the full monthly car cost doesn't catch you off guard.`;
+        $("nextStepText").textContent = "Want to explore auto financing and loan listings?";
+        $("nextStepLink").href = "/#offers";
+        $("nextStepLink").textContent = "Browse Loan & Auto Listings →";
+      }
+
+      if (currentMode === "loc") {
+        const draw = Math.max(100, parseFloat($("locDraw").value) || 0);
+        const apr = Math.max(0, parseFloat($("locApr").value) || 0);
+        const pmt = Math.max(10, parseFloat($("locPayment").value) || 0);
+        const r = (apr / 100) / 12;
+        const firstMonthInterest = draw * r;
+
+        if (r > 0 && pmt <= firstMonthInterest) {
+          $("heroResultLabel").textContent = "Warning: Payment Too Low";
+          $("heroResultBig").textContent = "Balance Grows";
+          $("heroResultSub").textContent = `First-month interest alone is about ${usdExact(firstMonthInterest)}, which is more than your ${usdExact(pmt)} payment.`;
+          $("stat1Label").textContent = "First-Month Interest";
+          $("stat1Val").textContent = usdExact(firstMonthInterest);
+          $("stat2Label").textContent = "Principal Paid Month 1";
+          $("stat2Val").textContent = "$0.00";
+          $("plainAdvice").textContent = `Your monthly payment needs to be higher than ${usdExact(firstMonthInterest)} just to cover interest—otherwise your balance won't shrink.`;
+        } else {
+          let bal = draw;
+          let totalInt = 0;
+          let m = 0;
+          while (bal > 0.01 && m < 600) {
+            const interest = bal * r;
+            const principalPay = Math.min(bal, pmt - interest);
+            totalInt += interest;
+            bal -= principalPay;
+            m++;
+          }
+          const monthsText = m >= 600 ? "50+ yrs" : `${m} mo`;
+          $("heroResultLabel").textContent = "Estimated Payoff Time";
+          $("heroResultBig").textContent = monthsText;
+          $("heroResultSub").textContent = `Paying ${usdExact(pmt)}/mo on a ${usd(draw)} draw at ${apr}% APR.`;
+          $("stat1Label").textContent = "Estimated Total Interest";
+          $("stat1Val").textContent = usdExact(totalInt);
+          $("stat2Label").textContent = "Estimated Total Paid";
+          $("stat2Val").textContent = usdExact(draw + totalInt);
+          $("plainAdvice").textContent = `Paying ${usdExact(pmt)} each month pays off a ${usd(draw)} draw in about ${monthsText} and costs roughly ${usdExact(totalInt)} in interest—assuming you don't draw more balance along the way.`;
+        }
+        $("nextStepText").textContent = "Compare structured loans and financial tools on instacash:";
+        $("nextStepLink").href = "/same-day-personal-loans.html";
+        $("nextStepLink").textContent = "Compare Personal Loans →";
+      }
+
+      if (scrollOnMobile && window.innerWidth <= 900) {
+        $("resultsPanel").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    modes.forEach(m => {
+      $("tab-" + m).addEventListener("click", () => setMode(m));
+    });
+
+    $("hubForm").addEventListener("submit", e => {
+      e.preventDefault();
+      calculate(true);
+    });
+
+    $("resetHubBtn").addEventListener("click", () => {
+      $("advAmount").value = "100"; $("advFee").value = "5"; $("advDays").value = "14";
+      $("plAmount").value = "5000"; $("plApr").value = "14"; $("plMonths").value = "36";
+      $("autoPrice").value = "22000"; $("autoDown").value = "3000"; $("autoApr").value = "7.5"; $("autoMonths").value = "60";
+      $("locDraw").value = "4000"; $("locApr").value = "16"; $("locPayment").value = "200";
+      calculate(false);
+    });
+
+    document.querySelectorAll("[data-adv]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [a, f, d] = btn.dataset.adv.split(",");
+        $("advAmount").value = a; $("advFee").value = f; $("advDays").value = d;
+        calculate(false);
+      });
+    });
+
+    document.querySelectorAll("[data-loan]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [a, r, m] = btn.dataset.loan.split(",");
+        $("plAmount").value = a; $("plApr").value = r; $("plMonths").value = m;
+        calculate(false);
+      });
+    });
+
+    document.querySelectorAll("[data-auto]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [p, d, r, m] = btn.dataset.auto.split(",");
+        $("autoPrice").value = p; $("autoDown").value = d; $("autoApr").value = r; $("autoMonths").value = m;
+        calculate(false);
+      });
+    });
+
+    document.querySelectorAll("[data-loc]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [d, r, p] = btn.dataset.loc.split(",");
+        $("locDraw").value = d; $("locApr").value = r; $("locPayment").value = p;
+        calculate(false);
+      });
+    });
+
+    document.querySelectorAll("#hubForm input, #hubForm select").forEach(el => {
+      el.addEventListener("input", () => calculate(false));
+      el.addEventListener("change", () => calculate(false));
+    });
+
+    calculate(false);
+  </script>
+</body>
+</html>
