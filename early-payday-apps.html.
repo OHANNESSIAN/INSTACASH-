@@ -3,57 +3,128 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Early Payday &amp; Direct Deposit Apps (2026) — Get Paid Up to 2 Days Early | instacash</title>
-  <meta name="description" content="Compare top early direct deposit and earned-wage apps including Current, Varo, EarnIn, MoneyLion, and Dave. Get paid up to 2 days early with 0% APR options." />
+  <meta name="robots" content="index,follow" />
+  <title>Early Direct Deposit &amp; Digital Banking — How Paycheck Timing Works | instacash</title>
+  <meta name="description" content="Learn how early direct deposit works via ACH payroll timing, compare digital banking and card accounts on instacash, and see how early direct deposit differs from cash advance apps." />
   <link rel="canonical" href="https://instacash.com/early-payday-apps.html" />
-  <meta property="og:title" content="Early Payday &amp; Direct Deposit Apps (2026) — Get Paid Up to 2 Days Early | instacash" />
-  <meta property="og:description" content="Compare early paycheck apps and banking platforms that release direct deposits up to 2 days early alongside 0% APR wage advances." />
+  <meta property="og:title" content="Early Direct Deposit &amp; Digital Banking — How Paycheck Timing Works | instacash" />
+  <meta property="og:description" content="Learn how ACH direct deposit timing works and compare digital banking and card accounts side by side on instacash." />
   <meta property="og:url" content="https://instacash.com/early-payday-apps.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://instacash.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Early Direct Deposit &amp; Digital Banking | instacash" />
+  <meta name="twitter:description" content="Learn how ACH direct deposit timing works and compare digital banking and card accounts side by side on instacash." />
+  <meta name="twitter:image" content="https://instacash.com/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebPage",
-          "name": "Early Payday and Direct Deposit Apps Compared",
-          "url": "https://instacash.com/early-payday-apps.html",
-          "description": "Side-by-side comparison of early direct deposit apps and earned-wage access accounts."
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://instacash.com/#organization",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "logo": "https://instacash.com/logo.png",
+        "email": "editorial@instacash.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Palm Beach",
+          "addressRegion": "FL",
+          "addressCountry": "US"
         },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How do early direct deposit apps let you get paid up to 2 days early?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Employers typically submit payroll files to the Automated Clearing House (ACH) network 1 to 2 days before your scheduled payday. Early payday accounts like Current, Varo, and MoneyLion RoarMoney release funds as soon as they receive the payroll payment file rather than holding it until the official settlement date."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is early direct deposit the same as a cash advance?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Early direct deposit simply gives you access to your incoming paycheck up to 2 days early at no extra fee once payroll is submitted, whereas a cash advance or earned-wage app lets you access funds even earlier in your pay cycle before payroll files are sent."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I have to switch my entire paycheck to use early direct deposit?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Not necessarily. Many payroll providers allow split direct deposits, letting you route a fixed dollar amount or percentage of each paycheck to an early-payday account while keeping the rest in your primary bank."
-              }
-            }
-          ]
+        "description": "Independent U.S. comparison directory for personal loans, digital banking, and credit monitoring tools."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://instacash.com/#website",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
         }
-      ]
-    }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://instacash.com/early-payday-apps.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://instacash.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Early Payday & Direct Deposit",
+            "item": "https://instacash.com/early-payday-apps.html"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://instacash.com/early-payday-apps.html#webpage",
+        "name": "Early Direct Deposit & Digital Banking — How Paycheck Timing Works | instacash",
+        "url": "https://instacash.com/early-payday-apps.html",
+        "dateModified": "2026-12-09",
+        "inLanguage": "en-US",
+        "author": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://instacash.com/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://instacash.com/early-payday-apps.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does early direct deposit work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Employers typically submit payroll files through the Automated Clearing House (ACH) network before the scheduled payday. Some banks and digital accounts post eligible direct deposits as soon as the payment instruction is received rather than waiting until the settlement date, depending on when your payer submits payroll."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is early direct deposit the same as a cash advance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Early direct deposit gives you access to your own incoming paycheck once your employer submits payroll, whereas a cash advance or earned-wage app advances funds before payroll files are sent and may involve express fees, tips, or memberships."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to switch my entire paycheck to use a new direct deposit account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Many employers and payroll platforms allow split direct deposits, letting you route a set dollar amount or percentage of each paycheck to a secondary account while keeping the remainder in your primary bank."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is early paycheck timing guaranteed every pay period?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Even when a bank or digital account supports early direct deposit, actual posting time depends on when your employer or payer submits the ACH payment file, bank holidays, and account verification rules."
+            }
+          }
+        ]
+      }
+    ]
+  }
   </script>
   <style>
     :root {
@@ -72,362 +143,120 @@
       --radius: 14px;
       --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--page-bg);
-      color: var(--text-main);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
-
-    .top-disclosure {
-      background: var(--brand-navy);
-      color: #E2E8F0;
-      font-size: 12px;
-      text-align: center;
-      padding: 8px 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
+    [hidden] { display: none !important; }
+    .top-disclosure { background: var(--brand-navy); color: #E2E8F0; font-size: 12px; text-align: center; padding: 8px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
     .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
-
-    header {
-      background: var(--surface);
-      color: var(--brand-navy);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      border-bottom: 1px solid var(--border);
-      box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04);
-    }
-    .nav-wrap {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 26px;
-      letter-spacing: -0.7px;
-      line-height: 1;
-    }
-    .logo-mark {
-      width: 40px;
-      height: 40px;
-      min-width: 40px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
+    header { background: var(--surface); color: var(--brand-navy); position: sticky; top: 0; z-index: 50; border-bottom: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04); }
+    .nav-wrap { max-width: 1140px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 26px; letter-spacing: -0.7px; line-height: 1; }
+    .logo-mark { width: 40px; height: 40px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; }
     .logo-mark svg { width: 40px; height: 40px; display: block; }
     .logo-wordmark .insta { color: var(--brand-green); }
     .logo-wordmark .cash { color: var(--brand-navy); }
-    .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
     .nav-links a:hover, .nav-links a.active-link { color: var(--brand-blue-dark); }
-
-    .hero {
-      background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%);
-      color: #FFFFFF;
-      padding: 44px 20px 60px;
-    }
-    .hero-inner {
-      max-width: 1140px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .breadcrumb {
-      font-size: 12px;
-      color: #CBD5E1;
-      margin-bottom: 12px;
-    }
+    .nav-cta { background: var(--brand-green); color: #FFFFFF !important; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+    .nav-cta:hover { background: var(--brand-green-dark); }
+    .lang-switch { background: #F1F5F9; border: 1px solid var(--border); color: var(--brand-navy); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .lang-switch:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
+    .hero { background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%); color: #FFFFFF; padding: 44px 20px 60px; }
+    .hero-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .breadcrumb { font-size: 12px; color: #CBD5E1; margin-bottom: 12px; }
     .breadcrumb a:hover { text-decoration: underline; }
-    .hero-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(110, 231, 183, 0.45);
-      color: #A7F3D0;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-    .hero h1 {
-      font-size: clamp(28px, 4vw, 42px);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.8px;
-      margin-bottom: 14px;
-    }
-    .hero p {
-      color: #E2E8F0;
-      font-size: 16px;
-      max-width: 550px;
-      margin-bottom: 22px;
-    }
-    .trust-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 13px;
-      color: #F8FAFC;
-    }
+    .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
+    .hero p { color: #E2E8F0; font-size: 16px; max-width: 550px; margin-bottom: 20px; }
+    .trust-pills { display: flex; flex-wrap: wrap; gap: 14px 18px; font-size: 13px; color: #F8FAFC; }
     .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
     .check-dot { color: var(--brand-green); font-weight: 800; }
-
-    .calc-card {
-      background: var(--surface);
-      color: var(--text-main);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24);
-    }
-    .calc-label { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
-    .calc-amount {
-      font-size: 40px;
-      font-weight: 800;
-      color: var(--brand-navy);
-      margin: 6px 0 14px;
-      letter-spacing: -1px;
-    }
-    input[type="range"] {
-      width: 100%;
-      accent-color: var(--brand-green);
-      height: 7px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-    .range-labels {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 6px;
-      margin-bottom: 18px;
-    }
-    .calc-note {
-      background: var(--brand-green-soft);
-      color: var(--brand-navy);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 12px 14px;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .container {
-      max-width: 1140px;
-      margin: -28px auto 60px;
-      padding: 0 20px;
-    }
-    .filter-bar {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 18px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
+    .summary-card { background: var(--surface); color: var(--text-main); border-radius: var(--radius); padding: 26px; box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24); }
+    .summary-label { font-size: 12px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px; }
+    .summary-card h2 { font-size: 21px; font-weight: 800; color: var(--brand-navy); margin-bottom: 10px; line-height: 1.25; }
+    .summary-card p { font-size: 13px; color: var(--text-muted); margin-bottom: 14px; }
+    .summary-list { list-style: none; font-size: 13px; color: var(--brand-navy); display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+    .summary-list li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
+    .summary-cta { display: block; width: 100%; text-align: center; background: var(--brand-blue-dark); color: #FFFFFF; font-size: 13px; font-weight: 800; padding: 11px 14px; border-radius: 10px; }
+    .summary-cta:hover { background: var(--brand-navy); }
+    .container { max-width: 1140px; margin: -28px auto 60px; padding: 0 20px; }
+    .trust-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; box-shadow: var(--shadow); margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text-muted); }
+    .trust-bar strong { color: var(--brand-navy); }
+    .trust-bar a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
+    .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: #F8FAFC;
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--brand-blue-dark);
-      color: #FFFFFF;
-      border-color: var(--brand-blue-dark);
-    }
+    .filter-btn { border: 1px solid var(--border); background: #F8FAFC; color: var(--text-muted); font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
+    .filter-btn[aria-pressed="true"], .filter-btn:hover { background: var(--brand-blue-dark); color: #FFFFFF; border-color: var(--brand-blue-dark); }
     .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
-
-    .offers-list { display: flex; flex-direction: column; gap: 18px; }
-    .offer-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
-      position: relative;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
+    .directory-notice { background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; font-size: 13px; color: var(--text-muted); margin-bottom: 22px; }
+    .offers-list { display: flex; flex-direction: column; gap: 16px; }
+    .offer-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); position: relative; transition: transform 0.15s ease, border-color 0.15s ease; }
     .offer-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
-    .offer-card.featured { border: 2px solid var(--brand-green); }
-    .ribbon {
-      position: absolute;
-      top: -12px;
-      left: 24px;
-      background: var(--brand-green);
-      color: #FFFFFF;
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      padding: 4px 12px;
-      border-radius: 999px;
-    }
-
-    .offer-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 1.6fr 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-    .brand-col h2 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
-    .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
-    .rating-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #E0F2FE;
-      color: #0369A1;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-    }
-
-    .metrics-col {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      background: #F8FAFC;
-      padding: 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
+    .ribbon { position: absolute; top: -11px; left: 22px; background: #E2E8F0; color: var(--brand-navy); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 11px; border-radius: 999px; }
+    .offer-grid { display: grid; grid-template-columns: 1.2fr 1.8fr; gap: 22px; align-items: center; }
+    .brand-col h3 { font-size: 19px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
+    .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
+    .cat-pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+    .metrics-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: #F8FAFC; padding: 12px; border-radius: 10px; border: 1px solid var(--border); }
     .metric-item span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
-    .metric-item strong { font-size: 14px; font-weight: 800; color: var(--brand-navy); }
-
-    .bullets {
-      list-style: none;
-      margin-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-    .bullets li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
-
-    .cta-col { text-align: center; }
-    .cta-btn {
-      display: block;
-      width: 100%;
-      background: var(--brand-blue);
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 15px;
-      padding: 14px 20px;
-      border-radius: 10px;
-      transition: background 0.15s ease;
-    }
-    .cta-btn:hover { background: var(--brand-blue-dark); }
-    .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
-
-    .info-section {
-      margin-top: 44px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 34px 28px;
-    }
-    .info-section h2 { font-size: 23px; font-weight: 800; color: var(--brand-navy); margin-bottom: 18px; }
-    .info-section p.lead { font-size: 15px; color: var(--text-muted); margin-bottom: 20px; }
-
-    .faq-list { display: flex; flex-direction: column; gap: 14px; }
-    .faq-item {
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 20px;
-    }
-    .faq-item h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
-    .faq-item p { font-size: 14px; color: var(--text-muted); }
-
-    .related-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 12px;
-    }
-    .related-pill {
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      color: var(--brand-navy);
-      font-size: 13px;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 10px;
-      transition: border-color 0.15s ease;
-    }
-    .related-pill:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
-
-    footer {
-      background: var(--brand-navy);
-      color: #E2E8F0;
-      padding: 44px 20px;
-      font-size: 13px;
-    }
+    .metric-item strong { font-size: 13px; font-weight: 800; color: var(--brand-navy); }
+    .bullets { list-style: none; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--text-muted); }
+    .bullets li::before { content: "• "; color: var(--brand-green-dark); font-weight: 800; }
+    .info-section { margin-top: 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 26px; }
+    .info-section h2 { font-size: 23px; font-weight: 800; color: var(--brand-navy); margin-bottom: 12px; }
+    .info-section > p { font-size: 14px; color: var(--text-muted); margin-bottom: 18px; max-width: 780px; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+    .guide-box { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .guide-box h3 { font-size: 16px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
+    .guide-box p { font-size: 13px; color: var(--text-muted); }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    .comp-table th { padding: 10px 12px; border-bottom: 2px solid var(--border); color: var(--brand-navy); font-weight: 700; }
+    .comp-table td { padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .comp-table td a { color: var(--brand-blue-dark); font-weight: 700; text-decoration: underline; }
+    .category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .category-card { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .category-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
+    .category-card h3 { font-size: 16px; font-weight: 800; color: var(--brand-navy); margin-bottom: 6px; }
+    .category-card p { font-size: 13px; color: var(--text-muted); }
+    .category-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    details.faq-item { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+    details.faq-item summary { font-size: 15px; font-weight: 700; color: var(--brand-navy); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after { content: "+"; font-size: 18px; font-weight: 800; color: var(--brand-blue-dark); }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { font-size: 14px; color: var(--text-muted); margin-top: 10px; }
+    details.faq-item a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
+    footer { background: var(--brand-navy); color: #E2E8F0; padding: 44px 20px; font-size: 13px; }
     .footer-inner { max-width: 1140px; margin: 0 auto; }
-    .footer-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-      margin-bottom: 24px;
-    }
+    .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); margin-bottom: 24px; }
     footer .logo-wordmark .cash { color: #FFFFFF; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; color: #E2E8F0; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; color: #E2E8F0; }
     .footer-links a:hover { text-decoration: underline; }
     .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
-
+    .legal-copy a { color: #6EE7B7; text-decoration: underline; }
     @media (max-width: 860px) {
       .hero-inner { grid-template-columns: 1fr; }
       .offer-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+      .metrics-col { grid-template-columns: 1fr; }
+      .nav-links a:not(.lang-switch):not(.nav-cta) { display: none; }
+      .comp-table thead { display: none; }
+      .comp-table, .comp-table tbody, .comp-table tr, .comp-table td { display: block; width: 100%; }
+      .comp-table tr { background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+      .comp-table td { border: none; padding: 4px 0; }
+      .comp-table td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--brand-navy); }
     }
   </style>
 </head>
 <body>
-
   <div class="top-disclosure">
-    Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="legal.html#disclosure">Learn more.</a>
+    Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="/legal.html#disclosure">Learn more.</a>
   </div>
-
   <header>
     <div class="nav-wrap">
-      <a href="index.html" class="logo" aria-label="instacash Home">
+      <a href="/" class="logo" aria-label="instacash Home">
         <span class="logo-mark" aria-hidden="true">
           <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
             <path d="M18 7A18 18 0 0 0 8.5 31" stroke="#10B981" stroke-width="4.2" stroke-linecap="round"/>
@@ -440,10 +269,13 @@
         <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
       </a>
       <nav class="nav-links">
-        <a href="index.html">All Options</a>
-        <a href="cash-advance-apps.html">Cash Advance Apps</a>
-        <a href="same-day-personal-loans.html">Personal Loans</a>
-        <a href="early-payday-apps.html" class="active-link">Early Payday</a>
+        <a href="/cash-advance-apps.html">Cash Advance Apps</a>
+        <a href="/same-day-personal-loans.html">Personal Loans</a>
+        <a href="/early-payday-apps.html" class="active-link">Early Payday</a>
+        <a href="/cash-advance-fee-apr-calculator.html">APR Calculator</a>
+        <a href="#faq">FAQs</a>
+        <a href="/#offers" class="nav-cta">Compare</a>
+        <a href="/es/" class="lang-switch">Español (US)</a>
       </nav>
     </div>
   </header>
@@ -451,70 +283,261 @@
   <section class="hero">
     <div class="hero-inner">
       <div>
-        <div class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Early Payday &amp; Direct Deposit Apps</div>
-        <div class="hero-tag">• 2026 Comparison • Get Paid Up to 2 Days Early</div>
-        <h1>Early Payday &amp; Direct Deposit Apps Compared</h1>
-        <p>Stop waiting for traditional bank holds. Compare mobile banking accounts and earned-wage apps that unlock your paycheck up to 2 days early—plus optional 0% APR advances between paydays.</p>
+        <div class="breadcrumb"><a href="/">Home</a> &rsaquo; Early Payday &amp; Direct Deposit</div>
+        <div class="hero-tag">• Last Reviewed: December 9, 2026 • Digital Banking &amp; Direct Deposit</div>
+        <h1>Early Direct Deposit &amp; Digital Banking Accounts</h1>
+        <p>Understand how ACH payroll timing works, compare digital banking and card providers on instacash, and see how early direct deposit differs from fee-based paycheck advance apps.</p>
         <div class="trust-pills">
-          <span><strong class="check-dot">✓</strong> Up to 2 Days Early Pay</span>
-          <span><strong class="check-dot">✓</strong> Built-In Advance Limits</span>
-          <span><strong class="check-dot">✓</strong> No Hard Credit Check</span>
+          <span><strong class="check-dot">✓</strong> Access Your Own Deposited Pay</span>
+          <span><strong class="check-dot">✓</strong> Timing Depends on Payer ACH File</span>
+          <span><strong class="check-dot">✓</strong> Independent Comparison Directory</span>
         </div>
       </div>
-
-      <div class="calc-card">
-        <div class="calc-label">Mid-Cycle Cash Backup Needed</div>
-        <div class="calc-amount" id="amountDisplay">$500</div>
-        <input type="range" id="amountSlider" min="50" max="1000" step="50" value="500" aria-label="Mid-cycle advance backup amount" />
-        <div class="range-labels">
-          <span>$50</span>
-          <span>$250</span>
-          <span>$500</span>
-          <span>$1,000</span>
-        </div>
-        <div class="calc-note" id="calcSummary">Showing early-payday apps supporting $500 backup</div>
+      <div class="summary-card">
+        <div class="summary-label">Quick Takeaway</div>
+        <h2>Direct Deposit vs. Paying Advance Fees</h2>
+        <p>Receiving your paycheck through a qualifying direct deposit account doesn't require borrowing—whereas cash advance apps often charge express fees, tips, or memberships.</p>
+        <ul class="summary-list">
+          <li>No loan interest or advance fee on standard payroll deposits</li>
+          <li>Split direct deposit lets you route part of each check</li>
+          <li>Compare true cost if you also use cash advance apps</li>
+        </ul>
+        <a href="/cash-advance-fee-apr-calculator.html" class="summary-cta">Check Cash Advance Fee-to-APR Math &rarr;</a>
       </div>
     </div>
   </section>
 
-  <main class="container">
-    <div class="filter-bar">
-      <div class="filter-tabs">
-        <button class="filter-btn active" data-filter="all">All Early Payday Options</button>
-        <button class="filter-btn" data-filter="two-day">Up to 2 Days Early Direct Deposit</button>
-        <button class="filter-btn" data-filter="ewa">Earned-Wage Access (Any Bank)</button>
-      </div>
-      <div class="match-count" id="matchCount">Showing 5 early-payday providers</div>
+  <main class="container" id="offers">
+    <div class="trust-bar">
+      <div><strong>Compiled by the <a href="/about.html">instacash Editorial Team</a></strong> • Last reviewed: December 9, 2026. <a href="/about.html">About &amp; methodology</a></div>
+      <div>Not a lender or bank. <a href="/legal.html#disclosure">Advertiser disclosure</a></div>
     </div>
 
-    <div class="offers-list" id="offersContainer"></div>
+    <div class="filter-bar">
+      <div class="filter-tabs" role="group" aria-label="Filter banking and card providers">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Banking &amp; Card Providers (5)</button>
+        <button type="button" class="filter-btn" data-filter="wallet" aria-pressed="false">Digital Wallets &amp; Direct Deposit</button>
+        <button type="button" class="filter-btn" data-filter="bank" aria-pressed="false">Banks &amp; Card Issuers</button>
+      </div>
+      <div class="match-count" id="matchCount" aria-live="polite">Showing all 5 providers</div>
+    </div>
 
-    <section class="info-section">
-      <h2>Early Direct Deposit vs. Earned-Wage Access</h2>
-      <p class="lead"><strong>Early direct deposit accounts</strong> (like Current, Varo, and MoneyLion RoarMoney) release your paycheck up to 2 days early as soon as your employer's payroll file arrives, with no advance fee. <strong>Earned-wage access apps</strong> (like EarnIn and Dave) connect to your existing checking account and let you pull earned pay even earlier in the pay cycle. You can also browse all 13 cash advance and loan providers on the <a href="index.html" style="color: var(--brand-blue-dark); font-weight: 700; text-decoration: underline;">instacash homepage</a>.</p>
+    <div class="directory-notice">
+      Provider profiles below summarize key banking and card features from the instacash directory. Direct outbound partner referral links are currently being activated, and official account terms, deposit posting rules, and fees are set by each provider.
+    </div>
 
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3>How do early direct deposit apps let you get paid up to 2 days early?</h3>
-          <p>Employers typically submit payroll files to the Automated Clearing House (ACH) network 1 to 2 days before your scheduled payday. Early payday accounts like Current, Varo, and MoneyLion RoarMoney release funds as soon as they receive the payroll payment file rather than holding it until the official settlement date.</p>
+    <div class="offers-list" id="offersContainer">
+      <article class="offer-card" data-group="wallet">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>PayPal Direct Deposit &amp; Cards</h3>
+            <div class="brand-sub">Direct deposit setup and PayPal card/account access</div>
+            <div class="cat-pill">Digital Banking &amp; Cards</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Account &amp; card limits vary</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Setup &amp; verification vary</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official PayPal terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Direct deposit &amp; card tools</li>
+              <li>Everyday digital payments</li>
+              <li>Terms set by PayPal</li>
+            </ul>
+          </div>
         </div>
-        <div class="faq-item">
-          <h3>Is early direct deposit the same as a cash advance?</h3>
-          <p>No. Early direct deposit simply gives you access to your incoming paycheck up to 2 days early at no extra fee once payroll is submitted, whereas a cash advance or earned-wage app lets you access funds even earlier in your pay cycle before payroll files are sent.</p>
+      </article>
+
+      <article class="offer-card" data-group="wallet">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Venmo Debit &amp; Credit Cards</h3>
+            <div class="brand-sub">Everyday spending with Venmo debit and credit card options</div>
+            <div class="cat-pill">Debit &amp; Credit Cards</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Card limits set on approval</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Digital access after review</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Venmo terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Debit &amp; credit card choices</li>
+              <li>Mobile account management</li>
+              <li>Subject to eligibility &amp; approval</li>
+            </ul>
+          </div>
         </div>
-        <div class="faq-item">
-          <h3>Do I have to switch my entire paycheck to use early direct deposit?</h3>
-          <p>Not necessarily. Many payroll providers allow split direct deposits, letting you route a fixed dollar amount or percentage of each paycheck to an early-payday account while keeping the rest in your primary bank.</p>
+      </article>
+
+      <article class="offer-card" data-group="bank">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>BMO</h3>
+            <div class="brand-sub">U.S. checking, savings, and banking products</div>
+            <div class="cat-pill">Retail &amp; Online Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online account opening</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official BMO terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Established U.S. banking institution</li>
+              <li>Checking &amp; savings products</li>
+              <li>Verify state availability</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="bank">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Axos Bank</h3>
+            <div class="brand-sub">Online banking and personal financial products</div>
+            <div class="cat-pill">Digital Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Digital onboarding</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Axos terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Online-first banking platform</li>
+              <li>Checking &amp; deposit accounts</li>
+              <li>Review official account terms</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="offer-card" data-group="bank">
+        <div class="ribbon">Partner Listing</div>
+        <div class="offer-grid">
+          <div class="brand-col">
+            <h3>Capital Bank</h3>
+            <div class="brand-sub">Credit card and banking offerings</div>
+            <div class="cat-pill">Credit Cards &amp; Banking</div>
+          </div>
+          <div>
+            <div class="metrics-col">
+              <div class="metric-item"><span>Range / Scope</span><strong>Credit limit varies</strong></div>
+              <div class="metric-item"><span>Timeline</span><strong>Online application review</strong></div>
+              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official card terms</strong></div>
+            </div>
+            <ul class="bullets">
+              <li>Card &amp; banking options</li>
+              <li>Subject to credit approval</li>
+              <li>Review cardholder agreement</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="info-section" id="how-it-works">
+      <h2>How Early Direct Deposit Differs From Cash Advances</h2>
+      <p>Many people confuse early direct deposit accounts with earned-wage or cash advance apps. While both can help with cash-flow timing, they work differently under the hood.</p>
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Early Direct Deposit Account</th>
+            <th>Cash Advance / Earned-Wage App</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Feature"><strong>Source of Funds</strong></td>
+            <td data-label="Early Direct Deposit">Your own employer payroll or benefit ACH deposit</td>
+            <td data-label="Cash Advance App">Short-term advance repaid on your next payday</td>
+          </tr>
+          <tr>
+            <td data-label="Feature"><strong>When Funds Arrive</strong></td>
+            <td data-label="Early Direct Deposit">When the bank/provider posts the incoming ACH file (depends on payer timing)</td>
+            <td data-label="Cash Advance App">Before payroll is sent, subject to app eligibility &amp; transfer speed</td>
+          </tr>
+          <tr>
+            <td data-label="Feature"><strong>Typical Costs</strong></td>
+            <td data-label="Early Direct Deposit">No advance fee; check standard account/card terms</td>
+            <td data-label="Cash Advance App">Optional tips, express delivery fees, or monthly memberships may apply (<a href="/cash-advance-fee-apr-calculator.html">calculate effective APR</a>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="info-section" id="tips">
+      <h2>What to Check Before Setting Up Direct Deposit</h2>
+      <div class="guide-grid">
+        <div class="guide-box">
+          <h3>1. Qualifying Deposit Rules</h3>
+          <p>Check what types of ACH transfers qualify as direct deposits (such as employer payroll vs. peer-to-peer transfers) and whether minimum deposit amounts apply to account features.</p>
+        </div>
+        <div class="guide-box">
+          <h3>2. Split Direct Deposit Options</h3>
+          <p>Most HR and payroll portals let you split your paycheck across two accounts—for example, sending a fixed amount to a spending card while keeping bills in your main bank.</p>
+        </div>
+        <div class="guide-box">
+          <h3>3. Account &amp; ATM Fees</h3>
+          <p>Review monthly maintenance fee rules, out-of-network ATM fees, instant transfer charges, and FDIC pass-through insurance disclosures on the provider's official site.</p>
         </div>
       </div>
     </section>
 
-    <section class="info-section">
-      <h2>Explore More Fast Cash Categories</h2>
-      <div class="related-links">
-        <a href="index.html" class="related-pill">All Cash Advance &amp; Loan Providers &rarr;</a>
-        <a href="cash-advance-apps.html" class="related-pill">Best Cash Advance Apps ($50–$1,000) &rarr;</a>
-        <a href="same-day-personal-loans.html" class="related-pill">Same-Day &amp; Next-Day Personal Loans ($1,000–$50,000) &rarr;</a>
+    <section class="info-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How does early direct deposit work?</summary>
+          <p>Employers typically submit payroll files through the Automated Clearing House (ACH) network before the scheduled payday. Some banks and digital accounts post eligible direct deposits as soon as the payment instruction is received rather than waiting until the settlement date, depending on when your payer submits payroll.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is early direct deposit the same as a cash advance?</summary>
+          <p>No. Early direct deposit gives you access to your own incoming paycheck once your employer submits payroll, whereas a cash advance or earned-wage app advances funds before payroll files are sent and may involve express fees, tips, or memberships. See our <a href="/cash-advance-apps.html">cash advance apps guide</a> or test fees in our <a href="/cash-advance-fee-apr-calculator.html">APR calculator</a>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I have to switch my entire paycheck to use a new direct deposit account?</summary>
+          <p>Not necessarily. Many employers and payroll platforms allow split direct deposits, letting you route a set dollar amount or percentage of each paycheck to a secondary account while keeping the remainder in your primary bank.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is early paycheck timing guaranteed every pay period?</summary>
+          <p>No. Even when a bank or digital account supports early direct deposit, actual posting time depends on when your employer or payer submits the ACH payment file, bank holidays, and account verification rules.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="info-section" id="categories">
+      <h2>Explore More on instacash</h2>
+      <div class="category-grid">
+        <a href="/" class="category-card">
+          <div>
+            <h3>Full 12-Provider Directory</h3>
+            <p>Browse personal loans, auto financing, digital banking and cards, and credit or tax tools side by side.</p>
+          </div>
+          <span class="category-link">View all providers &rarr;</span>
+        </a>
+        <a href="/cash-advance-fee-apr-calculator.html" class="category-card">
+          <div>
+            <h3>Cash Advance Fee to APR Calculator</h3>
+            <p>Convert express fees, tips, and monthly app subscriptions into an effective APR and annual dollar cost.</p>
+          </div>
+          <span class="category-link">Open APR calculator &rarr;</span>
+        </a>
+        <a href="/same-day-personal-loans.html" class="category-card">
+          <div>
+            <h3>Personal Loans &amp; Rate Marketplaces</h3>
+            <p>Compare installment loan marketplaces and online personal lenders with soft-pull rate checks where available.</p>
+          </div>
+          <span class="category-link">Compare personal loans &rarr;</span>
+        </a>
       </div>
     </section>
   </main>
@@ -535,164 +558,52 @@
           <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
         </div>
         <div class="footer-links">
-          <a href="legal.html#disclosure">Advertiser Disclosure</a>
-          <a href="legal.html#non-lender">Non-Lender &amp; APR Notice</a>
-          <a href="legal.html#privacy">Privacy Policy</a>
-          <a href="legal.html#cookies">Cookie &amp; Tracking Policy</a>
-          <a href="legal.html#ccpa">State Privacy Rights</a>
-          <a href="legal.html#terms">Terms &amp; Conditions</a>
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/es/">Español (US)</a>
+          <a href="/cash-advance-apps.html">Cash Advance Apps</a>
+          <a href="/same-day-personal-loans.html">Personal Loans</a>
+          <a href="/early-payday-apps.html">Early Payday</a>
+          <a href="/cash-advance-fee-apr-calculator.html">APR Calculator</a>
+          <a href="/legal.html#disclosure">Advertiser Disclosure</a>
+          <a href="/legal.html#non-lender">Non-Lender Notice</a>
+          <a href="/legal.html#privacy">Privacy Policy</a>
+          <a href="/legal.html#cookies">Cookie Policy</a>
+          <a href="/legal.html#ccpa">State Privacy Rights</a>
+          <a href="/legal.html#terms">Terms of Use</a>
+          <a href="/legal.html#contact">Contact</a>
         </div>
       </div>
       <div class="legal-copy">
-        <p><strong>Material Connection &amp; Affiliate Disclosure:</strong> instacash is an independent, advertising-supported comparison website and does not directly issue loans, lines of credit, or wage advances. We may receive referral fees or commissions from featured partners.</p>
-        <p><strong>Representative APR &amp; Repayment Terms:</strong> Early direct deposit timing depends on employer payroll submission; earned-wage and cash advance apps typically carry 0% APR with optional tips or express transfer fees repaid on your next payday.</p>
+        <p><strong>Editorial &amp; Partner Contact:</strong> Questions, corrections, or partnership inquiries? Email <a href="mailto:editorial@instacash.com">editorial@instacash.com</a> or visit our <a href="/about.html">About page</a>.</p>
+        <p><strong>Material Connection &amp; Affiliate Disclosure:</strong> instacash is an independent, advertising-supported comparison website operated in Palm Beach, Florida and does not directly issue loans, lines of credit, bank accounts, or wage advances. We may receive referral fees or commissions from featured partners.</p>
+        <p><strong>Terms &amp; Eligibility Notice:</strong> All loan APRs, repayment periods, account features, and service fees are set solely by the third-party provider and depend on your credit profile, state of residence, and verification.</p>
         <p>© 2026 instacash. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
   <script>
-    const EARLY_PAYDAY_PROVIDERS = [
-      {
-        name: "Current",
-        tagline: "Get Paid Up to 2 Days Early + Paycheck Advance",
-        badge: "Top Early Payday Pick",
-        featured: true,
-        rating: "4.6 / 5",
-        maxAmount: 750,
-        amountLabel: "Full Paycheck + Up to $750 Advance",
-        speedLabel: "Up to 2 Days Early Direct Deposit",
-        costLabel: "$0 Early Deposit • 0% APR Advance",
-        tags: ["two-day"],
-        bullets: ["Direct deposits released up to 2 days early", "Access up to $750 in paycheck advances", "No hard credit check required"],
-        url: "#"
-      },
-      {
-        name: "MoneyLion Instacash + RoarMoney",
-        tagline: "Early Direct Deposit + Up to $1,000 0% APR Advances",
-        badge: "Up to $1,000 Advance Cap",
-        featured: false,
-        rating: "4.7 / 5",
-        maxAmount: 1000,
-        amountLabel: "Up to $1,000 w/ Qualifying Deposit",
-        speedLabel: "Up to 2 Days Early + Instant Turbo",
-        costLabel: "0% APR • Free Standard ACH",
-        tags: ["two-day", "ewa"],
-        bullets: ["Get paid up to 2 days early with RoarMoney", "Unlocks up to $1,000 Instacash limit", "No hard credit inquiry"],
-        url: "#"
-      },
-      {
-        name: "Varo",
-        tagline: "Early Direct Deposit + Varo Advance Up to $500",
-        badge: "All-Digital Bank",
-        featured: false,
-        rating: "4.5 / 5",
-        maxAmount: 500,
-        amountLabel: "Full Paycheck + $20–$500 Advance",
-        speedLabel: "Up to 2 Days Early Direct Deposit",
-        costLabel: "$0 Early Deposit • Flat Advance Fee",
-        tags: ["two-day"],
-        bullets: ["No monthly maintenance fees", "Up to 30 days to repay Varo Advance", "No credit check for advance"],
-        url: "#"
-      },
-      {
-        name: "EarnIn",
-        tagline: "Access Earned Wages Any Day Before Payday",
-        badge: "Works With Existing Bank",
-        featured: false,
-        rating: "4.8 / 5",
-        maxAmount: 750,
-        amountLabel: "Up to $750 / pay period ($150/day)",
-        speedLabel: "Minutes (Lightning) or 1–3 Days",
-        costLabel: "$0 Mandatory Fees (Tips Optional)",
-        tags: ["ewa"],
-        bullets: ["Keep your current bank account", "No mandatory monthly subscription", "No credit check or interest"],
-        url: "#"
-      },
-      {
-        name: "Dave ExtraCash",
-        tagline: "Early Paycheck Access + Up to $500 ExtraCash",
-        badge: "Fast Mid-Cycle Cash",
-        featured: false,
-        rating: "4.7 / 5",
-        maxAmount: 500,
-        amountLabel: "Up to $500 ExtraCash",
-        speedLabel: "Up to 2 Days Early / 1-Hr Express",
-        costLabel: "0% APR (Membership + service fee)",
-        tags: ["two-day", "ewa"],
-        bullets: ["Early payday with Dave Checking", "No credit score impact", "Automatic next-payday settlement"],
-        url: "#"
-      }
-    ];
-
-    const slider = document.getElementById("amountSlider");
-    const amountDisplay = document.getElementById("amountDisplay");
-    const calcSummary = document.getElementById("calcSummary");
-    const offersContainer = document.getElementById("offersContainer");
-    const matchCount = document.getElementById("matchCount");
     const filterBtns = document.querySelectorAll(".filter-btn");
+    const cards = Array.from(document.querySelectorAll("#offersContainer article.offer-card"));
+    const matchCount = document.getElementById("matchCount");
 
-    let activeFilter = "all";
-
-    function renderOffers() {
-      const desiredAmount = Number(slider.value);
-      amountDisplay.textContent = "$" + desiredAmount.toLocaleString();
-
-      const filtered = EARLY_PAYDAY_PROVIDERS.filter(p => {
-        const matchesFilter = activeFilter === "all" || p.tags.includes(activeFilter);
-        const matchesAmount = desiredAmount <= p.maxAmount;
-        return matchesFilter && matchesAmount;
-      });
-
-      calcSummary.textContent = `Showing ${filtered.length} early-payday option${filtered.length === 1 ? "" : "s"} supporting $${desiredAmount.toLocaleString()} backup`;
-      matchCount.textContent = `Showing ${filtered.length} early-payday provider${filtered.length === 1 ? "" : "s"}`;
-
-      if (filtered.length === 0) {
-        offersContainer.innerHTML = `<div class="offer-card"><p>No early-payday providers match both filters at $${desiredAmount.toLocaleString()}. Try lowering the slider or clicking "All Early Payday Options".</p></div>`;
-        return;
-      }
-
-      offersContainer.innerHTML = filtered.map(p => `
-        <article class="offer-card ${p.featured ? "featured" : ""}">
-          ${p.badge ? `<div class="ribbon">${p.badge}</div>` : ""}
-          <div class="offer-grid">
-            <div class="brand-col">
-              <h2>${p.name}</h2>
-              <div class="brand-sub">${p.tagline}</div>
-              <div class="rating-badge">★ ${p.rating} Editorial Score</div>
-            </div>
-
-            <div>
-              <div class="metrics-col">
-                <div class="metric-item"><span>Paycheck / Advance</span><strong>${p.amountLabel}</strong></div>
-                <div class="metric-item"><span>Payout Timing</span><strong>${p.speedLabel}</strong></div>
-                <div class="metric-item"><span>APR &amp; Fees</span><strong>${p.costLabel}</strong></div>
-              </div>
-              <ul class="bullets">
-                ${p.bullets.map(b => `<li>${b}</li>`).join("")}
-              </ul>
-            </div>
-
-            <div class="cta-col">
-              <a href="${p.url}" target="_blank" rel="nofollow sponsored noopener" class="cta-btn">Check Eligibility →</a>
-              <div class="cta-sub">On ${p.name}'s secure site</div>
-            </div>
-          </div>
-        </article>
-      `).join("");
-    }
-
-    slider.addEventListener("input", renderOffers);
     filterBtns.forEach(btn => {
       btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeFilter = btn.dataset.filter;
-        renderOffers();
+        filterBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+        const filter = btn.dataset.filter;
+        let visible = 0;
+        cards.forEach(card => {
+          const show = filter === "all" || card.dataset.group === filter;
+          card.hidden = !show;
+          if (show) visible++;
+        });
+        matchCount.textContent = filter === "all"
+          ? `Showing all ${visible} providers`
+          : `Showing ${visible} provider${visible === 1 ? "" : "s"}`;
       });
     });
-
-    renderOffers();
   </script>
 </body>
 </html>
