@@ -135,7 +135,7 @@
       --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
     [hidden] { display: none !important; }
@@ -159,10 +159,15 @@
     .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
     .hero h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
     .hero p { color: #E2E8F0; font-size: 16px; max-width: 550px; margin-bottom: 20px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    .hero-btn-primary { background: var(--brand-green); color: #FFFFFF; font-size: 14px; font-weight: 800; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
+    .hero-btn-primary:hover { background: var(--brand-green-dark); }
+    .hero-btn-secondary { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.28); color: #FFFFFF; font-size: 14px; font-weight: 700; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
+    .hero-btn-secondary:hover { background: rgba(255, 255, 255, 0.2); }
     .trust-pills { display: flex; flex-wrap: wrap; gap: 14px 18px; font-size: 13px; color: #F8FAFC; }
     .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
     .check-dot { color: var(--brand-green); font-weight: 800; }
-    .calc-card { background: var(--surface); color: var(--text-main); border-radius: var(--radius); padding: 26px; box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24); }
+    .filter-card { background: var(--surface); color: var(--text-main); border-radius: var(--radius); padding: 26px; box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24); }
     .calc-label { font-size: 12px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
     .calc-amount { font-size: 40px; font-weight: 800; color: var(--brand-navy); margin: 6px 0 14px; letter-spacing: -1px; }
     input[type="range"] { width: 100%; accent-color: var(--brand-green); height: 7px; border-radius: 999px; cursor: pointer; }
@@ -172,11 +177,27 @@
     .range-ticks span:nth-child(2) { left: 19.19%; }
     .range-ticks span:nth-child(3) { left: 49.49%; }
     .range-ticks span:last-child { left: 100%; transform: translateX(-100%); }
-    .calc-note { background: var(--brand-green-soft); color: var(--brand-navy); font-size: 13px; font-weight: 600; padding: 11px 14px; border-radius: 10px; text-align: center; }
+    .calc-note { background: var(--brand-green-soft); color: var(--brand-navy); font-size: 13px; font-weight: 600; padding: 11px 14px; border-radius: 10px; text-align: center; margin-bottom: 12px; }
+    .card-tool-link { display: block; width: 100%; text-align: center; background: var(--brand-blue-dark); color: #FFFFFF; font-size: 13px; font-weight: 800; padding: 10px 14px; border-radius: 10px; }
+    .card-tool-link:hover { background: var(--brand-navy); }
     .container { max-width: 1140px; margin: -28px auto 60px; padding: 0 20px; }
     .trust-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; box-shadow: var(--shadow); margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text-muted); }
     .trust-bar strong { color: var(--brand-navy); }
     .trust-bar a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
+    .tool-section { background: var(--surface); border: 2px solid var(--brand-blue); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); margin-bottom: 24px; }
+    .tool-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
+    .tool-header h2 { font-size: 22px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
+    .tool-header p { font-size: 13px; color: var(--text-muted); max-width: 680px; }
+    .tool-page-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); text-decoration: underline; white-space: nowrap; }
+    .tool-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: center; }
+    .tool-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .input-box label { display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 5px; }
+    .input-box input { width: 100%; font: inherit; font-size: 15px; font-weight: 700; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; color: var(--brand-navy); background: #FFFFFF; }
+    .input-box input:focus { outline: 2px solid var(--brand-blue); border-color: var(--brand-blue); }
+    .tool-result { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 12px; padding: 18px 20px; }
+    .tool-result-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--brand-green-dark); margin-bottom: 4px; }
+    .tool-apr-value { font-size: 32px; font-weight: 800; color: var(--brand-navy); line-height: 1.1; margin-bottom: 6px; }
+    .tool-result p { font-size: 13px; color: var(--text-muted); }
     .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn { border: 1px solid var(--border); background: #F8FAFC; color: var(--text-muted); font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
@@ -204,10 +225,6 @@
     .bullets { list-style: none; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--text-muted); }
     .bullets li::before { content: "• "; color: var(--brand-green-dark); font-weight: 800; }
     .caution-note { margin-top: 10px; font-size: 12px; color: #7C2D12; background: #FFF7ED; border: 1px solid #FED7AA; padding: 8px 11px; border-radius: 8px; }
-    .cta-col { text-align: center; }
-    .cta-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; background: var(--brand-blue); color: #FFFFFF; font-family: inherit; font-weight: 800; font-size: 14px; padding: 13px 18px; border-radius: 10px; border: none; transition: background 0.15s ease; }
-    .cta-btn:hover { background: var(--brand-blue-dark); }
-    .cta-sub { font-size: 11px; color: var(--text-muted); margin-top: 7px; }
     .info-section { margin-top: 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 26px; }
     .info-section h2 { font-size: 23px; font-weight: 800; color: var(--brand-navy); margin-bottom: 12px; }
     .info-section > p { font-size: 14px; color: var(--text-muted); margin-bottom: 18px; }
@@ -242,7 +259,8 @@
     .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
     .legal-copy a { color: #6EE7B7; text-decoration: underline; }
     @media (max-width: 860px) {
-      .hero-inner { grid-template-columns: 1fr; }
+      .hero-inner, .tool-grid { grid-template-columns: 1fr; }
+      .tool-inputs { grid-template-columns: 1fr; }
       .offer-grid, .offer-grid.has-cta { grid-template-columns: 1fr; }
       .metrics-col { grid-template-columns: 1fr; }
       .nav-links a:not(.lang-switch):not(.nav-cta) { display: none; }
@@ -276,6 +294,7 @@
         <a href="/cash-advance-apps.html">Cash Advance Apps</a>
         <a href="/same-day-personal-loans.html">Personal Loans</a>
         <a href="/early-payday-apps.html">Early Payday</a>
+        <a href="/cash-advance-fee-apr-calculator.html">APR Calculator</a>
         <a href="#faq">FAQs</a>
         <a href="#offers" class="nav-cta">Compare</a>
         <a href="/es/" class="lang-switch">Español (US)</a>
@@ -289,14 +308,18 @@
         <div class="hero-tag">• Last Reviewed: December 9, 2026 • U.S. Financial Directory</div>
         <h1>Compare Personal Loans, Digital Banking &amp; Credit Tools</h1>
         <p>Evaluate U.S. personal loan marketplaces, online banking accounts, debit and credit cards, and credit monitoring services side by side before you apply.</p>
+        <div class="hero-actions">
+          <a href="#apr-calculator" class="hero-btn-primary">Use Fee-to-APR Calculator &darr;</a>
+          <a href="#offers" class="hero-btn-secondary">Browse 12 Providers</a>
+        </div>
         <div class="trust-pills">
           <span><strong class="check-dot">✓</strong> Soft-Pull Check Options on Select Loan Listings</span>
           <span><strong class="check-dot">✓</strong> Provider-Set Rates &amp; Terms</span>
           <span><strong class="check-dot">✓</strong> Independent Comparison Directory</span>
         </div>
       </div>
-      <div class="calc-card">
-        <div class="calc-label">Filter loans by target amount</div>
+      <div class="filter-card">
+        <div class="calc-label">Loan Amount Filter (Personal &amp; Auto)</div>
         <div class="calc-amount" id="amountDisplay">$2,500</div>
         <input type="range" id="amountSlider" min="500" max="50000" step="500" value="2500" aria-label="Filter loans by target amount" />
         <div class="range-ticks" aria-hidden="true">
@@ -306,6 +329,7 @@
           <span>$50,000</span>
         </div>
         <div class="calc-note" id="calcSummary" aria-live="polite">Showing 3 loan options at $2,500 (other categories always shown)</div>
+        <a href="/cash-advance-fee-apr-calculator.html" class="card-tool-link">Looking for the Cash Advance APR Calculator? Open Tool &rarr;</a>
       </div>
     </div>
   </section>
@@ -315,6 +339,37 @@
       <div><strong>Compiled by the <a href="/about.html">instacash Editorial Team</a></strong> • Last reviewed: December 9, 2026. <a href="/about.html">About &amp; methodology</a></div>
       <div>Not a lender or bank. <a href="/legal.html#disclosure">Advertiser disclosure</a></div>
     </div>
+
+    <section class="tool-section" id="apr-calculator" aria-labelledby="aprCalcTitle">
+      <div class="tool-header">
+        <div>
+          <h2 id="aprCalcTitle">Cash Advance Fee-to-APR Calculator</h2>
+          <p>See what an express delivery fee, optional tip, or membership cost equals as an annualized percentage rate (APR) when repaid on your next payday.</p>
+        </div>
+        <a href="/cash-advance-fee-apr-calculator.html" class="tool-page-link">Full Calculator Page &rarr;</a>
+      </div>
+      <div class="tool-grid">
+        <div class="tool-inputs">
+          <div class="input-box">
+            <label for="homeAdvAmount">Advance Amount ($)</label>
+            <input type="number" id="homeAdvAmount" value="150" min="1" step="10" inputmode="decimal" />
+          </div>
+          <div class="input-box">
+            <label for="homeAdvFee">Fees + Tip ($)</label>
+            <input type="number" id="homeAdvFee" value="6" min="0" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="input-box">
+            <label for="homeRepayDays">Repayment Days</label>
+            <input type="number" id="homeRepayDays" value="14" min="1" max="365" step="1" inputmode="numeric" />
+          </div>
+        </div>
+        <div class="tool-result" aria-live="polite">
+          <div class="tool-result-label">Estimated Effective APR</div>
+          <div class="tool-apr-value" id="homeAprResult">104.3% APR</div>
+          <p id="homeAprDetail">$6.00 total cost on $150 over 14 days (≈ $156.00/yr if repeated every 14 days).</p>
+        </div>
+      </div>
+    </section>
 
     <div class="filter-bar">
       <div class="filter-tabs" role="group" aria-label="Filter providers by category">
@@ -692,6 +747,13 @@
     <section class="info-section" id="categories">
       <h2>Explore Related Comparison Guides &amp; Tools</h2>
       <div class="category-grid">
+        <a href="/cash-advance-fee-apr-calculator.html" class="category-card">
+          <div>
+            <h3>Cash Advance Fee to APR Calculator</h3>
+            <p>Convert express fees, optional tips, or monthly app subscriptions into an effective APR and yearly cost.</p>
+          </div>
+          <span class="category-link">Calculate your APR &rarr;</span>
+        </a>
         <a href="/same-day-personal-loans.html" class="category-card">
           <div>
             <h3>Personal Loans &amp; Rate Marketplaces</h3>
@@ -705,13 +767,6 @@
             <p>Learn how paycheck advance apps work, including typical limits, optional tips, and express transfer fees.</p>
           </div>
           <span class="category-link">Compare cash advance apps &rarr;</span>
-        </a>
-        <a href="/cash-advance-fee-apr-calculator.html" class="category-card">
-          <div>
-            <h3>Cash Advance Fee to APR Calculator</h3>
-            <p>Convert express fees, optional tips, or monthly app subscriptions into an effective APR and yearly cost.</p>
-          </div>
-          <span class="category-link">Calculate your APR &rarr;</span>
         </a>
         <a href="/early-payday-apps.html" class="category-card">
           <div>
@@ -848,6 +903,27 @@
         updateDirectory();
       });
     });
+
+    const homeAdvAmount = document.getElementById("homeAdvAmount");
+    const homeAdvFee = document.getElementById("homeAdvFee");
+    const homeRepayDays = document.getElementById("homeRepayDays");
+    const homeAprResult = document.getElementById("homeAprResult");
+    const homeAprDetail = document.getElementById("homeAprDetail");
+
+    function updateHomeAprCalc() {
+      const amt = Math.max(1, parseFloat(homeAdvAmount.value) || 0);
+      const fee = Math.max(0, parseFloat(homeAdvFee.value) || 0);
+      const days = Math.max(1, parseFloat(homeRepayDays.value) || 14);
+      const apr = (fee / amt) * (365 / days) * 100;
+      const annualCost = fee * (365 / days);
+      homeAprResult.textContent = apr.toFixed(1) + "% APR";
+      homeAprDetail.textContent = `$${fee.toFixed(2)} total cost on $${amt.toFixed(0)} over ${days} days (≈ $${annualCost.toFixed(2)}/yr if repeated every ${days} days).`;
+    }
+
+    homeAdvAmount.addEventListener("input", updateHomeAprCalc);
+    homeAdvFee.addEventListener("input", updateHomeAprCalc);
+    homeRepayDays.addEventListener("input", updateHomeAprCalc);
+    updateHomeAprCalc();
   </script>
 </body>
 </html>
