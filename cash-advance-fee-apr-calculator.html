@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,20 +20,99 @@
   {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": "https://instacash.com/#organization", "name": "instacash", "url": "https://instacash.com/", "logo": "https://instacash.com/logo.png", "email": "editorial@instacash.com" },
-      { "@type": "WebSite", "@id": "https://instacash.com/#website", "name": "instacash", "url": "https://instacash.com/", "inLanguage": "en-US", "publisher": { "@id": "https://instacash.com/#organization" } },
-      { "@type": "BreadcrumbList", "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#breadcrumb",
+      {
+        "@type": "Organization",
+        "@id": "https://instacash.com/#organization",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "logo": "https://instacash.com/logo.png",
+        "email": "editorial@instacash.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://instacash.com/#website",
+        "name": "instacash",
+        "url": "https://instacash.com/",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#breadcrumb",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://instacash.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Cash Advance Fee to APR Calculator", "item": "https://instacash.com/cash-advance-fee-apr-calculator.html" }
-        ] },
-      { "@type": "WebPage", "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#webpage", "name": "Cash Advance Fee to APR Calculator", "url": "https://instacash.com/cash-advance-fee-apr-calculator.html", "dateModified": "2026-12-09", "inLanguage": "en-US", "author": { "@id": "https://instacash.com/#organization" }, "publisher": { "@id": "https://instacash.com/#organization" }, "isPartOf": { "@id": "https://instacash.com/#website" }, "breadcrumb": { "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#breadcrumb" } },
-      { "@type": "FAQPage", "mainEntity": [
-        { "@type": "Question", "name": "How do you convert a cash advance fee into an APR?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the total fees by the amount advanced, multiply by 365 divided by the number of days until repayment, then multiply by 100. For example, a $5 fee on a $100 advance repaid in 14 days is 5 / 100 x 365 / 14 x 100, or about 130% APR." } },
-        { "@type": "Question", "name": "Are optional tips and express fees part of the cost?", "acceptedAnswer": { "@type": "Answer", "text": "If you pay them, they are part of what the advance costs you. Many apps advertise 0% interest but charge optional tips, express transfer fees, or monthly memberships. This calculator lets you add all of them together." } },
-        { "@type": "Question", "name": "Is this the same as the APR a lender discloses?", "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. This is an illustration that expresses your total cost as an annualized rate so you can compare short-term options. Official disclosures come from each provider, so check their terms." } },
-        { "@type": "Question", "name": "Why does a small fee produce such a high APR?", "acceptedAnswer": { "@type": "Answer", "text": "APR annualizes the cost. A small fee on a short, small advance is a large share of the amount borrowed, and repeating it every pay period multiplies it over a year." } }
-      ] }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://instacash.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cash Advance Fee to APR Calculator",
+            "item": "https://instacash.com/cash-advance-fee-apr-calculator.html"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#webpage",
+        "name": "Cash Advance Fee to APR Calculator",
+        "url": "https://instacash.com/cash-advance-fee-apr-calculator.html",
+        "dateModified": "2026-12-09",
+        "inLanguage": "en-US",
+        "author": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://instacash.com/#organization"
+        },
+        "isPartOf": {
+          "@id": "https://instacash.com/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://instacash.com/cash-advance-fee-apr-calculator.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you convert a cash advance fee into an APR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide the total fees by the amount advanced, multiply by 365 divided by the number of days until repayment, then multiply by 100. For example, a $5 fee on a $100 advance repaid in 14 days is 5 / 100 x 365 / 14 x 100, or about 130% APR."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are optional tips and express fees part of the cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you pay them, they are part of what the advance costs you. Many apps advertise 0% interest but charge optional tips, express transfer fees, or monthly memberships. This calculator lets you add all of them together."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this the same as the APR a lender discloses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. This is an illustration that expresses your total cost as an annualized rate so you can compare short-term options. Official disclosures come from each provider, so check their terms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a small fee produce such a high APR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "APR annualizes the cost. A small fee on a short, small advance is a large share of the amount borrowed, and repeating it every pay period multiplies it over a year."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -50,7 +128,8 @@
     .nav-wrap { max-width:1140px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
     .logo { display:inline-flex; align-items:center; gap:10px; font-weight:800; font-size:26px; letter-spacing:-.7px; line-height:1; }
     .logo svg { width:40px; height:40px; display:block; }
-    .insta { color:var(--green); } .cash { color:var(--navy); }
+    .insta { color:var(--green); }
+    .cash { color:var(--navy); }
     .nav-links { display:flex; align-items:center; gap:18px; font-size:14px; font-weight:600; color:var(--muted); }
     .nav-links a:hover { color:var(--blue-d); }
     .nav-cta { background:var(--green); color:#fff !important; padding:7px 14px; border-radius:999px; font-size:13px; font-weight:700; }
@@ -62,9 +141,9 @@
     .hero h1 { font-size:clamp(28px,4vw,42px); font-weight:800; line-height:1.15; letter-spacing:-.8px; margin-bottom:12px; max-width:760px; }
     .hero p { color:#E2E8F0; font-size:16px; max-width:640px; }
     .container { max-width:1140px; margin:-40px auto 60px; padding:0 20px; }
-    .calc { display:grid; grid-template-columns:1fr 1.1fr; gap:22px; }
+    .calc { display:grid; grid-template-columns:1fr 1.1fr; gap:22px; align-items:start; }
     .panel { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow); }
-    .panel h2 { font-size:18px; font-weight:800; margin-bottom:16px; }
+    .panel h2 { font-size:18px; font-weight:800; margin-bottom:14px; }
     .field { margin-bottom:16px; }
     .field label { display:block; font-size:13px; font-weight:700; margin-bottom:6px; }
     .field small { display:block; font-size:12px; color:var(--muted); margin-top:4px; }
@@ -74,9 +153,14 @@
     .input-wrap input { padding-left:26px; }
     input:focus, select:focus, button:focus-visible { outline:3px solid rgba(14,165,233,.35); border-color:var(--blue); }
     .row2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-    .presets { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+    .presets { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
     .presets button { font:inherit; font-size:12px; font-weight:700; border:1px solid var(--border); background:#F8FAFC; color:var(--muted); padding:6px 11px; border-radius:999px; cursor:pointer; }
-    .presets button:hover { border-color:var(--blue); color:var(--blue-d); }
+    .presets button:hover { border-color:var(--blue); color:var(--blue-d); background:#F0F9FF; }
+    .cta-row { display:flex; gap:10px; margin-top:8px; }
+    .btn-primary { flex:1; font:inherit; font-size:15px; font-weight:800; background:var(--green); color:#fff; border:none; border-radius:10px; padding:13px 18px; cursor:pointer; }
+    .btn-primary:hover { background:var(--green-d); }
+    .btn-secondary { font:inherit; font-size:14px; font-weight:700; background:#F8FAFC; color:var(--navy); border:1px solid var(--border); border-radius:10px; padding:13px 16px; cursor:pointer; }
+    .btn-secondary:hover { border-color:var(--navy); }
     .headline { background:var(--navy); color:#fff; border-radius:12px; padding:20px; margin-bottom:16px; }
     .headline .label { font-size:12px; color:#A7F3D0; font-weight:700; }
     .headline .big { font-size:clamp(38px,6vw,54px); font-weight:800; letter-spacing:-1.5px; line-height:1.1; }
@@ -90,7 +174,7 @@
     td { padding:9px 6px; border-bottom:1px solid var(--border); }
     td.num, th.num { text-align:right; }
     tr.you td { font-weight:800; background:var(--green-s); }
-    .assume { margin-top:14px; padding-top:14px; border-top:1px solid var(--border); }
+    .assume { margin-top:16px; padding-top:16px; border-top:1px solid var(--border); }
     .assume h3 { font-size:13px; font-weight:800; margin-bottom:8px; }
     .note { font-size:12px; color:var(--muted); margin-top:10px; }
     .warning { margin-top:16px; background:#FFF7ED; border:1px solid #FED7AA; border-radius:12px; padding:14px 18px; font-size:13px; color:var(--warn); }
@@ -146,23 +230,36 @@
     <div class="hero-inner">
       <div class="crumbs"><a href="/">Home</a> &rsaquo; Cash Advance Fee to APR Calculator</div>
       <h1>What does that cash advance fee really cost?</h1>
-      <p>Apps say "0% interest," then add an express fee, a tip, or a monthly membership. Enter what you pay and see it as an annual rate, plus what it adds up to if you borrow every payday.</p>
+      <p>Apps say "0% interest," then add an express fee, a tip, or a monthly membership. Pick a sample scenario or enter your own numbers and click <strong>Calculate APR</strong>.</p>
     </div>
   </section>
 
   <main class="container">
     <div class="calc">
-      <section class="panel" aria-labelledby="inputs-h">
-        <h2 id="inputs-h">Your advance</h2>
+      <form class="panel" id="aprForm" aria-labelledby="inputs-h">
+        <h2 id="inputs-h">1. Enter your advance details</h2>
+
+        <div class="field">
+          <label>Quick scenarios (click to test)</label>
+          <div class="presets" role="group" aria-label="Sample advance scenarios">
+            <button type="button" data-preset="100,5,14">$100 · $5 fee · 14d</button>
+            <button type="button" data-preset="150,10,7">$150 · $10 fee · 7d</button>
+            <button type="button" data-preset="200,8,30">$200 · $8 fee · 30d</button>
+            <button type="button" data-preset="100,0,14">$100 · $0 fee · 14d</button>
+          </div>
+        </div>
+
         <div class="field">
           <label for="amount">Amount you receive</label>
           <div class="input-wrap"><span>$</span><input type="number" id="amount" value="100" min="1" step="1" inputmode="decimal" /></div>
         </div>
+
         <div class="field">
           <label for="fee">Total fees, tips &amp; membership for this advance</label>
           <div class="input-wrap"><span>$</span><input type="number" id="fee" value="5" min="0" step="0.5" inputmode="decimal" /></div>
           <small>Add the express fee, any tip, and one month of any subscription you pay to use the app.</small>
         </div>
+
         <div class="field">
           <label for="days">Days until you repay</label>
           <input type="number" id="days" value="14" min="1" step="1" inputmode="numeric" />
@@ -172,46 +269,62 @@
             <button type="button" data-days="30">30 days</button>
           </div>
         </div>
+
         <div class="field">
           <label for="periods">How often would you use it?</label>
           <select id="periods">
-            <option value="52">Every week</option>
-            <option value="26" selected>Every two weeks</option>
-            <option value="24">Twice a month</option>
-            <option value="12">Once a month</option>
-            <option value="4">A few times a year</option>
-            <option value="1">Just once</option>
+            <option value="52">Every week (52x/yr)</option>
+            <option value="26" selected>Every two weeks (26x/yr)</option>
+            <option value="24">Twice a month (24x/yr)</option>
+            <option value="12">Once a month (12x/yr)</option>
+            <option value="4">A few times a year (4x/yr)</option>
+            <option value="1">Just once (1x)</option>
           </select>
         </div>
+
         <div class="assume">
-          <h3>Compare with (edit these assumptions)</h3>
+          <h3>Comparison rate assumptions (optional)</h3>
           <div class="row2">
             <div class="field"><label for="cardApr">Credit card APR %</label><input type="number" id="cardApr" value="25" min="0" step="0.5" /></div>
             <div class="field"><label for="loanApr">Personal loan APR %</label><input type="number" id="loanApr" value="20" min="0" step="0.5" /></div>
           </div>
-          <p class="note">These are example rates for comparison only, not offers. Check your own card or lender for real numbers.</p>
+          <p class="note">Example rates for comparison only, not loan offers.</p>
         </div>
-      </section>
+
+        <div class="cta-row">
+          <button type="submit" class="btn-primary" id="calcBtn">Calculate APR</button>
+          <button type="button" class="btn-secondary" id="resetBtn">Reset</button>
+        </div>
+      </form>
 
       <section class="panel" aria-labelledby="results-h" aria-live="polite">
-        <h2 id="results-h">What it costs</h2>
+        <h2 id="results-h">2. Calculated cost breakdown</h2>
         <div class="headline">
-          <div class="label">Effective APR</div>
+          <div class="label">Effective Annualized Rate (APR)</div>
           <div class="big" id="aprOut">—</div>
           <div class="sub" id="aprSub"></div>
         </div>
+
         <div class="stats">
-          <div class="stat"><span>Cost of this advance</span><strong id="costOne">—</strong></div>
-          <div class="stat"><span id="yearLabel">Cost over a year</span><strong id="costYear">—</strong></div>
+          <div class="stat"><span>Fee for this single advance</span><strong id="costOne">—</strong></div>
+          <div class="stat"><span id="yearLabel">Total fees over a year</span><strong id="costYear">—</strong></div>
         </div>
+
         <table>
-          <thead><tr><th>Same amount, same days</th><th class="num">Rate</th><th class="num">Cost</th></tr></thead>
+          <thead>
+            <tr>
+              <th>Comparison (<span id="winLabel">14-day</span> interest)</th>
+              <th class="num">Rate</th>
+              <th class="num"><span id="winCostHeader">14-Day Cost</span></th>
+            </tr>
+          </thead>
           <tbody>
-            <tr class="you"><td>Your advance</td><td class="num" id="tAprYou">—</td><td class="num" id="tCostYou">—</td></tr>
-            <tr><td>Credit card (interest only)</td><td class="num" id="tAprCard">—</td><td class="num" id="tCostCard">—</td></tr>
-            <tr><td>Personal loan (interest only)</td><td class="num" id="tAprLoan">—</td><td class="num" id="tCostLoan">—</td></tr>
+            <tr class="you"><td>Your advance fee</td><td class="num" id="tAprYou">—</td><td class="num" id="tCostYou">—</td></tr>
+            <tr><td>Credit card (simple interest)</td><td class="num" id="tAprCard">—</td><td class="num" id="tCostCard">—</td></tr>
+            <tr><td>Personal loan (simple interest)</td><td class="num" id="tAprLoan">—</td><td class="num" id="tCostLoan">—</td></tr>
           </tbody>
         </table>
+
         <p class="note" id="verdict"></p>
         <div class="warning">
           <strong>This is an illustration, not a quote.</strong> Fee-based advances are not always disclosed as APR, and card or loan costs can include fees not shown here. Always read the provider's official terms. See the <a href="https://www.consumerfinance.gov/" target="_blank" rel="noopener noreferrer">CFPB</a> for general borrowing guidance.
@@ -271,7 +384,7 @@
     const pct = n => (n >= 100 ? Math.round(n) : n.toFixed(1)).toLocaleString("en-US") + "%";
     const yearLabels = { 52: "weekly", 26: "every 2 weeks", 24: "twice a month", 12: "monthly", 4: "4 times a year", 1: "once" };
 
-    function calc() {
+    function calc(scrollToResults = false) {
       const amount = parseFloat($("amount").value);
       const fee = Math.max(0, parseFloat($("fee").value) || 0);
       const days = Math.max(1, parseFloat($("days").value) || 0);
@@ -281,7 +394,7 @@
 
       if (!(amount > 0) || !(days >= 1)) {
         $("aprOut").textContent = "—";
-        $("aprSub").textContent = "Enter an amount and number of days to see your result.";
+        $("aprSub").textContent = "Enter an advance amount greater than $0 and at least 1 repayment day.";
         return;
       }
 
@@ -293,10 +406,14 @@
       $("aprOut").textContent = pct(apr);
       $("aprSub").textContent = fee === 0
         ? "No fees entered. If a provider is truly free, the APR is 0%."
-        : `${money(fee)} on ${money(amount)} for ${days} day${days === 1 ? "" : "s"}.`;
+        : `${money(fee)} on ${money(amount)} repaid in ${days} day${days === 1 ? "" : "s"}.`;
       $("costOne").textContent = money(fee);
-      $("yearLabel").textContent = periods === 1 ? "Cost if used once" : `Cost over a year (${yearLabels[periods]})`;
+      $("yearLabel").textContent = periods === 1 ? "Total if used once" : `Total over a year (${yearLabels[periods]})`;
       $("costYear").textContent = money(yearCost);
+
+      const dayWord = `${days}-day`;
+      $("winLabel").textContent = dayWord;
+      $("winCostHeader").textContent = `${dayWord} Cost`;
       $("tAprYou").textContent = pct(apr);
       $("tCostYou").textContent = money(fee);
       $("tAprCard").textContent = pct(cardApr);
@@ -306,14 +423,53 @@
 
       let v;
       if (fee === 0) v = "With no fees, this advance costs nothing beyond the amount you borrow.";
-      else if (apr > cardApr && apr > loanApr) v = `Per dollar borrowed, this costs about ${(apr / Math.max(cardApr, 0.01)).toFixed(1)}x the card rate you entered. A higher APR on a short advance can still be a smaller dollar amount, so weigh the dollars as well as the rate.`;
+      else if (apr > cardApr && apr > loanApr) v = `For this ${dayWord} window, the fee is ${money(fee)} vs. ${money(cardCost)} in card interest at ${pct(cardApr)}. Annualized, the rate is about ${(apr / Math.max(cardApr, 0.01)).toFixed(1)}x the card APR you entered.`;
       else v = "This is at or below the comparison rates you entered, per dollar borrowed.";
       $("verdict").textContent = v;
+
+      if (scrollToResults && window.innerWidth <= 860) {
+        $("results-h").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     }
 
-    ["amount", "fee", "days", "periods", "cardApr", "loanApr"].forEach(id => $(id).addEventListener("input", calc));
-    document.querySelectorAll("[data-days]").forEach(b => b.addEventListener("click", () => { $("days").value = b.dataset.days; calc(); }));
-    calc();
+    $("aprForm").addEventListener("submit", e => {
+      e.preventDefault();
+      calc(true);
+    });
+
+    $("resetBtn").addEventListener("click", () => {
+      $("amount").value = "100";
+      $("fee").value = "5";
+      $("days").value = "14";
+      $("periods").value = "26";
+      $("cardApr").value = "25";
+      $("loanApr").value = "20";
+      calc(false);
+    });
+
+    ["amount", "fee", "days", "periods", "cardApr", "loanApr"].forEach(id => {
+      $(id).addEventListener("input", () => calc(false));
+      $(id).addEventListener("change", () => calc(false));
+    });
+
+    document.querySelectorAll("[data-preset]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [a, f, d] = btn.dataset.preset.split(",");
+        $("amount").value = a;
+        $("fee").value = f;
+        $("days").value = d;
+        calc(false);
+      });
+    });
+
+    document.querySelectorAll("[data-days]").forEach(b => {
+      b.addEventListener("click", () => {
+        $("days").value = b.dataset.days;
+        calc(false);
+      });
+    });
+
+    calc(false);
   </script>
 </body>
 </html>
