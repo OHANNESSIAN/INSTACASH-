@@ -5,21 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="fo-verify" content="ff9184d0-c8a5-4374-aaf3-2670ca27a9ae" />
   <meta name="impact-site-verification" value="49d969bc-228a-4fc6-a103-89dd8e8da5d7" />
-  <title>instacash — Loan, Banking &amp; Credit Comparison + APR Calculators</title>
-  <meta name="description" content="Compare U.S. personal loan marketplaces, digital banking, cards, and credit tools side by side, plus use cash advance APR and loan calculators." />
+  <title>instacash — UK &amp; Canada Loan, Banking &amp; Credit Comparison</title>
+  <meta name="description" content="Independent financial comparison directory and APR calculators for the United Kingdom (£ GBP) and Canada (CA$ CAD). Not available in the United States." />
   <link rel="canonical" href="https://instacash.com/" />
-  <link rel="alternate" hreflang="en-US" href="https://instacash.com/" />
-  <link rel="alternate" hreflang="es-US" href="https://instacash.com/es/" />
   <link rel="alternate" hreflang="x-default" href="https://instacash.com/" />
-  <meta property="og:title" content="instacash — Loan, Banking &amp; Credit Comparison + APR Calculators" />
-  <meta property="og:description" content="Side-by-side U.S. comparison directory for personal loans, online banking, and credit monitoring tools, plus interactive calculators." />
+  <link rel="alternate" hreflang="en-GB" href="https://instacash.com/uk/" />
+  <link rel="alternate" hreflang="en-CA" href="https://instacash.com/ca/" />
+  <meta property="og:title" content="instacash — UK &amp; Canada Loan, Banking &amp; Credit Comparison" />
+  <meta property="og:description" content="Choose your region (United Kingdom or Canada) to compare loans, digital banking, and credit tools side by side." />
   <meta property="og:url" content="https://instacash.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://instacash.com/og-image.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="instacash — Loan, Banking &amp; Credit Comparison + APR Calculators" />
-  <meta name="twitter:description" content="Side-by-side U.S. comparison directory for personal loans, online banking, and credit monitoring tools, plus interactive calculators." />
-  <meta name="twitter:image" content="https://instacash.com/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -34,40 +30,15 @@
         "url": "https://instacash.com/",
         "logo": "https://instacash.com/logo.png",
         "email": "editorial@instacash.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Palm Beach",
-          "addressRegion": "FL",
-          "addressCountry": "US"
-        },
-        "description": "Independent U.S. comparison directory for personal loans, digital banking, and credit monitoring tools."
+        "description": "Independent financial comparison directory and calculator hub for residents of the United Kingdom and Canada."
       },
       {
         "@type": "WebSite",
         "@id": "https://instacash.com/#website",
         "name": "instacash",
         "url": "https://instacash.com/",
-        "inLanguage": "en-US",
-        "publisher": {
-          "@id": "https://instacash.com/#organization"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://instacash.com/#webpage",
-        "name": "instacash — Loan, Banking & Credit Comparison + APR Calculators",
-        "url": "https://instacash.com/",
-        "dateModified": "2026-12-09",
-        "inLanguage": "en-US",
-        "author": {
-          "@id": "https://instacash.com/#organization"
-        },
-        "publisher": {
-          "@id": "https://instacash.com/#organization"
-        },
-        "isPartOf": {
-          "@id": "https://instacash.com/#website"
-        }
+        "inLanguage": ["en-GB", "en-CA"],
+        "publisher": { "@id": "https://instacash.com/#organization" }
       }
     ]
   }
@@ -90,151 +61,56 @@
       --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
-    [hidden] { display: none !important; }
     .top-disclosure { background: var(--brand-navy); color: #E2E8F0; font-size: 12px; text-align: center; padding: 8px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
     .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
-    header { background: var(--surface); color: var(--brand-navy); position: sticky; top: 0; z-index: 50; border-bottom: 1px solid var(--border); box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04); }
-    .nav-wrap { max-width: 1140px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50; }
+    .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 26px; letter-spacing: -0.7px; line-height: 1; }
-    .logo-mark { width: 40px; height: 40px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; }
-    .logo-mark svg { width: 40px; height: 40px; display: block; }
+    .logo-mark { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; }
     .logo-wordmark .insta { color: var(--brand-green); }
     .logo-wordmark .cash { color: var(--brand-navy); }
-    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
     .nav-links a:hover { color: var(--brand-blue-dark); }
-    .nav-cta { background: var(--brand-green); color: #FFFFFF !important; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-    .nav-cta:hover { background: var(--brand-green-dark); }
-    .lang-switch { background: #F1F5F9; border: 1px solid var(--border); color: var(--brand-navy); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
-    .lang-switch:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
-    .menu-toggle { display: none; font: inherit; font-size: 13px; font-weight: 700; background: #F8FAFC; color: var(--brand-navy); border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; cursor: pointer; }
-    .mobile-drawer { max-width: 1140px; margin: 0 auto; padding: 12px 20px 18px; border-top: 1px solid var(--border); background: var(--surface); display: flex; flex-direction: column; gap: 10px; }
-    .mobile-drawer a { font-size: 14px; font-weight: 600; color: var(--brand-navy); padding: 4px 0; }
-    .mobile-drawer a:hover { color: var(--brand-blue-dark); }
-    .hero { background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%); color: #FFFFFF; padding: 44px 20px 60px; }
-    .hero-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
-    .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin-bottom: 14px; }
-    .hero h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
-    .hero p { color: #E2E8F0; font-size: 16px; max-width: 550px; margin-bottom: 20px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-    .hero-btn-primary { background: var(--brand-green); color: #FFFFFF; font-size: 14px; font-weight: 800; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
-    .hero-btn-primary:hover { background: var(--brand-green-dark); }
-    .hero-btn-secondary { background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.28); color: #FFFFFF; font-size: 14px; font-weight: 700; padding: 11px 18px; border-radius: 10px; display: inline-flex; align-items: center; gap: 8px; }
-    .hero-btn-secondary:hover { background: rgba(255, 255, 255, 0.2); }
-    .trust-pills { display: flex; flex-wrap: wrap; gap: 14px 18px; font-size: 13px; color: #F8FAFC; }
-    .trust-pills span { display: inline-flex; align-items: center; gap: 6px; }
-    .check-dot { color: var(--brand-green); font-weight: 800; }
-    .filter-card { background: var(--surface); color: var(--text-main); border-radius: var(--radius); padding: 26px; box-shadow: 0 20px 40px rgba(15, 41, 66, 0.24); }
-    .calc-label { font-size: 12px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
-    .calc-amount { font-size: 40px; font-weight: 800; color: var(--brand-navy); margin: 6px 0 14px; letter-spacing: -1px; }
-    input[type="range"] { width: 100%; accent-color: var(--brand-green); height: 7px; border-radius: 999px; cursor: pointer; }
-    .range-ticks { position: relative; height: 18px; font-size: 11px; color: var(--text-muted); margin-top: 6px; margin-bottom: 18px; }
-    .range-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
-    .range-ticks span:first-child { left: 0%; transform: none; }
-    .range-ticks span:nth-child(2) { left: 19.19%; }
-    .range-ticks span:nth-child(3) { left: 49.49%; }
-    .range-ticks span:last-child { left: 100%; transform: translateX(-100%); }
-    .calc-note { background: var(--brand-green-soft); color: var(--brand-navy); font-size: 13px; font-weight: 600; padding: 11px 14px; border-radius: 10px; text-align: center; margin-bottom: 12px; }
-    .card-tool-link { display: block; width: 100%; text-align: center; background: var(--brand-blue-dark); color: #FFFFFF; font-size: 13px; font-weight: 800; padding: 10px 14px; border-radius: 10px; }
-    .card-tool-link:hover { background: var(--brand-navy); }
-    .container { max-width: 1140px; margin: -28px auto 60px; padding: 0 20px; }
-    .trust-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; box-shadow: var(--shadow); margin-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text-muted); }
-    .trust-bar strong { color: var(--brand-navy); }
-    .trust-bar a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
-    .tool-section { background: var(--surface); border: 2px solid var(--brand-blue); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); margin-bottom: 24px; }
-    .tool-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 18px; }
-    .tool-header h2 { font-size: 22px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
-    .tool-header p { font-size: 13px; color: var(--text-muted); max-width: 680px; }
-    .tool-links { display: flex; flex-wrap: wrap; gap: 14px; }
-    .tool-page-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); text-decoration: underline; white-space: nowrap; }
-    .tool-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: center; }
-    .tool-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .input-box label { display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 5px; }
-    .input-box input { width: 100%; font: inherit; font-size: 15px; font-weight: 700; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; color: var(--brand-navy); background: #FFFFFF; }
-    .input-box input:focus { outline: 2px solid var(--brand-blue); border-color: var(--brand-blue); }
-    .tool-result { background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 12px; padding: 18px 20px; }
-    .tool-result-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--brand-green-dark); margin-bottom: 4px; }
-    .tool-apr-value { font-size: 32px; font-weight: 800; color: var(--brand-navy); line-height: 1.1; margin-bottom: 6px; }
-    .tool-result p { font-size: 13px; color: var(--text-muted); }
-    .filter-bar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn { border: 1px solid var(--border); background: #F8FAFC; color: var(--text-muted); font-family: inherit; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s ease; }
-    .filter-btn[aria-pressed="true"], .filter-btn:hover { background: var(--brand-blue-dark); color: #FFFFFF; border-color: var(--brand-blue-dark); }
-    .match-count { font-size: 13px; font-weight: 600; color: var(--text-muted); }
-    .directory-notice { background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; font-size: 13px; color: var(--text-muted); margin-bottom: 22px; }
-    .group-header { margin: 28px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--border); }
-    .group-header:first-child { margin-top: 4px; }
-    .group-header h2 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
-    .group-header p { font-size: 13px; color: var(--text-muted); }
-    .offers-list { display: flex; flex-direction: column; gap: 16px; }
-    .offer-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); position: relative; transition: transform 0.15s ease, border-color 0.15s ease; }
-    .offer-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
-    .offer-card.sponsored-card { border: 2px solid var(--brand-green); }
-    .ribbon { position: absolute; top: -11px; left: 22px; background: #E2E8F0; color: var(--brand-navy); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 11px; border-radius: 999px; }
-    .offer-card.sponsored-card .ribbon { background: var(--brand-green-soft); color: var(--brand-navy); border: 1px solid var(--brand-green); }
-    .offer-grid { display: grid; grid-template-columns: 1.2fr 1.8fr; gap: 22px; align-items: center; }
-    .brand-col h3 { font-size: 19px; font-weight: 800; color: var(--brand-navy); margin-bottom: 4px; }
-    .brand-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
-    .cat-pill { display: inline-block; background: #E0F2FE; color: #0369A1; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
-    .metrics-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: #F8FAFC; padding: 12px; border-radius: 10px; border: 1px solid var(--border); }
-    .metric-item span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
-    .metric-item strong { font-size: 13px; font-weight: 800; color: var(--brand-navy); }
-    .bullets { list-style: none; margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--text-muted); }
-    .bullets li::before { content: "• "; color: var(--brand-green-dark); font-weight: 800; }
-    .caution-note { margin-top: 10px; font-size: 12px; color: #7C2D12; background: #FFF7ED; border: 1px solid #FED7AA; padding: 8px 11px; border-radius: 8px; }
-    .info-section { margin-top: 40px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 26px; }
-    .info-section h2 { font-size: 23px; font-weight: 800; color: var(--brand-navy); margin-bottom: 12px; }
-    .info-section > p { font-size: 14px; color: var(--text-muted); margin-bottom: 18px; }
-    .comp-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
-    .comp-table th { padding: 10px 12px; border-bottom: 2px solid var(--border); color: var(--brand-navy); font-weight: 700; }
-    .comp-table td { padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    .category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .category-card { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; transition: border-color 0.15s ease, transform 0.15s ease; }
-    .category-card:hover { border-color: var(--brand-blue); transform: translateY(-2px); }
-    .category-card h3 { font-size: 16px; font-weight: 800; color: var(--brand-navy); margin-bottom: 6px; }
-    .category-card p { font-size: 13px; color: var(--text-muted); }
-    .category-link { font-size: 13px; font-weight: 800; color: var(--brand-blue-dark); }
-    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .step-box { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
-    .step-num { width: 28px; height: 28px; border-radius: 50%; background: var(--brand-green); color: #FFFFFF; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 10px; }
-    .step-box h3 { font-size: 16px; font-weight: 700; color: var(--brand-navy); margin-bottom: 6px; }
-    .step-box p { font-size: 14px; color: var(--text-muted); }
-    .faq-list { display: flex; flex-direction: column; gap: 12px; }
-    details.faq-item { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
-    details.faq-item summary { font-size: 15px; font-weight: 700; color: var(--brand-navy); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-    details.faq-item summary::-webkit-details-marker { display: none; }
-    details.faq-item summary::after { content: "+"; font-size: 18px; font-weight: 800; color: var(--brand-blue-dark); }
-    details.faq-item[open] summary::after { content: "−"; }
-    details.faq-item p { font-size: 14px; color: var(--text-muted); margin-top: 10px; }
-    details.faq-item a { color: var(--brand-blue-dark); font-weight: 600; text-decoration: underline; }
-    footer { background: var(--brand-navy); color: #E2E8F0; padding: 44px 20px; font-size: 13px; }
-    .footer-inner { max-width: 1140px; margin: 0 auto; }
-    .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); margin-bottom: 24px; }
+    .region-pill { background: #F1F5F9; border: 1px solid var(--border); color: var(--brand-navy); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .region-pill:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
+    .hero { background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%); color: #FFFFFF; padding: 54px 20px 72px; text-align: center; }
+    .hero-inner { max-width: 820px; margin: 0 auto; }
+    .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
+    .hero p { color: #E2E8F0; font-size: 16px; max-width: 620px; margin: 0 auto; }
+    .container { max-width: 1020px; margin: -36px auto 60px; padding: 0 20px; }
+    .region-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 28px; }
+    .region-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .region-card:hover { border-color: var(--brand-green); transform: translateY(-2px); }
+    .region-badge { display: inline-block; background: #E0F2FE; color: #0369A1; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .region-card h2 { font-size: 24px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
+    .region-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; }
+    .region-list { list-style: none; font-size: 13px; color: var(--text-main); display: flex; flex-direction: column; gap: 6px; }
+    .region-list li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
+    .region-btn { display: inline-flex; justify-content: center; align-items: center; width: 100%; background: var(--brand-green); color: #FFFFFF; font-size: 15px; font-weight: 800; padding: 13px 18px; border-radius: 10px; }
+    .region-btn:hover { background: var(--brand-green-dark); }
+    .info-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); margin-bottom: 22px; }
+    .info-card h3 { font-size: 18px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
+    .info-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 12px; }
+    .tool-link { font-size: 14px; font-weight: 800; color: var(--brand-blue-dark); text-decoration: underline; }
+    footer { background: var(--brand-navy); color: #E2E8F0; padding: 40px 20px; font-size: 13px; }
+    .footer-inner { max-width: 1020px; margin: 0 auto; }
+    .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); margin-bottom: 20px; }
     footer .logo-wordmark .cash { color: #FFFFFF; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; color: #E2E8F0; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
     .footer-links a:hover { text-decoration: underline; }
-    .legal-copy p { margin-bottom: 12px; line-height: 1.6; }
+    .legal-copy p { margin-bottom: 10px; line-height: 1.6; }
     .legal-copy a { color: #6EE7B7; text-decoration: underline; }
-    @media (max-width: 860px) {
-      .hero-inner, .tool-grid { grid-template-columns: 1fr; }
-      .tool-inputs { grid-template-columns: 1fr; }
-      .offer-grid { grid-template-columns: 1fr; }
-      .metrics-col { grid-template-columns: 1fr; }
-      .menu-toggle { display: inline-flex; align-items: center; }
-      .nav-links a:not(.lang-switch):not(.nav-cta) { display: none; }
-      .comp-table thead { display: none; }
-      .comp-table, .comp-table tbody, .comp-table tr, .comp-table td { display: block; width: 100%; }
-      .comp-table tr { background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
-      .comp-table td { border: none; padding: 4px 0; }
-      .comp-table td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--brand-navy); }
+    @media (max-width: 760px) {
+      .region-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
   <div class="top-disclosure">
-    Advertiser Disclosure: instacash is an independent comparison directory and may receive compensation when you click partner links. <a href="/legal.html#disclosure">Learn more.</a>
+    Regional Notice: instacash serves residents of the United Kingdom and Canada only and is not a direct lender or bank. <a href="/legal.html#disclosure">Advertiser disclosure.</a>
   </div>
   <header>
     <div class="nav-wrap">
@@ -250,527 +126,58 @@
         </span>
         <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="/calculators.html">Calculators Hub</a>
-        <a href="/cash-advance-apps.html">Cash Advance Apps</a>
-        <a href="/same-day-personal-loans.html">Personal Loans</a>
-        <a href="/early-payday-apps.html">Early Payday</a>
-        <a href="#faq">FAQs</a>
-        <a href="#offers" class="nav-cta">Compare</a>
-        <a href="/es/" class="lang-switch">Español (US)</a>
-        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      <nav class="nav-links" aria-label="Region navigation">
+        <a href="/uk/" class="region-pill">United Kingdom (£ GBP)</a>
+        <a href="/ca/" class="region-pill">Canada (CA$ CAD)</a>
+        <a href="/calculators.html">Calculators</a>
       </nav>
-    </div>
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="/calculators.html">Calculators Hub</a>
-      <a href="/cash-advance-fee-apr-calculator.html">Cash Advance APR Calculator</a>
-      <a href="/cash-advance-apps.html">Cash Advance Apps</a>
-      <a href="/same-day-personal-loans.html">Personal Loans</a>
-      <a href="/early-payday-apps.html">Early Payday</a>
-      <a href="#faq">FAQs</a>
-      <a href="/about.html">About &amp; Methodology</a>
     </div>
   </header>
 
   <section class="hero">
     <div class="hero-inner">
-      <div>
-        <div class="hero-tag">&bull; Last Reviewed: December 9, 2026 &bull; U.S. Financial Directory</div>
-        <h1>Compare Personal Loans, Digital Banking &amp; Credit Tools</h1>
-        <p>Evaluate U.S. personal loan marketplaces, online banking accounts, debit and credit cards, and credit monitoring services side by side before you apply.</p>
-        <div class="hero-actions">
-          <a href="/calculators.html" class="hero-btn-primary">Open Calculators Hub &rarr;</a>
-          <a href="#apr-calculator" class="hero-btn-secondary">Quick APR Check &darr;</a>
-        </div>
-        <div class="trust-pills">
-          <span><strong class="check-dot">&check;</strong> Soft-Pull Check Options on Select Loan Listings</span>
-          <span><strong class="check-dot">&check;</strong> Provider-Set Rates &amp; Terms</span>
-          <span><strong class="check-dot">&check;</strong> Independent Comparison Directory</span>
-        </div>
-      </div>
-      <div class="filter-card">
-        <div class="calc-label">Loan Amount Filter (Personal &amp; Auto)</div>
-        <div class="calc-amount" id="amountDisplay">$2,500</div>
-        <input type="range" id="amountSlider" min="500" max="50000" step="500" value="2500" aria-label="Filter loans by target amount" />
-        <div class="range-ticks" aria-hidden="true">
-          <span>$500</span>
-          <span>$10,000</span>
-          <span>$25,000</span>
-          <span>$50,000</span>
-        </div>
-        <div class="calc-note" id="calcSummary" aria-live="polite">Showing 3 loan options at $2,500 (other categories always shown)</div>
-        <a href="/calculators.html" class="card-tool-link">Switch Between Advance, Loan, Auto &amp; Credit Line Calculators &rarr;</a>
-      </div>
+      <div class="hero-tag">&bull; Last Reviewed: December 11, 2026 &bull; UK &amp; Canada Edition</div>
+      <h1>Compare Loans, Digital Banking &amp; Credit Tools in the UK &amp; Canada</h1>
+      <p>Select your country below to view local personal loan brokers, short-term borrowing options, digital banking accounts, and credit score tools in your local currency.</p>
     </div>
   </section>
 
-  <main class="container" id="offers">
-    <div class="trust-bar">
-      <div><strong>Compiled by the <a href="/about.html">instacash Editorial Team</a></strong> &bull; Last reviewed: December 9, 2026. <a href="/about.html">About &amp; methodology</a></div>
-      <div>Not a lender or bank. <a href="/legal.html#disclosure">Advertiser disclosure</a></div>
-    </div>
-
-    <section class="tool-section" id="apr-calculator" aria-labelledby="aprCalcTitle">
-      <div class="tool-header">
+  <main class="container">
+    <div class="region-grid">
+      <article class="region-card">
         <div>
-          <h2 id="aprCalcTitle">Cash Advance Fee-to-APR Calculator</h2>
-          <p>See what an express delivery fee, optional tip, or membership cost equals as an annualized percentage rate (APR) when repaid on your next payday.</p>
+          <span class="region-badge">United Kingdom &bull; en-GB &bull; £ GBP</span>
+          <h2>United Kingdom Directory</h2>
+          <p>Compare UK personal loan brokers, short-term credit providers, digital current accounts, and UK credit report services.</p>
+          <ul class="region-list">
+            <li>Amounts &amp; fee-to-APR calculator in Pounds Sterling (£)</li>
+            <li>Soft-search eligibility &amp; Representative APR guidance</li>
+            <li>UK consumer &amp; credit-broking disclosures</li>
+          </ul>
         </div>
-        <div class="tool-links">
-          <a href="/calculators.html" class="tool-page-link">All Calculators Hub &rarr;</a>
-          <a href="/cash-advance-fee-apr-calculator.html?amount=100&amp;fee=5&amp;days=14" id="fullAprLink" class="tool-page-link">Full APR Calculator Page &rarr;</a>
-        </div>
-      </div>
-      <div class="tool-grid">
-        <div class="tool-inputs">
-          <div class="input-box">
-            <label for="homeAdvAmount">Advance Amount ($)</label>
-            <input type="number" id="homeAdvAmount" value="100" min="1" step="10" inputmode="decimal" />
-          </div>
-          <div class="input-box">
-            <label for="homeAdvFee">Fees + Tip ($)</label>
-            <input type="number" id="homeAdvFee" value="5" min="0" step="0.5" inputmode="decimal" />
-          </div>
-          <div class="input-box">
-            <label for="homeRepayDays">Repayment Days</label>
-            <input type="number" id="homeRepayDays" value="14" min="1" max="365" step="1" inputmode="numeric" />
-          </div>
-        </div>
-        <div class="tool-result" aria-live="polite">
-          <div class="tool-result-label">Estimated Effective APR</div>
-          <div class="tool-apr-value" id="homeAprResult">130.4% APR</div>
-          <p id="homeAprDetail">$5.00 total cost on $100 over 14 days (&approx; $130.36/yr if repeated every 14 days).</p>
-        </div>
-      </div>
-    </section>
+        <a href="/uk/" class="region-btn">Enter UK Directory (£ GBP) &rarr;</a>
+      </article>
 
-    <div class="filter-bar">
-      <div class="filter-tabs" role="group" aria-label="Filter providers by category">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Categories</button>
-        <button type="button" class="filter-btn" data-filter="loans" aria-pressed="false">Loans &amp; Auto</button>
-        <button type="button" class="filter-btn" data-filter="banking" aria-pressed="false">Banking &amp; Cards</button>
-        <button type="button" class="filter-btn" data-filter="credit" aria-pressed="false">Credit &amp; Tax Tools</button>
-      </div>
-      <div class="match-count" id="matchCount" aria-live="polite">Showing all 12 providers</div>
+      <article class="region-card">
+        <div>
+          <span class="region-badge">Canada &bull; en-CA &bull; CA$ CAD</span>
+          <h2>Canada Directory</h2>
+          <p>Compare Canadian personal loan platforms, installment lenders, digital banking accounts, and credit-building tools.</p>
+          <ul class="region-list">
+            <li>Amounts &amp; fee-to-APR calculator in Canadian Dollars (CA$)</li>
+            <li>Interac e-Transfer funding &amp; soft credit check notes</li>
+            <li>Canadian provincial cost-of-borrowing disclosures</li>
+          </ul>
+        </div>
+        <a href="/ca/" class="region-btn">Enter Canada Directory (CA$ CAD) &rarr;</a>
+      </article>
     </div>
 
-    <div class="directory-notice">
-      Provider profiles below summarize key product features and terms for side-by-side comparison. Direct outbound partner referral links are currently being activated.
+    <div class="info-card">
+      <h3>Interactive Borrowing &amp; APR Calculators</h3>
+      <p>Model short-term fee-to-APR equivalents, personal loan monthly repayments, car finance costs, and line of credit payoff timelines before you apply.</p>
+      <a href="/calculators.html" class="tool-link">Open Calculators Hub &rarr;</a>
     </div>
-
-    <div class="offers-list" id="offersContainer">
-      <div class="group-header" data-group-heading="loans">
-        <h2>Personal Loans &amp; Auto Financing</h2>
-        <p>Installment loan marketplaces, online personal lenders, and auto purchase or refinance comparison platforms.</p>
-      </div>
-
-      <article class="offer-card sponsored-card" data-group="loans" data-min-loan="1000" data-max-loan="50000">
-        <div class="ribbon">Sponsored Partner</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>LendingTree</h3>
-            <div class="brand-sub">Compare multiple personal loan offers through one form</div>
-            <div class="cat-pill">Personal Loan Marketplace</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Loan amounts vary by lender</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>1+ business days (by lender)</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>APR &amp; terms set by lender</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Multi-lender comparison form</li>
-              <li>Soft-pull rate check options</li>
-              <li>U.S. lending network</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="loans" data-min-loan="500" data-max-loan="25000">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>VIVA Finance</h3>
-            <div class="brand-sub">Online personal loan options for qualifying applicants</div>
-            <div class="cat-pill">Personal Loans</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Set during qualification</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Online review &amp; funding</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>APR &amp; terms by provider</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Online application process</li>
-              <li>Structured installment terms</li>
-              <li>Subject to state &amp; eligibility rules</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="loans" data-min-loan="2500" data-max-loan="50000">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>myAutoloan.com</h3>
-            <div class="brand-sub">Compare auto purchase, refinance, and lease buyout offers</div>
-            <div class="cat-pill">Auto Financing</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Auto loan offers vary</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Varies by auto lender</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>APR &amp; terms set by lender</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Multiple auto financing choices</li>
-              <li>Online offer comparison</li>
-              <li>Purchase &amp; refinance options</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <div class="group-header" data-group-heading="banking">
-        <h2>Digital Banking &amp; Cards</h2>
-        <p>Checking, savings, direct deposit accounts, and debit or credit card options from U.S. banks and fintech providers.</p>
-      </div>
-
-      <article class="offer-card" data-group="banking">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>PayPal Direct Deposit &amp; Cards</h3>
-            <div class="brand-sub">Direct deposit setup and PayPal card/account access</div>
-            <div class="cat-pill">Digital Banking &amp; Cards</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Account &amp; card limits vary</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Setup &amp; verification vary</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official PayPal terms</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Direct deposit &amp; card tools</li>
-              <li>Everyday digital payments</li>
-              <li>Terms set by PayPal</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="banking">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>Venmo Debit &amp; Credit Cards</h3>
-            <div class="brand-sub">Everyday spending with Venmo debit and credit card options</div>
-            <div class="cat-pill">Debit &amp; Credit Cards</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Card limits set on approval</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Digital access after review</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Venmo terms</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Debit &amp; credit card choices</li>
-              <li>Mobile account management</li>
-              <li>Subject to eligibility &amp; approval</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="banking">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>BMO</h3>
-            <div class="brand-sub">U.S. checking, savings, and banking products</div>
-            <div class="cat-pill">Retail &amp; Online Banking</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Online account opening</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official BMO terms</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Established U.S. banking institution</li>
-              <li>Checking &amp; savings products</li>
-              <li>Verify state availability</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="banking">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>Axos Bank</h3>
-            <div class="brand-sub">Online banking and personal financial products</div>
-            <div class="cat-pill">Digital Banking</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Product-dependent</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Digital onboarding</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Axos terms</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Online-first banking platform</li>
-              <li>Checking &amp; deposit accounts</li>
-              <li>Review official account terms</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="banking">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>Capital Bank</h3>
-            <div class="brand-sub">Credit card and banking offerings</div>
-            <div class="cat-pill">Credit Cards &amp; Banking</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Credit limit varies</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Online application review</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official card terms</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Card &amp; banking options</li>
-              <li>Subject to credit approval</li>
-              <li>Review cardholder agreement</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <div class="group-header" data-group-heading="credit">
-        <h2>Credit Monitoring &amp; Tax Tools</h2>
-        <p>Credit report tracking, score monitoring services, credit review assistance, and online tax preparation software.</p>
-      </div>
-
-      <article class="offer-card sponsored-card" data-group="credit">
-        <div class="ribbon">Sponsored Partner</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>Experian.com</h3>
-            <div class="brand-sub">Credit reports, score tracking, and credit alerts</div>
-            <div class="cat-pill">Credit Monitoring</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Report &amp; score tools</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Online access after signup</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official Experian plans</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Monitor credit file &amp; alerts</li>
-              <li>Helpful before loan applications</li>
-              <li>Plan terms set by Experian</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="credit">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>SmartCredit</h3>
-            <div class="brand-sub">Credit score tracking and credit management tools</div>
-            <div class="cat-pill">Credit Score Tracker</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Subscription credit tools</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Online access after signup</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>Subscription terms apply</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Credit score tracking dashboard</li>
-              <li>Alerts &amp; planning tools</li>
-              <li>Recurring plan terms apply</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="credit">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>Sky Blue Credit</h3>
-            <div class="brand-sub">Credit report review and dispute assistance</div>
-            <div class="cat-pill">Credit Review Service</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Service plan varies</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>Onboarding after signup</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>Service fees &amp; terms apply</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Credit report dispute support</li>
-              <li>No guaranteed score outcome</li>
-              <li>Review service terms on site</li>
-            </ul>
-            <div class="caution-note">Caution: Credit repair services are subject to federal and state rules (including CROA) and cannot guarantee specific credit score or report changes.</div>
-          </div>
-        </div>
-      </article>
-
-      <article class="offer-card" data-group="credit">
-        <div class="ribbon">Partner Listing</div>
-        <div class="offer-grid">
-          <div class="brand-col">
-            <h3>TurboTax</h3>
-            <div class="brand-sub">Online tax preparation and filing editions</div>
-            <div class="cat-pill">Tax Filing Software</div>
-          </div>
-          <div>
-            <div class="metrics-col">
-              <div class="metric-item"><span>Range / Scope</span><strong>Tax filing editions</strong></div>
-              <div class="metric-item"><span>Timeline</span><strong>IRS e-file processing</strong></div>
-              <div class="metric-item"><span>Rates &amp; Fees</span><strong>See official TurboTax pricing</strong></div>
-            </div>
-            <ul class="bullets">
-              <li>Guided federal &amp; state filing</li>
-              <li>Timing depends on IRS &amp; method</li>
-              <li>Review edition pricing</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <div class="offer-card" id="emptyStateCard" hidden>
-        <p>No loan options match that amount. Adjust the target amount slider or switch categories.</p>
-      </div>
-    </div>
-
-    <section class="info-section" id="faq">
-      <h2>Frequently Asked Questions</h2>
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>Does checking personal loan offers hurt my credit score?</summary>
-          <p>Many personal loan marketplaces and lenders let you check potential offers using a soft credit inquiry, which does not affect your credit score. If you choose an offer and submit a formal application, the lender typically runs a hard credit pull. Explore more on our <a href="/same-day-personal-loans.html">personal loans comparison page</a>.</p>
-        </details>
-        <details class="faq-item">
-          <summary>How fast do personal loans and bank accounts fund?</summary>
-          <p>Funding and account setup timelines vary by provider, identity verification, and your bank. Many online lenders fund as soon as the next business day after final approval, while digital bank accounts and credit monitoring tools often provide online access once verified.</p>
-        </details>
-        <details class="faq-item">
-          <summary>How should I compare personal loans, banking tools, and credit services?</summary>
-          <p>Personal loans fit larger expenses repaid on fixed monthly schedules. Digital banking and card accounts help manage everyday spending and direct deposits (see <a href="/early-payday-apps.html">early payday options</a>), while credit monitoring tools help you track scores and reports before applying.</p>
-        </details>
-        <details class="faq-item">
-          <summary>What about smaller paycheck advances and 0% APR apps?</summary>
-          <p>Earned-wage and paycheck advance apps are designed for smaller short-term gaps between paydays. Providers that advertise 0% APR may still charge optional tips, membership plans, or express transfer fees depending on provider terms. Visit our <a href="/cash-advance-apps.html">cash advance apps guide</a> or use our <a href="/calculators.html">calculators hub</a> to see how fees translate into an annualized rate or monthly payment.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Is instacash a direct lender or bank?</summary>
-          <p>No. instacash is an independent comparison directory and does not issue loans, credit cards, or bank accounts. Browsing comparisons is free, and we may earn referral compensation when you click partner links.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="info-section" id="seo-guide">
-      <h2>How to Compare Financial Options Side by Side</h2>
-      <p>Use this breakdown to match your financing size, timeline, and fee structure to the right category before visiting a provider's site.</p>
-      <table class="comp-table">
-        <thead>
-          <tr>
-            <th>Category</th>
-            <th>Best For</th>
-            <th>Typical Timeline</th>
-            <th>Key Costs &amp; Terms to Review</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td data-label="Category"><strong>Personal &amp; Auto Loans</strong></td>
-            <td data-label="Best For">Structured borrowing with fixed monthly payments</td>
-            <td data-label="Typical Timeline">Often 1+ business days after final approval</td>
-            <td data-label="Key Costs &amp; Terms">Compare APR, origination fees, term length &amp; state availability</td>
-          </tr>
-          <tr>
-            <td data-label="Category"><strong>Digital Banking &amp; Cards</strong></td>
-            <td data-label="Best For">Direct deposit setup, debit spending &amp; card rewards</td>
-            <td data-label="Typical Timeline">Varies by identity check &amp; card activation</td>
-            <td data-label="Key Costs &amp; Terms">Review account fees, transfer limits, APYs &amp; card terms</td>
-          </tr>
-          <tr>
-            <td data-label="Category"><strong>Credit &amp; Tax Tools</strong></td>
-            <td data-label="Best For">Tracking credit reports, scores &amp; annual tax filing</td>
-            <td data-label="Typical Timeline">Online access after enrollment</td>
-            <td data-label="Key Costs &amp; Terms">Check free vs. paid plans, fees &amp; service terms</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="info-section" id="categories">
-      <h2>Explore Related Comparison Guides &amp; Tools</h2>
-      <div class="category-grid">
-        <a href="/calculators.html" class="category-card">
-          <div>
-            <h3>Calculators Hub (APR, Loan, Auto &amp; Line)</h3>
-            <p>Toggle between cash advance APR, personal loan payments, auto loan payments, and line of credit payoff estimates.</p>
-          </div>
-          <span class="category-link">Open Calculators Hub &rarr;</span>
-        </a>
-        <a href="/cash-advance-fee-apr-calculator.html" class="category-card">
-          <div>
-            <h3>Cash Advance Fee to APR Calculator</h3>
-            <p>Convert express fees, optional tips, or monthly app subscriptions into an effective APR and yearly cost.</p>
-          </div>
-          <span class="category-link">Calculate your APR &rarr;</span>
-        </a>
-        <a href="/same-day-personal-loans.html" class="category-card">
-          <div>
-            <h3>Personal Loans &amp; Rate Marketplaces</h3>
-            <p>Compare multi-lender marketplaces and personal loan options with soft-pull rate checks where available.</p>
-          </div>
-          <span class="category-link">Compare personal loans &rarr;</span>
-        </a>
-        <a href="/cash-advance-apps.html" class="category-card">
-          <div>
-            <h3>Cash Advance &amp; Earned-Wage Guides</h3>
-            <p>Learn how paycheck advance apps work, including typical limits, optional tips, and express transfer fees.</p>
-          </div>
-          <span class="category-link">Compare cash advance apps &rarr;</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="info-section" id="methodology">
-      <h2>Editorial Methodology &amp; How We Review Providers</h2>
-      <div class="steps-grid">
-        <div class="step-box">
-          <div class="step-num">1</div>
-          <h3>Category Grouping</h3>
-          <p>We separate installment loans, banking/card accounts, and credit or tax tools so you never confuse a monitoring subscription with a loan offer.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">2</div>
-          <h3>Transparent Term Summaries</h3>
-          <p>We note when rates, limits, and timelines depend on underwriting or account tier rather than stating unverified numbers as guarantees.</p>
-        </div>
-        <div class="step-box">
-          <div class="step-num">3</div>
-          <h3>Editorial Independence</h3>
-          <p>Affiliate compensation may affect placement order, while official rates, eligibility rules, and terms always come from each provider.</p>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -789,149 +196,20 @@
           <div class="logo-wordmark"><span class="insta">insta</span><span class="cash">cash</span></div>
         </div>
         <div class="footer-links">
-          <a href="/about.html">About</a>
-          <a href="/es/">Español (US)</a>
+          <a href="/uk/">United Kingdom</a>
+          <a href="/ca/">Canada</a>
           <a href="/calculators.html">Calculators Hub</a>
-          <a href="/cash-advance-apps.html">Cash Advance Apps</a>
-          <a href="/same-day-personal-loans.html">Personal Loans</a>
-          <a href="/early-payday-apps.html">Early Payday</a>
-          <a href="/cash-advance-fee-apr-calculator.html">APR Calculator</a>
+          <a href="/about.html">About</a>
           <a href="/legal.html#disclosure">Advertiser Disclosure</a>
-          <a href="/legal.html#non-lender">Non-Lender Notice</a>
           <a href="/legal.html#privacy">Privacy Policy</a>
-          <a href="/legal.html#cookies">Cookie Policy</a>
-          <a href="/legal.html#ccpa">State Privacy Rights</a>
           <a href="/legal.html#terms">Terms of Use</a>
-          <a href="/legal.html#contact">Contact</a>
         </div>
       </div>
       <div class="legal-copy">
-        <p><strong>Editorial &amp; Partner Contact:</strong> Questions, corrections, or partnership inquiries? Email <a href="mailto:editorial@instacash.com">editorial@instacash.com</a> or visit our <a href="/about.html">About page</a>.</p>
-        <p><strong>Material Connection &amp; Affiliate Disclosure:</strong> instacash is an independent, advertising-supported comparison website and does not directly issue loans, lines of credit, bank accounts, or wage advances. We may receive referral fees or commissions from featured partners.</p>
-        <p><strong>Terms &amp; Eligibility Notice:</strong> All loan APRs, repayment periods, account features, and service fees are set solely by the third-party provider and depend on your credit profile, state of residence, and verification.</p>
-        <p>&copy; 2026 instacash. All rights reserved.</p>
+        <p><strong>Jurisdiction &amp; Non-Lender Notice:</strong> instacash is an independent comparison directory intended solely for residents of the United Kingdom and Canada. instacash does not offer products or services in the United States and is not a direct lender, credit broker, or bank.</p>
+        <p><strong>Editorial Contact:</strong> <a href="mailto:editorial@instacash.com">editorial@instacash.com</a> &bull; &copy; 2026 instacash. All rights reserved.</p>
       </div>
     </div>
   </footer>
-
-  <script>
-    const slider = document.getElementById("amountSlider");
-    const amountDisplay = document.getElementById("amountDisplay");
-    const calcSummary = document.getElementById("calcSummary");
-    const matchCount = document.getElementById("matchCount");
-    const filterBtns = document.querySelectorAll(".filter-btn");
-    const cards = Array.from(document.querySelectorAll("#offersContainer article.offer-card"));
-    const groupHeaders = Array.from(document.querySelectorAll("#offersContainer [data-group-heading]"));
-    const emptyStateCard = document.getElementById("emptyStateCard");
-    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-    const mobileDrawer = document.getElementById("mobileDrawer");
-
-    let activeCategory = "all";
-
-    if (mobileMenuBtn && mobileDrawer) {
-      mobileMenuBtn.addEventListener("click", () => {
-        const expanded = mobileMenuBtn.getAttribute("aria-expanded") === "true";
-        mobileMenuBtn.setAttribute("aria-expanded", String(!expanded));
-        mobileDrawer.hidden = expanded;
-      });
-      mobileDrawer.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-          mobileMenuBtn.setAttribute("aria-expanded", "false");
-          mobileDrawer.hidden = true;
-        });
-      });
-    }
-
-    function matchesSlider(card, desiredAmount) {
-      if (card.dataset.group !== "loans") return true;
-      const minLoan = Number(card.dataset.minLoan || 0);
-      const maxLoan = Number(card.dataset.maxLoan || Infinity);
-      return desiredAmount >= minLoan && desiredAmount <= maxLoan;
-    }
-
-    function updateDirectory() {
-      const desiredAmount = Number(slider.value);
-      amountDisplay.textContent = "$" + desiredAmount.toLocaleString();
-
-      const matchingLoansCount = cards.filter(c => c.dataset.group === "loans" && matchesSlider(c, desiredAmount)).length;
-      if (activeCategory === "all" || activeCategory === "loans") {
-        calcSummary.textContent = `Showing ${matchingLoansCount} loan option${matchingLoansCount === 1 ? "" : "s"} at $${desiredAmount.toLocaleString()}${activeCategory === "all" ? " (other categories always shown)" : ""}`;
-      } else {
-        calcSummary.textContent = `Loan amount filter ($${desiredAmount.toLocaleString()}) applies to Loans & Auto`;
-      }
-
-      const matchingCards = cards.filter(card => {
-        const matchesCat = activeCategory === "all" || card.dataset.group === activeCategory;
-        return matchesCat && matchesSlider(card, desiredAmount);
-      });
-
-      const visibleSet = new Set(matchingCards);
-
-      cards.forEach(card => {
-        card.hidden = !visibleSet.has(card);
-      });
-
-      groupHeaders.forEach(header => {
-        const grp = header.dataset.groupHeading;
-        const hasVisibleInGroup = matchingCards.some(c => c.dataset.group === grp);
-        header.hidden = activeCategory !== "all" || !hasVisibleInGroup;
-      });
-
-      emptyStateCard.hidden = matchingCards.length > 0;
-      matchCount.textContent = matchingCards.length === 0
-        ? "0 matching providers"
-        : `Showing ${matchingCards.length} provider${matchingCards.length === 1 ? "" : "s"}`;
-    }
-
-    slider.addEventListener("input", updateDirectory);
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterBtns.forEach(b => b.setAttribute("aria-pressed", "false"));
-        btn.setAttribute("aria-pressed", "true");
-        activeCategory = btn.dataset.filter;
-        updateDirectory();
-      });
-    });
-
-    const homeAdvAmount = document.getElementById("homeAdvAmount");
-    const homeAdvFee = document.getElementById("homeAdvFee");
-    const homeRepayDays = document.getElementById("homeRepayDays");
-    const homeAprResult = document.getElementById("homeAprResult");
-    const homeAprDetail = document.getElementById("homeAprDetail");
-    const fullAprLink = document.getElementById("fullAprLink");
-
-    function updateHomeAprCalc() {
-      const rawAmt = parseFloat(homeAdvAmount.value);
-      const fee = Math.max(0, parseFloat(homeAdvFee.value) || 0);
-      const days = Math.max(1, parseFloat(homeRepayDays.value) || 14);
-
-      if (fullAprLink) {
-        const qAmt = Number.isFinite(rawAmt) && rawAmt > 0 ? rawAmt : 100;
-        const params = new URLSearchParams({
-          amount: String(qAmt),
-          fee: String(fee),
-          days: String(days)
-        });
-        fullAprLink.href = "/cash-advance-fee-apr-calculator.html?" + params.toString();
-      }
-
-      if (!homeAdvAmount.value.trim() || !Number.isFinite(rawAmt) || rawAmt <= 0) {
-        homeAprResult.textContent = "Enter an amount";
-        homeAprDetail.textContent = "Type an advance amount above $0 to calculate APR and annualized fee cost.";
-        return;
-      }
-
-      const apr = (fee / rawAmt) * (365 / days) * 100;
-      const annualCost = fee * (365 / days);
-      homeAprResult.textContent = apr.toFixed(1) + "% APR";
-      homeAprDetail.textContent = `$${fee.toFixed(2)} total cost on $${rawAmt.toLocaleString("en-US", { maximumFractionDigits: 2 })} over ${days} days (\u2248 $${annualCost.toFixed(2)}/yr if repeated every ${days} days).`;
-    }
-
-    homeAdvAmount.addEventListener("input", updateHomeAprCalc);
-    homeAdvFee.addEventListener("input", updateHomeAprCalc);
-    homeRepayDays.addEventListener("input", updateHomeAprCalc);
-    updateHomeAprCalc();
-  </script>
 </body>
 </html>
