@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="fo-verify" content="ff9184d0-c8a5-4374-aaf3-2670ca27a9ae" />
   <meta name="impact-site-verification" value="49d969bc-228a-4fc6-a103-89dd8e8da5d7" />
-  <title>instacash — UK &amp; Canada Loan, Banking &amp; Credit Comparison</title>
-  <meta name="description" content="Independent financial comparison directory and APR calculators for the United Kingdom (£ GBP) and Canada (CA$ CAD). Not available in the United States." />
+  <title>UK &amp; Canada Personal Loans Comparison, Banking &amp; APR Calculators | instacash</title>
+  <meta name="description" content="Compare UK personal loans, soft search eligibility, Canadian instalment loans, digital banking accounts, credit score tools, and APR calculators in £ GBP and CA$ CAD." />
   <link rel="canonical" href="https://instacash.com/" />
   <link rel="alternate" hreflang="x-default" href="https://instacash.com/" />
   <link rel="alternate" hreflang="en-GB" href="https://instacash.com/uk/" />
   <link rel="alternate" hreflang="en-CA" href="https://instacash.com/ca/" />
-  <meta property="og:title" content="instacash — UK &amp; Canada Loan, Banking &amp; Credit Comparison" />
-  <meta property="og:description" content="Choose your region (United Kingdom or Canada) to compare loans, digital banking, and credit tools side by side." />
+  <meta property="og:title" content="UK &amp; Canada Personal Loans Comparison, Banking &amp; APR Calculators | instacash" />
+  <meta property="og:description" content="Independent UK (£ GBP) and Canada (CA$ CAD) comparison directory for personal loans, instalment credit, digital banking, credit tools, and APR calculators." />
   <meta property="og:url" content="https://instacash.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://instacash.com/og-image.png" />
@@ -30,7 +30,7 @@
         "url": "https://instacash.com/",
         "logo": "https://instacash.com/logo.png",
         "email": "editorial@instacash.com",
-        "description": "Independent financial comparison directory and calculator hub for residents of the United Kingdom and Canada."
+        "description": "Independent comparison directory and APR calculator hub for residents of the United Kingdom (£ GBP) and Canada (CA$ CAD)."
       },
       {
         "@type": "WebSite",
@@ -39,6 +39,36 @@
         "url": "https://instacash.com/",
         "inLanguage": ["en-GB", "en-CA"],
         "publisher": { "@id": "https://instacash.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://instacash.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which countries does instacash cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "instacash covers the United Kingdom in Pounds Sterling (£ GBP) at /uk/ and Canada in Canadian Dollars (CA$ CAD) at /ca/, with interactive borrowing and APR calculators at /calculators.html."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I compare personal loans, digital banking, credit score tools, and APR calculators here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each regional directory organises personal loan comparison options, short-term or instalment credit notes, digital banking accounts, credit score and credit-building tools, and fee-to-APR calculators for that country."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is instacash a direct lender or bank?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. instacash is an independent comparison directory and calculator site and does not issue loans, hold deposits, or provide personalised financial advice."
+            }
+          }
+        ]
       }
     ]
   }
@@ -61,25 +91,30 @@
       --shadow: 0 4px 20px rgba(15, 41, 66, 0.06);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--page-bg); color: var(--text-main); line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
+    [hidden] { display: none !important; }
     .top-disclosure { background: var(--brand-navy); color: #E2E8F0; font-size: 12px; text-align: center; padding: 8px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
     .top-disclosure a { color: #6EE7B7; text-decoration: underline; }
-    header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 10px rgba(15, 41, 66, 0.04); }
     .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 26px; letter-spacing: -0.7px; line-height: 1; }
-    .logo-mark { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; }
+    .logo-mark { width: 40px; height: 40px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; }
     .logo-wordmark .insta { color: var(--brand-green); }
     .logo-wordmark .cash { color: var(--brand-navy); }
     .nav-links { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 600; color: var(--text-muted); }
     .nav-links a:hover { color: var(--brand-blue-dark); }
     .region-pill { background: #F1F5F9; border: 1px solid var(--border); color: var(--brand-navy); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
     .region-pill:hover { border-color: var(--brand-blue); color: var(--brand-blue-dark); }
+    .menu-toggle { display: none; font: inherit; font-size: 13px; font-weight: 700; background: #F8FAFC; color: var(--brand-navy); border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; cursor: pointer; }
+    .mobile-drawer { max-width: 1100px; margin: 0 auto; padding: 12px 20px 18px; border-top: 1px solid var(--border); background: var(--surface); display: flex; flex-direction: column; gap: 10px; }
+    .mobile-drawer a { font-size: 14px; font-weight: 600; color: var(--brand-navy); padding: 4px 0; }
     .hero { background: linear-gradient(135deg, var(--brand-navy) 0%, var(--brand-navy-light) 65%, #0F4C81 100%); color: #FFFFFF; padding: 54px 20px 72px; text-align: center; }
-    .hero-inner { max-width: 820px; margin: 0 auto; }
+    .hero-inner { max-width: 840px; margin: 0 auto; }
     .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(110, 231, 183, 0.45); color: #A7F3D0; font-size: 12px; font-weight: 600; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
     .hero h1 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 14px; }
-    .hero p { color: #E2E8F0; font-size: 16px; max-width: 620px; margin: 0 auto; }
+    .hero p { color: #E2E8F0; font-size: 16px; max-width: 680px; margin: 0 auto; }
     .container { max-width: 1020px; margin: -36px auto 60px; padding: 0 20px; }
     .region-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 28px; }
     .region-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; transition: border-color 0.15s ease, transform 0.15s ease; }
@@ -88,13 +123,20 @@
     .region-card h2 { font-size: 24px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
     .region-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; }
     .region-list { list-style: none; font-size: 13px; color: var(--text-main); display: flex; flex-direction: column; gap: 6px; }
-    .region-list li::before { content: "✓ "; color: var(--brand-green-dark); font-weight: 800; }
+    .region-list li::before { content: "\2713 "; color: var(--brand-green-dark); font-weight: 800; }
     .region-btn { display: inline-flex; justify-content: center; align-items: center; width: 100%; background: var(--brand-green); color: #FFFFFF; font-size: 15px; font-weight: 800; padding: 13px 18px; border-radius: 10px; }
     .region-btn:hover { background: var(--brand-green-dark); }
     .info-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); margin-bottom: 22px; }
-    .info-card h3 { font-size: 18px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
+    .info-card h2, .info-card h3 { font-size: 20px; font-weight: 800; color: var(--brand-navy); margin-bottom: 8px; }
     .info-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 12px; }
     .tool-link { font-size: 14px; font-weight: 800; color: var(--brand-blue-dark); text-decoration: underline; }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+    details.faq-item { background: #F8FAFC; border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; }
+    details.faq-item summary { font-size: 15px; font-weight: 700; color: var(--brand-navy); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after { content: "+"; font-size: 18px; font-weight: 800; color: var(--brand-blue-dark); }
+    details.faq-item[open] summary::after { content: "\2212"; }
+    details.faq-item p { font-size: 14px; color: var(--text-muted); margin-top: 10px; }
     footer { background: var(--brand-navy); color: #E2E8F0; padding: 40px 20px; font-size: 13px; }
     .footer-inner { max-width: 1020px; margin: 0 auto; }
     .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); margin-bottom: 20px; }
@@ -105,6 +147,8 @@
     .legal-copy a { color: #6EE7B7; text-decoration: underline; }
     @media (max-width: 760px) {
       .region-grid { grid-template-columns: 1fr; }
+      .menu-toggle { display: inline-flex; align-items: center; }
+      .nav-links a:not(.region-pill) { display: none; }
     }
   </style>
 </head>
@@ -130,15 +174,24 @@
         <a href="/uk/" class="region-pill">United Kingdom (£ GBP)</a>
         <a href="/ca/" class="region-pill">Canada (CA$ CAD)</a>
         <a href="/calculators.html">Calculators</a>
+        <a href="#faq">FAQs</a>
+        <button type="button" class="menu-toggle" id="mobileMenuBtnHome" aria-expanded="false" aria-controls="mobileDrawerHome">Menu</button>
       </nav>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawerHome" hidden>
+      <a href="/uk/">United Kingdom (£ GBP)</a>
+      <a href="/ca/">Canada (CA$ CAD)</a>
+      <a href="/calculators.html">UK &amp; Canada Calculators Hub</a>
+      <a href="#faq">Directory FAQs</a>
+      <a href="/about.html">About &amp; Methodology</a>
     </div>
   </header>
 
   <section class="hero">
     <div class="hero-inner">
-      <div class="hero-tag">&bull; Last Reviewed: December 11, 2026 &bull; UK &amp; Canada Edition</div>
-      <h1>Compare Loans, Digital Banking &amp; Credit Tools in the UK &amp; Canada</h1>
-      <p>Select your country below to view local personal loan brokers, short-term borrowing options, digital banking accounts, and credit score tools in your local currency.</p>
+      <div class="hero-tag">&bull; Updated December 11, 2026 &bull; UK (£ GBP) &amp; Canada (CA$ CAD)</div>
+      <h1>UK &amp; Canada Personal Loans Comparison, Banking &amp; APR Calculators</h1>
+      <p>Compare UK personal loans and soft search eligibility options (£ GBP), Canadian personal and instalment loans (CA$ CAD), digital banking accounts, credit score tools, and APR calculators.</p>
     </div>
   </section>
 
@@ -147,37 +200,55 @@
       <article class="region-card">
         <div>
           <span class="region-badge">United Kingdom &bull; en-GB &bull; £ GBP</span>
-          <h2>United Kingdom Directory</h2>
-          <p>Compare UK personal loan brokers, short-term credit providers, digital current accounts, and UK credit report services.</p>
+          <h2>UK Personal Loans, Current Accounts &amp; Credit Checks</h2>
+          <p>Compare UK personal loan brokers, soft search eligibility checks, short-term instalment loans, UK digital current accounts, and Experian/Equifax/TransUnion credit tools.</p>
           <ul class="region-list">
-            <li>Amounts &amp; fee-to-APR calculator in Pounds Sterling (£)</li>
-            <li>Soft-search eligibility &amp; Representative APR guidance</li>
-            <li>UK consumer &amp; credit-broking disclosures</li>
+            <li>Loan amount filter &amp; Representative APR calculator in £ GBP</li>
+            <li>Soft search eligibility &amp; FCA consumer disclosures</li>
+            <li>UK current accounts &amp; multi-agency credit report guides</li>
           </ul>
         </div>
-        <a href="/uk/" class="region-btn">Enter UK Directory (£ GBP) &rarr;</a>
+        <a href="/uk/" class="region-btn">Compare UK Options (£ GBP) &rarr;</a>
       </article>
 
       <article class="region-card">
         <div>
           <span class="region-badge">Canada &bull; en-CA &bull; CA$ CAD</span>
-          <h2>Canada Directory</h2>
-          <p>Compare Canadian personal loan platforms, installment lenders, digital banking accounts, and credit-building tools.</p>
+          <h2>Canadian Personal Loans, Chequing &amp; Credit Tools</h2>
+          <p>Compare Canadian personal loan platforms, online instalment loans, Interac e-Transfer funding options, no-fee digital chequing, and Equifax/TransUnion Canada credit tools.</p>
           <ul class="region-list">
-            <li>Amounts &amp; fee-to-APR calculator in Canadian Dollars (CA$)</li>
-            <li>Interac e-Transfer funding &amp; soft credit check notes</li>
-            <li>Canadian provincial cost-of-borrowing disclosures</li>
+            <li>Loan amount filter &amp; fee-to-APR calculator in CA$ CAD</li>
+            <li>Instalment loan &amp; provincial cost-of-borrowing notes</li>
+            <li>Canadian digital chequing &amp; credit builder comparisons</li>
           </ul>
         </div>
-        <a href="/ca/" class="region-btn">Enter Canada Directory (CA$ CAD) &rarr;</a>
+        <a href="/ca/" class="region-btn">Compare Canada Options (CA$ CAD) &rarr;</a>
       </article>
     </div>
 
     <div class="info-card">
-      <h3>Interactive Borrowing &amp; APR Calculators</h3>
-      <p>Model short-term fee-to-APR equivalents, personal loan monthly repayments, car finance costs, and line of credit payoff timelines before you apply.</p>
-      <a href="/calculators.html" class="tool-link">Open Calculators Hub &rarr;</a>
+      <h3>UK &amp; Canada Loan Repayment &amp; APR Calculators</h3>
+      <p>Estimate short-term borrowing APRs, monthly loan repayments, total interest, and total cost of borrowing in British Pounds (£) or Canadian Dollars (CA$).</p>
+      <a href="/calculators.html" class="tool-link">Open UK &amp; Canada Calculators Hub &rarr;</a>
     </div>
+
+    <section class="info-card" id="faq">
+      <h2>UK &amp; Canada Comparison Directory FAQs</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Which countries does instacash cover?</summary>
+          <p>instacash covers the United Kingdom in Pounds Sterling (£ GBP) at /uk/ and Canada in Canadian Dollars (CA$ CAD) at /ca/, alongside loan repayment and APR calculators at /calculators.html.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I compare personal loans, digital banking, credit score tools, and APR calculators here?</summary>
+          <p>Yes. Each regional directory organises personal loan comparison options, short-term or instalment credit notes, digital banking accounts, credit score and credit-building tools, and fee-to-APR calculators for that country.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is instacash a direct lender or bank?</summary>
+          <p>No. instacash is an independent comparison directory and calculator site and does not issue loans, hold deposits, or provide personalised financial advice.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -211,5 +282,17 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    const mobileMenuBtnHome = document.getElementById("mobileMenuBtnHome");
+    const mobileDrawerHome = document.getElementById("mobileDrawerHome");
+    if (mobileMenuBtnHome && mobileDrawerHome) {
+      mobileMenuBtnHome.addEventListener("click", () => {
+        const expanded = mobileMenuBtnHome.getAttribute("aria-expanded") === "true";
+        mobileMenuBtnHome.setAttribute("aria-expanded", String(!expanded));
+        mobileDrawerHome.hidden = expanded;
+      });
+    }
+  </script>
 </body>
 </html>
